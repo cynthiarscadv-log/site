@@ -1,6 +1,15 @@
 {
-  "atualizado": "2026-11-29",
+  "atualizado": "2026-11-30",
   "itens": [
+    {
+      "id": "2026-11-29-celulares-cdps-abc",
+      "data": "2026-11-29",
+      "unidade": "CDPs de Santo André, São Bernardo, Diadema e Mauá",
+      "titulo": "Apreensão de celulares em CDPs do ABC cresce cinco vezes em um ano",
+      "resumo": "Das 15 apreensões na região, 9 ocorreram dentro das unidades e 6 com visitantes. A SAP atribui a alta a mais revistas e cães farejadores; no estado, foram 1.391 celulares em nove meses.",
+      "fonte": "Diário do Grande ABC",
+      "url": "https://www.dgabc.com.br/Noticia/4371423/apreensao-de-celulares-em-cdps-da-regiao-aumenta-cinco-vezes"
+    },
     {
       "id": "2026-11-27-taboao-prazos",
       "data": "2026-11-27",
@@ -351,15 +360,6 @@
       "resumo": "No fim de semana de 14 e 15/11, o escâner corporal apontou imagens suspeitas: cinco visitantes foram barrados em Caraguá e uma visitante foi levada à delegacia em Taubaté; unidade abriu procedimento.",
       "fonte": "Portal R3",
       "url": "https://www.portalr3.com.br/2026/11/16/cdp-de-caragua-e-cpp-de-tremembe-interceptam-familiares-de-presos-em-revista-para-visitacao"
-    },
-    {
-      "id": "2026-11-16-valparaiso-lavinia",
-      "data": "2026-11-16",
-      "unidade": "Penitenciárias de Valparaíso e Lavínia",
-      "titulo": "Escâner corporal flagra visitantes com drogas nas penitenciárias de Valparaíso e Lavínia",
-      "resumo": "No domingo (15), policiais penais localizaram drogas escondidas no corpo de visitantes nas duas unidades do Oeste Paulista. Casos foram levados à Polícia Civil.",
-      "fonte": "Agora na Região",
-      "url": "https://agoranaregiao.com.br/2026/11/16/policia-penal-intercepta-drogas-com-tres-visitantes-em-penitenciarias-do-oeste-paulista/"
     }
   ]
 }
