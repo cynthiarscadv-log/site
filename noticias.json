@@ -2,6 +2,24 @@
   "atualizado": "2026-11-30",
   "itens": [
     {
+      "id": "2026-11-30-trf3-santos",
+      "data": "2026-11-30",
+      "unidade": "Jurisprudência – TRF-3",
+      "titulo": "TRF-3 mantém absolvição de 15 réus por falta de prova em caso de tráfico pelo Porto de Santos",
+      "resumo": "A 5ª Turma rejeitou recurso do MPF: sem prova robusta de autoria e adesão consciente ao crime, a presunção de inocência impede reverter absolvições. Na 1ª instância, 12 réus foram condenados.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-nov-30/falta-de-provas-claras-impede-reverter-absolvicao-decide-trf-3/"
+    },
+    {
+      "id": "2026-11-30-resp-efetividade",
+      "data": "2026-11-30",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "Levantamento: recurso especial criminal no STJ fica 26,9% menos efetivo para a defesa em 2026",
+      "resumo": "De janeiro a julho de 2026, o êxito defensivo do REsp criminal caiu 26,9% frente a 2025. O estudo atribui parte da queda à mudança na 3ª Seção após a aposentadoria de um ministro em abril.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-nov-30/embargadorecurso-especial-criminal-no-stj-perde-efetividade-para-a-defesa/"
+    },
+    {
       "id": "2026-11-29-celulares-cdps-abc",
       "data": "2026-11-29",
       "unidade": "CDPs de Santo André, São Bernardo, Diadema e Mauá",
@@ -342,24 +360,6 @@
       "resumo": "Réu acompanhou o júri de presídio federal e teve contato com a defesa gravado. STJ afastou a nulidade porque o monitoramento tinha ordem da Corregedoria da unidade.",
       "fonte": "Conjur",
       "url": "https://conjur.com.br/2026-nov-17/stj-valida-juri-em-que-reu-teve-contato-com-advogados-gravado-e-monitorado/"
-    },
-    {
-      "id": "2026-11-17-trafico-privilegiado-sentenca",
-      "data": "2026-11-17",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "STJ: condenação que transita após a sentença não afasta o tráfico privilegiado",
-      "resumo": "Requisitos do redutor do art. 33, § 4º, da Lei de Drogas são aferidos na data da sentença; trânsito em julgado posterior, mesmo por fato anterior, não retroage contra o réu.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-nov-17/condenacao-posterior-a-sentenca-nao-retroage-para-afastar-trafico-privilegiado/"
-    },
-    {
-      "id": "2026-11-16-caragua-tremembe-revista",
-      "data": "2026-11-16",
-      "unidade": "CDP de Caraguatatuba e CPP de Tremembé",
-      "titulo": "Revista barra oito visitantes no CDP de Caraguatatuba e no CPP de Tremembé",
-      "resumo": "No fim de semana de 14 e 15/11, o escâner corporal apontou imagens suspeitas: cinco visitantes foram barrados em Caraguá e uma visitante foi levada à delegacia em Taubaté; unidade abriu procedimento.",
-      "fonte": "Portal R3",
-      "url": "https://www.portalr3.com.br/2026/11/16/cdp-de-caragua-e-cpp-de-tremembe-interceptam-familiares-de-presos-em-revista-para-visitacao"
     }
   ]
 }
