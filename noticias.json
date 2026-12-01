@@ -1,6 +1,15 @@
 {
-  "atualizado": "2026-11-30",
+  "atualizado": "2026-12-01",
   "itens": [
+    {
+      "id": "2026-11-30-pl-celulares",
+      "data": "2026-11-30",
+      "unidade": "Sistema prisional de SP",
+      "titulo": "Senado pode votar nesta quinta (3/12) projeto que endurece punições por celular em presídios",
+      "resumo": "PL 2.905/2022 prevê 4 a 6 anos de reclusão a quem facilitar a entrada de celular, falta grave ao preso flagrado, revista do detento antes e depois das visitas e bloqueio de sinal pelas operadoras.",
+      "fonte": "Agência Senado",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/11/30/senado-pode-votar-aumento-de-punicao-para-uso-de-celular-em-presidios"
+    },
     {
       "id": "2026-11-30-trf3-santos",
       "data": "2026-11-30",
@@ -351,15 +360,6 @@
       "resumo": "A 6ª Turma manteve preventivas com base em risco concreto de fuga, mas o relator, ministro Schietti, frisou que a capacidade financeira isolada não basta, sob pena de tratar ricos e pobres de forma desigual.",
       "fonte": "JuriNews",
       "url": "https://jurinews.com.br/destaque-nacional/stj-mantem-prisoes-preventivas-de-hytalo-santos-e-israel-vicente-por-risco-de-fuga"
-    },
-    {
-      "id": "2026-11-17-juri-monitoramento-advogados",
-      "data": "2026-11-17",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "5ª Turma do STJ valida júri em que conversas do réu com advogados foram monitoradas",
-      "resumo": "Réu acompanhou o júri de presídio federal e teve contato com a defesa gravado. STJ afastou a nulidade porque o monitoramento tinha ordem da Corregedoria da unidade.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-nov-17/stj-valida-juri-em-que-reu-teve-contato-com-advogados-gravado-e-monitorado/"
     }
   ]
 }
