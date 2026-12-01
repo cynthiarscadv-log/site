@@ -2,6 +2,15 @@
   "atualizado": "2026-12-01",
   "itens": [
     {
+      "id": "2026-12-01-prisao-especial-pm",
+      "data": "2026-12-01",
+      "unidade": "Jurisprudência – TJRJ",
+      "titulo": "TJ-RJ: expulsão da PM, por si só, não retira de policial preso o direito à prisão especial",
+      "resumo": "Em mandado de segurança, TJ-RJ mandou transferir ex-PM preso por homicídio, ainda sem condenação definitiva, para batalhão especial, com base no art. 295 do CPP; tema diverge de precedentes do STJ.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-01/pm-expulso-da-corporacao-mantem-direito-a-prisao-especial-decide-tj-rj/"
+    },
+    {
       "id": "2026-12-01-prevaricacao",
       "data": "2026-12-01",
       "unidade": "Jurisprudência – STF",
@@ -351,15 +360,6 @@
       "resumo": "Em caso de tráfico internacional, a 5ª Turma manteve a prisão, mas recomendou ao juízo de origem reavaliar a custódia diante da morte do marido e da situação dos filhos, com possível estudo psicossocial.",
       "fonte": "Migalhas",
       "url": "https://www.migalhas.com.br/quentes/468855/stj-mantem-prisao-de-mulher-lider-de-orcrim-mas-pede-atencao-a-situacao-dos-filhos"
-    },
-    {
-      "id": "2026-11-18-presidios-seguranca-maxima",
-      "data": "2026-11-18",
-      "unidade": "Sistema prisional de SP",
-      "titulo": "SAP contrata estudos para dois presídios de segurança máxima com 2 mil vagas em SP",
-      "resumo": "Contrato com a CDHU, publicado no Diário Oficial em 12/11, prevê projetos em 480 dias para duas unidades de mil vagas, com bloqueio de comunicações; a obra ainda depende de nova licitação.",
-      "fonte": "TMC",
-      "url": "https://tmc.com.br/brasil/governo-sp-projeto-construcao-unidades-seguranca-maxima/"
     }
   ]
 }
