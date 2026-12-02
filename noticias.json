@@ -1,6 +1,15 @@
 {
-  "atualizado": "2026-12-01",
+  "atualizado": "2026-12-02",
   "itens": [
+    {
+      "id": "2026-12-01-apelacao-adesiva",
+      "data": "2026-12-01",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "STJ admite apelação adesiva da defesa no processo penal; recusa desafia recurso em sentido estrito",
+      "resumo": "Informativo 912 do STJ: mesmo sem previsão no CPP, a defesa pode interpor apelação adesiva, por analogia ao CPC. O não recebimento equivale à denegação da apelação e cabe RESE (art. 581, XV, CPP).",
+      "fonte": "STJ – Informativo de Jurisprudência nº 912",
+      "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/"
+    },
     {
       "id": "2026-12-01-prisao-especial-pm",
       "data": "2026-12-01",
@@ -351,15 +360,6 @@
       "resumo": "Ao modular as ADPFs 1185 e 1241, o STF fixou efeitos a partir da conclusão do julgamento sobre os arts. 181 e 182 do CP; a tese não atinge ações transitadas em julgado.",
       "fonte": "Conjur",
       "url": "https://conjur.com.br/2026-nov-18/fim-da-isencao-de-pena-para-crimes-contra-familiares-vale-apos-julgamento-do-stf/"
-    },
-    {
-      "id": "2026-11-18-preventiva-mae-filhos",
-      "data": "2026-11-18",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "5ª Turma do STJ mantém preventiva de mãe, mas manda reavaliar situação dos três filhos",
-      "resumo": "Em caso de tráfico internacional, a 5ª Turma manteve a prisão, mas recomendou ao juízo de origem reavaliar a custódia diante da morte do marido e da situação dos filhos, com possível estudo psicossocial.",
-      "fonte": "Migalhas",
-      "url": "https://www.migalhas.com.br/quentes/468855/stj-mantem-prisao-de-mulher-lider-de-orcrim-mas-pede-atencao-a-situacao-dos-filhos"
     }
   ]
 }
