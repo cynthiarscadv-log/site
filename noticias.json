@@ -2,6 +2,15 @@
   "atualizado": "2026-12-02",
   "itens": [
     {
+      "id": "2026-12-02-stf-hc-trafico",
+      "data": "2026-12-02",
+      "unidade": "Jurisprudência – STF",
+      "titulo": "STF: HC absolve condenado por tráfico com trânsito em julgado, sem novas provas",
+      "resumo": "Ministro Alexandre de Moraes reverteu condenação definitiva de quase 7 anos por tráfico, com nova leitura jurídica dos fatos já provados, à luz do Tema 506 (porte de maconha).",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-02/habeas-corpus-pode-reverter-condenacao-definitiva-por-trafico-sem-novas-provas/"
+    },
+    {
       "id": "2026-12-01-apelacao-adesiva",
       "data": "2026-12-01",
       "unidade": "Jurisprudência – STJ",
@@ -351,15 +360,6 @@
       "resumo": "5ª Turma revogou preventiva decretada mais de quatro anos após tentativa de homicídio: o acusado respondeu solto à investigação e a não localização, sozinha, não demonstra risco à aplicação da lei penal.",
       "fonte": "Migalhas",
       "url": "https://www.migalhas.com.br/quentes/468918/stj-revoga-prisao-de-reu-nao-localizado-mais-de-quatro-anos-apos-crime"
-    },
-    {
-      "id": "2026-11-18-escusas-modulacao",
-      "data": "2026-11-18",
-      "unidade": "Jurisprudência – STF",
-      "titulo": "STF: fim da isenção de pena em crimes patrimoniais entre familiares vale só após o julgamento",
-      "resumo": "Ao modular as ADPFs 1185 e 1241, o STF fixou efeitos a partir da conclusão do julgamento sobre os arts. 181 e 182 do CP; a tese não atinge ações transitadas em julgado.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-nov-18/fim-da-isencao-de-pena-para-crimes-contra-familiares-vale-apos-julgamento-do-stf/"
     }
   ]
 }
