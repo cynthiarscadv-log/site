@@ -2,6 +2,24 @@
   "atualizado": "2026-12-03",
   "itens": [
     {
+      "id": "2026-12-03-ip-email-provas",
+      "data": "2026-12-03",
+      "unidade": "Jurisprudência – JFSP (Santos)",
+      "titulo": "Justiça Federal em Santos anula provas: e-mail e IP obtidos sem ordem judicial e rejeita denúncia",
+      "resumo": "6ª Vara Federal de Santos entendeu que e-mail e IP não são mero dado cadastral (art. 10, §3º, Marco Civil) e exigem autorização judicial. Sem as provas derivadas, faltou indício mínimo de autoria.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-03/obter-endereco-eletronico-e-ip-sem-autorizacao-judicial-anula-provas/"
+    },
+    {
+      "id": "2026-12-02-stj-pro-reo",
+      "data": "2026-12-02",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "Corte Especial do STJ nega perdão da ofendida, mas absolve por prova frágil: vale o in dubio pro reo",
+      "resumo": "Em ação penal originária por injúria, o perdão foi recusado por ser a representação irretratável após a denúncia. No mérito, réu absolvido (art. 386, VII, CPP): in dubio pro societate não vale no julgamento.",
+      "fonte": "Migalhas",
+      "url": "https://www.migalhas.com.br/quentes/469742/stj-nega-homologar-perdao-de-ofendida-mas-absolve-reu-acusado-de-injuria"
+    },
+    {
       "id": "2026-12-02-pinheiros-condicoes",
       "data": "2026-12-02",
       "unidade": "Complexo Prisional de Pinheiros (CDPs I a IV)",
@@ -342,24 +360,6 @@
       "resumo": "Denúncia do Gaeco contra nove acusados de manter 28 câmeras para monitorar PM e GCM em Itatiba foi recebida em 10/11. Oito tiveram preventiva decretada e o apontado líder será transferido a presídio federal.",
       "fonte": "Porto Ferreira Hoje",
       "url": "https://www.portoferreirahoje.com.br/noticia/2026/11/19/pcc-mantinha-28-cameras-para-monitorar-policiais-24-horas-por-dia-em-itatiba-sp/"
-    },
-    {
-      "id": "2026-11-19-lei-dosimetria",
-      "data": "2026-11-19",
-      "unidade": "Jurisprudência – STF",
-      "titulo": "STF julgará Lei da Dosimetria (Lei 15.402/2026) em plenário virtual de 4 a 15 de dezembro",
-      "resumo": "Moraes liberou as ADIs 7966 a 7969 contra a lei que altera penas e progressão de regime; a aplicação da norma segue suspensa até o julgamento.",
-      "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/moraes-pauta-julgamento-da-lei-da-dosimetria-para-o-dia-4-de-dezembro"
-    },
-    {
-      "id": "2026-11-19-empate-favorece-defesa",
-      "data": "2026-11-19",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "STJ: empate na 6ª Turma mantém anulado júri por acesso tardio da defesa a gravações",
-      "resumo": "Embargos do MP terminaram 2 a 2 e, pela Lei 14.836/2024, o empate favorece o réu. Fica mantida a anulação: a defesa só acessou depoimentos de corréus no 7º dia do júri, o que feriu a paridade de armas.",
-      "fonte": "Migalhas",
-      "url": "https://www.migalhas.com.br/quentes/468930/crime-da-113-sul-stj-empata-sobre-condenacao-de-adriana-villela"
     }
   ]
 }
