@@ -2,6 +2,24 @@
   "atualizado": "2026-12-03",
   "itens": [
     {
+      "id": "2026-12-03-aviso-advogado",
+      "data": "2026-12-03",
+      "unidade": "Jurisprudência – STF",
+      "titulo": "Gilmar Mendes anula interrogatório policial em que direito a advogado só foi informado no fim do ato",
+      "resumo": "Para o ministro, avisar o investigado sobre o direito a defensor apenas ao final torna o interrogatório nulo (art. 564, IV, CPP); o aviso do direito ao silêncio não supre essa informação. Ato sai dos autos.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-03/nao-informar-direito-a-advogado-anula-interrogatorio-policial/"
+    },
+    {
+      "id": "2026-12-03-acesso-delacao",
+      "data": "2026-12-03",
+      "unidade": "Jurisprudência – STF",
+      "titulo": "Nunes Marques garante à defesa acesso a delação usada contra o réu e suspende ação penal no STJ",
+      "resumo": "Negar acesso ao acordo de colaboração de corréu e anexos que embasaram a acusação contraria a Súmula Vinculante 14. Sigilo só com decisão fundamentada; ação fica suspensa até a defesa ter acesso.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-03/nunes-marques-garante-acesso-de-reu-a-delacao-e-suspende-acao-penal-no-stj/"
+    },
+    {
       "id": "2026-12-03-ip-email-provas",
       "data": "2026-12-03",
       "unidade": "Jurisprudência – JFSP (Santos)",
@@ -342,24 +360,6 @@
       "resumo": "Coronel da reserva da PM, ele chefia a Administração Penitenciária desde 2023 e seguirá no cargo. Sindicato dos policiais penais criticou a escolha, citando a superlotação das unidades.",
       "fonte": "Repórter Diário (Estadão Conteúdo)",
       "url": "https://www.reporterdiario.com.br/noticia/3931759/em-sp-tarcisio-confirma-nomes-no-desenvolvimento-social-e-na-administracao-penitenciaria/"
-    },
-    {
-      "id": "2026-11-19-pericia-videos",
-      "data": "2026-11-19",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "5ª Turma do STJ: sem indício concreto de adulteração, perícia em vídeo de câmera pode ser negada",
-      "resumo": "Imagens extraídas com ata notarial e condenação apoiada também em depoimentos afastaram a tese de quebra da cadeia de custódia (arts. 158-A e 158-B do CPP). Turma distinguiu caso com sinais de edição.",
-      "fonte": "Migalhas",
-      "url": "https://www.migalhas.com.br/quentes/468983/stj-nega-pericia-em-videos-de-homem-que-agrediu-mulher-em-academia"
-    },
-    {
-      "id": "2026-11-19-itatiba-presidio-federal",
-      "data": "2026-11-19",
-      "unidade": "Sistema prisional de SP",
-      "titulo": "Justiça recebe denúncia contra célula do PCC que vigiava a polícia e manda líder a presídio federal",
-      "resumo": "Denúncia do Gaeco contra nove acusados de manter 28 câmeras para monitorar PM e GCM em Itatiba foi recebida em 10/11. Oito tiveram preventiva decretada e o apontado líder será transferido a presídio federal.",
-      "fonte": "Porto Ferreira Hoje",
-      "url": "https://www.portoferreirahoje.com.br/noticia/2026/11/19/pcc-mantinha-28-cameras-para-monitorar-policiais-24-horas-por-dia-em-itatiba-sp/"
     }
   ]
 }
