@@ -29,6 +29,15 @@
       "url": "https://conjur.com.br/2026-dez-03/obter-endereco-eletronico-e-ip-sem-autorizacao-judicial-anula-provas/"
     },
     {
+      "id": "2026-12-02-gratuidade-revisao",
+      "data": "2026-12-02",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "STJ: ter advogado particular não impede justiça gratuita em revisão criminal",
+      "resumo": "A 5ª Turma, por unanimidade, aplicou o Tema 1.178 e concedeu a gratuidade a condenado que ajuizou revisão criminal: sem dados concretos, a contratação de defensor não afasta a presunção de hipossuficiência.",
+      "fonte": "Migalhas",
+      "url": "https://www.migalhas.com.br/quentes/469721/stj-assistencia-por-advogado-particular-nao-afasta-justica-gratuita"
+    },
+    {
       "id": "2026-12-02-stj-pro-reo",
       "data": "2026-12-02",
       "unidade": "Jurisprudência – STJ",
@@ -72,6 +81,15 @@
       "resumo": "Ministro Alexandre de Moraes reverteu condenação definitiva de quase 7 anos por tráfico, com nova leitura jurídica dos fatos já provados, à luz do Tema 506 (porte de maconha).",
       "fonte": "Conjur",
       "url": "https://conjur.com.br/2026-dez-02/habeas-corpus-pode-reverter-condenacao-definitiva-por-trafico-sem-novas-provas/"
+    },
+    {
+      "id": "2026-12-01-trafico-sem-apreensao",
+      "data": "2026-12-01",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "STJ restabelece ação por tráfico contra policial acusado de escoltar carga não apreendida",
+      "resumo": "A 6ª Turma, por unanimidade, reformou decisão e destrancou a acusação de tráfico contra policial civil acusado de receber propina para escoltar caminhão com droga; a falta de apreensão da carga não bastou para trancar.",
+      "fonte": "Migalhas",
+      "url": "https://www.migalhas.com.br/quentes/469614/stj-destranca-acao-por-trafico-contra-policial-mesmo-sem-apreensao-da-carga"
     },
     {
       "id": "2026-12-01-apelacao-adesiva",
@@ -342,24 +360,6 @@
       "resumo": "Núcleo 4.0 concedeu HC: sem apuração da infração no prazo da Resolução SAP 144/2010, a regressão cautelar vira antecipação de pena e não pode subsistir.",
       "fonte": "Conjur",
       "url": "https://conjur.com.br/2026-nov-20/demora-em-apuracao-de-infracao-desfaz-regressao-cautelar-de-pena/"
-    },
-    {
-      "id": "2026-11-19-guarulhos-prazos",
-      "data": "2026-11-19",
-      "unidade": "Sistema prisional de SP",
-      "titulo": "TJSP suspende prazos e atendimento da UPJ I Cível de Guarulhos de 14 a 18/12 para migrar ao eproc",
-      "resumo": "Medida atinge a 1ª à 4ª Varas Cíveis de Guarulhos; urgências e audiências já designadas são mantidas. Depois, a distribuição passa a ser só pelo eproc.",
-      "fonte": "OAB SP – Jornal da Advocacia",
-      "url": "https://www.oabsp.org.br/jornaldaadvocacia/26-11-19-1633-tjsp-suspende-prazos-e-atendimento-em-unidade-de-guarulhos-para-migracao-ao-eproc"
-    },
-    {
-      "id": "2026-11-19-streifinger-sap",
-      "data": "2026-11-19",
-      "unidade": "Sistema prisional de SP",
-      "titulo": "Tarcísio mantém Marcello Streifinger no comando da SAP no segundo mandato, a partir de 2027",
-      "resumo": "Coronel da reserva da PM, ele chefia a Administração Penitenciária desde 2023 e seguirá no cargo. Sindicato dos policiais penais criticou a escolha, citando a superlotação das unidades.",
-      "fonte": "Repórter Diário (Estadão Conteúdo)",
-      "url": "https://www.reporterdiario.com.br/noticia/3931759/em-sp-tarcisio-confirma-nomes-no-desenvolvimento-social-e-na-administracao-penitenciaria/"
     }
   ]
 }
