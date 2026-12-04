@@ -38,6 +38,15 @@
       "url": "https://conjur.com.br/2026-dez-03/obter-endereco-eletronico-e-ip-sem-autorizacao-judicial-anula-provas/"
     },
     {
+      "id": "2026-12-02-hospital-cdp-guarulhos",
+      "data": "2026-12-02",
+      "unidade": "CDP II de Guarulhos",
+      "titulo": "STJ manda levar réu preso no CDP II de Guarulhos a hospital em até 48 h para exames",
+      "resumo": "Liminar parcial do ministro Rogerio Schietti determina escolta a hospital para avaliação médica após perda de peso relatada pela defesa; preventiva é mantida e o preso volta à unidade após alta.",
+      "fonte": "SP Diário",
+      "url": "https://spdiario.com.br/noticias/noticias-de-sp/stj-manda-levar-milton-leite-a-hospital-em-ate-48-horas-para-investigar-perda-de-peso.html"
+    },
+    {
       "id": "2026-12-02-embargos-hc",
       "data": "2026-12-02",
       "unidade": "Jurisprudência – STJ",
@@ -351,15 +360,6 @@
       "resumo": "Ministro do STJ reconsiderou decisão e mandou o TJSP conhecer HC contra falta grave: passados os 5 dias do agravo (Súmula 700/STF), o writ é via válida para ilegalidade manifesta, como no HC 104.190 do STF.",
       "fonte": "Conjur",
       "url": "https://conjur.com.br/2026-nov-21/falta-grave-pode-ser-discuta-em-hc-se-prazo-de-agravo-em-execucao-expirou/"
-    },
-    {
-      "id": "2026-11-20-trafico",
-      "data": "2026-11-20",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "STJ revoga preventiva: 13 gramas de droga não bastam para sustentar a gravidade do tráfico",
-      "resumo": "Em decisão de 17/11, o ministro Rogerio Schietti afastou prisão decretada no Tocantins por entender que a pequena quantidade apreendida não demonstra gravidade concreta capaz de justificar a custódia.",
-      "fonte": "Jornal Opção",
-      "url": "https://tocantins.jornalopcao.com.br/noticias/stj-derruba-prisao-por-trafico-no-tocantins-apos-justica-considerar-13-gramas-de-drogas-uma-grande-quantidade-605140/"
     }
   ]
 }
