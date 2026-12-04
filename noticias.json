@@ -2,6 +2,24 @@
   "atualizado": "2026-12-04",
   "itens": [
     {
+      "id": "2026-12-04-dosimetria",
+      "data": "2026-12-04",
+      "unidade": "Jurisprudência – STF",
+      "titulo": "STF: Moraes vota pela validade da Lei da Dosimetria; Toffoli e Gilmar acompanham",
+      "resumo": "Relator de quatro ações, Moraes rejeitou as teses de inconstitucionalidade da Lei 15.402/2026, que abranda penas de crimes contra a democracia. Julgamento virtual vai até 15/12.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-04/alexandre-admite-liberdade-do-congresso-e-vota-a-favor-da-lei-da-dosimetria/"
+    },
+    {
+      "id": "2026-12-03-domiciliar",
+      "data": "2026-12-03",
+      "unidade": "Sistema prisional de SP",
+      "titulo": "Família pede domiciliar humanitária a mãe condenada ao semiaberto e mantida presa na capital",
+      "resumo": "Ré primária, condenada por crime sem violência, cumpre pena longe da comarca da família; HC foi negado pela Justiça de SP e pedido de domiciliar no processo segue sem resposta.",
+      "fonte": "Brasil de Fato",
+      "url": "https://www.brasildefato.com.br/2026/12/03/familia-pede-prisao-domiciliar-humanitaria-para-mae-que-teve-filho-de-4-anos-morto-pela-pm/"
+    },
+    {
       "id": "2026-12-03-juri-anulado",
       "data": "2026-12-03",
       "unidade": "Jurisprudência – TJSP",
@@ -342,24 +360,6 @@
       "resumo": "Especial do STJ consolida a atuação da Defensoria como custos vulnerabilis: na execução penal, a 5ª Turma admite a intervenção em reforço à defesa técnica, sem substituir o advogado; não é automática.",
       "fonte": "STJ",
       "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/22112026-Custos-vulnerabilis-a-visao-do-STJ-sobre-a-atuacao-da-Defensoria-Publica-na-defesa-dos-vulneraveis---.aspx"
-    },
-    {
-      "id": "2026-11-21-injuria-cameras",
-      "data": "2026-11-21",
-      "unidade": "Jurisprudência – TJSP",
-      "titulo": "TJSP: falta de imagens de câmeras não basta para afastar condenação amparada em testemunhas",
-      "resumo": "A 14ª Câmara Criminal, por maioria, rejeitou alegação de cerceamento de defesa pela ausência de gravações e manteve condenação por injúria racial em Lins, com base em testemunhas presenciais.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-nov-21/tj-sp-condena-homem-por-injuria-racial-contra-porteiro-de-hospital/"
-    },
-    {
-      "id": "2026-11-21-hc-falta-grave",
-      "data": "2026-11-21",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "STJ: vencido o prazo do agravo em execução, falta grave pode ser discutida por habeas corpus",
-      "resumo": "Ministro do STJ reconsiderou decisão e mandou o TJSP conhecer HC contra falta grave: passados os 5 dias do agravo (Súmula 700/STF), o writ é via válida para ilegalidade manifesta, como no HC 104.190 do STF.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-nov-21/falta-grave-pode-ser-discuta-em-hc-se-prazo-de-agravo-em-execucao-expirou/"
     }
   ]
 }
