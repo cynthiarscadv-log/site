@@ -1,6 +1,15 @@
 {
-  "atualizado": "2026-12-03",
+  "atualizado": "2026-12-04",
   "itens": [
+    {
+      "id": "2026-12-03-juri-anulado",
+      "data": "2026-12-03",
+      "unidade": "Jurisprudência – TJSP",
+      "titulo": "TJSP anula, por unanimidade, júri que absolveu ex-PM pela morte de lutador e manda fazer novo júri",
+      "resumo": "A 8ª Câmara Criminal acolheu recursos do MP e da assistência de acusação contra o veredito de 2025, que aceitou legítima defesa. Novo júri sem data; defesa vai ao STJ e ao STF.",
+      "fonte": "Metrópoles",
+      "url": "https://www.metropoles.com/colunas/rogerio-pagnan/tj-sp-anula-juri-que-absolveu-tenente-da-pm-pela-morte-de-leandro-lo"
+    },
     {
       "id": "2026-12-03-aviso-advogado",
       "data": "2026-12-03",
@@ -27,6 +36,15 @@
       "resumo": "6ª Vara Federal de Santos entendeu que e-mail e IP não são mero dado cadastral (art. 10, §3º, Marco Civil) e exigem autorização judicial. Sem as provas derivadas, faltou indício mínimo de autoria.",
       "fonte": "Conjur",
       "url": "https://conjur.com.br/2026-dez-03/obter-endereco-eletronico-e-ip-sem-autorizacao-judicial-anula-provas/"
+    },
+    {
+      "id": "2026-12-02-embargos-hc",
+      "data": "2026-12-02",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "STJ: acórdão de HC ou mandado de segurança não serve de paradigma em embargos de divergência",
+      "resumo": "Por maioria, a Corte Especial manteve a restrição e rejeitou proposta de superar a jurisprudência defensiva. Teses das turmas criminais firmadas em HC não abrem essa via recursal.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-02/stj-rejeita-embargos-de-divergencia-baseados-em-hc-ou-mandado-de-seguranca/"
     },
     {
       "id": "2026-12-02-gratuidade-revisao",
@@ -342,24 +360,6 @@
       "resumo": "Em decisão de 17/11, o ministro Rogerio Schietti afastou prisão decretada no Tocantins por entender que a pequena quantidade apreendida não demonstra gravidade concreta capaz de justificar a custódia.",
       "fonte": "Jornal Opção",
       "url": "https://tocantins.jornalopcao.com.br/noticias/stj-derruba-prisao-por-trafico-no-tocantins-apos-justica-considerar-13-gramas-de-drogas-uma-grande-quantidade-605140/"
-    },
-    {
-      "id": "2026-11-20-juri-demonio-prejuizo",
-      "data": "2026-11-20",
-      "unidade": "Jurisprudência – TJSP",
-      "titulo": "TJSP: termo \"demônio\" dito pela defesa no júri não anula absolvição sem prova de prejuízo",
-      "resumo": "A 12ª Câmara Criminal negou apelação do MP contra júri de Presidente Prudente: a expressão usada pelo advogado na tréplica não basta para anular o veredito, pois nulidade no júri exige prejuízo efetivo.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-nov-20/tj-sp-nao-ve-prejuizo-no-uso-do-termo-demonio-em-juri-e-mantem-absolvicao/"
-    },
-    {
-      "id": "2026-11-20-regressao-cautelar",
-      "data": "2026-11-20",
-      "unidade": "Jurisprudência – TJSP",
-      "titulo": "TJSP: demora em apurar falta disciplinar desfaz regressão cautelar e devolve preso ao semiaberto",
-      "resumo": "Núcleo 4.0 concedeu HC: sem apuração da infração no prazo da Resolução SAP 144/2010, a regressão cautelar vira antecipação de pena e não pode subsistir.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-nov-20/demora-em-apuracao-de-infracao-desfaz-regressao-cautelar-de-pena/"
     }
   ]
 }
