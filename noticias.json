@@ -2,6 +2,15 @@
   "atualizado": "2026-12-04",
   "itens": [
     {
+      "id": "2026-12-04-chsp-guarulhos",
+      "data": "2026-12-04",
+      "unidade": "CDP II de Guarulhos",
+      "titulo": "Justiça de SP manda levar réu preso no CDP II de Guarulhos ao hospital do sistema penitenciário",
+      "resumo": "Decisão de 4/12 determina remoção imediata ao CHSP e exige laudo com exames, diagnóstico e avaliação de internação. Antes, o STJ já havia ordenado avaliação médica em 48 h.",
+      "fonte": "Metrópoles",
+      "url": "https://www.metropoles.com/colunas/rogerio-pagnan/justica-manda-levar-milton-leite-a-hospital-do-sistema-prisional"
+    },
+    {
       "id": "2026-12-04-dosimetria",
       "data": "2026-12-04",
       "unidade": "Jurisprudência – STF",
@@ -9,6 +18,15 @@
       "resumo": "Relator de quatro ações, Moraes rejeitou as teses de inconstitucionalidade da Lei 15.402/2026, que abranda penas de crimes contra a democracia. Julgamento virtual vai até 15/12.",
       "fonte": "Conjur",
       "url": "https://conjur.com.br/2026-dez-04/alexandre-admite-liberdade-do-congresso-e-vota-a-favor-da-lei-da-dosimetria/"
+    },
+    {
+      "id": "2026-12-03-anpp-vitima",
+      "data": "2026-12-03",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "3ª Seção do STJ vai definir se a vítima pode recorrer da decisão que homologa ANPP",
+      "resumo": "Caso de receptação em que o acordo não previu reparação do dano; o TJ-CE negou legitimidade à vítima. A tese fixada valerá para todos os processos com ANPP.",
+      "fonte": "Consultor Jurídico",
+      "url": "https://conjur.com.br/2026-dez-03/stj-julga-se-vitima-pode-recorrer-contra-homologacao-de-anpp/"
     },
     {
       "id": "2026-12-03-domiciliar",
@@ -342,24 +360,6 @@
       "resumo": "Relator defende aplicar causas de aumento uma sobre a outra; Schietti propõe somar as frações e aplicá-las de uma vez. Placar está 1 a 1 e não há tese fixada; vale prequestionar o tema.",
       "fonte": "Gazeta do Povo",
       "url": "https://www.gazetadopovo.com.br/republica/julgamento-no-stj-pode-mudar-calculo-e-limitar-aumento-de-penas-entenda/"
-    },
-    {
-      "id": "2026-11-23-prisao-apos-hc",
-      "data": "2026-11-23",
-      "unidade": "Jurisprudência – TJSP",
-      "titulo": "TJSP: Estado indeniza preso mantido 8 dias após HC, mesmo com detração na pena posterior",
-      "resumo": "4ª Turma Recursal de Fazenda Pública fixou R$ 10 mil por danos morais a homem mantido preso após ordem de habeas corpus; descontar o período em condenação posterior não afasta a indenização.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-nov-23/prisao-irregular-pode-detrair-pena-posterior-e-tambem-gerar-danos-morais/"
-    },
-    {
-      "id": "2026-11-22-custos-vulnerabilis",
-      "data": "2026-11-22",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "STJ reúne precedentes: Defensoria pode atuar na execução penal mesmo com advogado constituído",
-      "resumo": "Especial do STJ consolida a atuação da Defensoria como custos vulnerabilis: na execução penal, a 5ª Turma admite a intervenção em reforço à defesa técnica, sem substituir o advogado; não é automática.",
-      "fonte": "STJ",
-      "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/22112026-Custos-vulnerabilis-a-visao-do-STJ-sobre-a-atuacao-da-Defensoria-Publica-na-defesa-dos-vulneraveis---.aspx"
     }
   ]
 }
