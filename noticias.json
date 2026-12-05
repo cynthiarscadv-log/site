@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-04",
+  "atualizado": "2026-12-05",
   "itens": [
     {
       "id": "2026-12-04-chsp-guarulhos",
@@ -18,6 +18,15 @@
       "resumo": "Relator de quatro ações, Moraes rejeitou as teses de inconstitucionalidade da Lei 15.402/2026, que abranda penas de crimes contra a democracia. Julgamento virtual vai até 15/12.",
       "fonte": "Conjur",
       "url": "https://conjur.com.br/2026-dez-04/alexandre-admite-liberdade-do-congresso-e-vota-a-favor-da-lei-da-dosimetria/"
+    },
+    {
+      "id": "2026-12-03-revisao-digitais",
+      "data": "2026-12-03",
+      "unidade": "Jurisprudência – TJSP",
+      "titulo": "TJSP nega revisão criminal mesmo com laudo de digitais e localização favoráveis ao condenado",
+      "resumo": "3º Grupo de Câmaras Criminais manteve pena de 25 anos por roubo em Bertioga: para o colegiado, o reconhecimento pelas vítimas e demais provas sustentam a condenação, apesar de laudo papiloscópico e dados de celular.",
+      "fonte": "Metrópoles",
+      "url": "https://www.metropoles.com/sao-paulo/tjsp-nega-revisao-criminal-a-homem-que-diz-ter-sido-confundido-com-ladrao"
     },
     {
       "id": "2026-12-03-anpp-vitima",
@@ -351,15 +360,6 @@
       "resumo": "Presos do raio 6 se recusaram a voltar às celas, montaram barricada e tentaram atear fogo; a intervenção rápida controlou a ação. A unidade tem 2.298 presos para 1.278 vagas.",
       "fonte": "AgoraVale",
       "url": "https://agoravale.com.br/noticias/policial/motim-envolvendo-21-detentos-mobilizou-equipes-de-seguranca-da-penitenciaria-i-de-tremembe"
-    },
-    {
-      "id": "2026-11-23-majorantes-cascata",
-      "data": "2026-11-23",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "3ª Seção do STJ se divide sobre majorantes em cascata; tese pode reduzir penas (Tema 1.422)",
-      "resumo": "Relator defende aplicar causas de aumento uma sobre a outra; Schietti propõe somar as frações e aplicá-las de uma vez. Placar está 1 a 1 e não há tese fixada; vale prequestionar o tema.",
-      "fonte": "Gazeta do Povo",
-      "url": "https://www.gazetadopovo.com.br/republica/julgamento-no-stj-pode-mudar-calculo-e-limitar-aumento-de-penas-entenda/"
     }
   ]
 }
