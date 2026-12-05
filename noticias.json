@@ -20,6 +20,15 @@
       "url": "https://conjur.com.br/2026-dez-04/alexandre-admite-liberdade-do-congresso-e-vota-a-favor-da-lei-da-dosimetria/"
     },
     {
+      "id": "2026-12-03-emenda142",
+      "data": "2026-12-03",
+      "unidade": "Sistema prisional de SP",
+      "titulo": "EC 142 é promulgada: Constituição passa a prever Sistema de Políticas Penais e a Polícia Penal",
+      "resumo": "Emenda da Segurança Pública, publicada em 3/12, cria o Sistema de Políticas Penais, define funções das polícias penais na custódia e prevê regime mais duro a líderes de facção, a depender de lei.",
+      "fonte": "Tribuna do Sertão",
+      "url": "https://www.tribunadosertao.com.br/politica/2026/12/03/1036237-promulgada-emenda-da-seguranca-publica-e-lula-cria-ministerio-para-a-area"
+    },
+    {
       "id": "2026-12-03-revisao-digitais",
       "data": "2026-12-03",
       "unidade": "Jurisprudência – TJSP",
@@ -351,15 +360,6 @@
       "resumo": "Em HC, desembargador do TJSP revogou preventiva de acusado de embriaguez ao volante e desobediência: as penas máximas somadas não atingem o patamar do art. 313, I, do CPP e o réu é primário.",
       "fonte": "Conjur",
       "url": "https://conjur.com.br/2026-nov-24/pena-maxima-inferior-a-quatro-anos-impede-decretacao-de-prisao-preventiva/"
-    },
-    {
-      "id": "2026-11-23-motim-tremembe",
-      "data": "2026-11-23",
-      "unidade": "Penitenciária I de Tremembé",
-      "titulo": "Motim com 21 presos na P1 de Tremembé termina com cinco feridos leves e envolvidos no disciplinar",
-      "resumo": "Presos do raio 6 se recusaram a voltar às celas, montaram barricada e tentaram atear fogo; a intervenção rápida controlou a ação. A unidade tem 2.298 presos para 1.278 vagas.",
-      "fonte": "AgoraVale",
-      "url": "https://agoravale.com.br/noticias/policial/motim-envolvendo-21-detentos-mobilizou-equipes-de-seguranca-da-penitenciaria-i-de-tremembe"
     }
   ]
 }
