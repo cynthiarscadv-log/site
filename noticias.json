@@ -1,6 +1,24 @@
 {
-  "atualizado": "2026-12-05",
+  "atualizado": "2026-12-06",
   "itens": [
+    {
+      "id": "2026-12-05-agio",
+      "data": "2026-12-05",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "STJ: ágio interno declarado ao Fisco não configura crime tributário; 5ª Turma absolve empresário",
+      "resumo": "Por maioria, a 5ª Turma concedeu HC e afastou condenação por declaração falsa: a lei da época não vedava o ágio interno e a amortização foi informada ao Fisco, sem dolo de fraude.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-05/stj-afasta-crime-tributario-em-amortizacao-de-agio-interno-glosada-pelo-fisco/"
+    },
+    {
+      "id": "2026-12-05-gutenberg",
+      "data": "2026-12-05",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "STJ revoga preventivas de 15 réus: decreto usou justificativa genérica, sem individualizar prisões",
+      "resumo": "Em HC concedido de ofício na Operação Gutenberg (MS), ministro do STJ viu fundamentação única para todos os presos e trocou a prisão por cautelares, como tornozeleira e entrega de passaporte.",
+      "fonte": "Correio do Estado",
+      "url": "https://correiodoestado.com.br/cidades/2026/12/05/gutenberg-ministro-do-stj-concede-habeas-corpus-a-reus-de-desvio-milionario.html"
+    },
     {
       "id": "2026-12-04-chsp-guarulhos",
       "data": "2026-12-04",
@@ -342,24 +360,6 @@
       "resumo": "Pesquisa Pronta do STJ reúne precedentes: a retratação isolada não basta para desconstituir a condenação se estiver dissociada do restante do conjunto probatório dos autos.",
       "fonte": "STJ",
       "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/24112026-Pesquisa-Pronta-destaca-tese-sobre-retratacao-da-vitima-e-absolvicao-em-revisao-criminal.aspx"
-    },
-    {
-      "id": "2026-11-24-laudo-prova-indireta",
-      "data": "2026-11-24",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "STJ: falta de exame de corpo de delito não impede provar lesão corporal contra a mulher",
-      "resumo": "Informativo 911: a materialidade pode ser comprovada pela palavra da vítima corroborada por fotos e testemunhas, sem depender de ela ter ido à perícia; desclassificação para vias de fato foi afastada.",
-      "fonte": "STJ – Informativo de Jurisprudência nº 911",
-      "url": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/"
-    },
-    {
-      "id": "2026-11-24-preventiva-pena-maxima",
-      "data": "2026-11-24",
-      "unidade": "Jurisprudência – TJSP",
-      "titulo": "TJSP: soma de penas máximas abaixo de 4 anos impede preventiva de réu primário",
-      "resumo": "Em HC, desembargador do TJSP revogou preventiva de acusado de embriaguez ao volante e desobediência: as penas máximas somadas não atingem o patamar do art. 313, I, do CPP e o réu é primário.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-nov-24/pena-maxima-inferior-a-quatro-anos-impede-decretacao-de-prisao-preventiva/"
     }
   ]
 }
