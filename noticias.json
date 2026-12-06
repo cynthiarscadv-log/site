@@ -2,6 +2,15 @@
   "atualizado": "2026-12-06",
   "itens": [
     {
+      "id": "2026-12-06-progressao",
+      "data": "2026-12-06",
+      "unidade": "Jurisprudência – TJSP",
+      "titulo": "TJSP: preventiva em outro processo não impede, por si só, progressão ao semiaberto",
+      "resumo": "Desembargador do Núcleo 4.0 concede tutela recursal: a cautelar não equivale a falta disciplinar e, no caso, a preventiva de 2015 já tinha alvará de soltura desde 2018.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-06/prisao-preventiva-em-outro-processo-nao-impede-progressao-de-regime/"
+    },
+    {
       "id": "2026-12-06-dosimetria-maioria",
       "data": "2026-12-06",
       "unidade": "Jurisprudência – STF",
@@ -351,15 +360,6 @@
       "resumo": "Ministro Carlos Pires Brandão reformou decisão do TJ-CE: o salvo-conduto não pode depender de exigências sem base legal, como especialidade do prescritor, tempo mínimo de tratamento ou prova de hipossuficiência.",
       "fonte": "Conjur",
       "url": "https://conjur.com.br/2026-nov-25/salvo-conduto-para-cannabis-dispensa-medico-especialista-e-terapia-previa/"
-    },
-    {
-      "id": "2026-11-24-domiciliar-quadripartite",
-      "data": "2026-11-24",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "STJ divide prisão domiciliar em quatro espécies e exige reavaliação periódica de ofício",
-      "resumo": "Informativo 911: na domiciliar substitutiva do cárcere e na por falta de estabelecimento adequado, o juízo da execução deve reavaliar a medida periodicamente; o albergue domiciliar dispensa.",
-      "fonte": "Informativo STJ 911 (via Damásio Jurisprudência)",
-      "url": "https://juris.damasio.com.br/jurisprudencia/julgado/911/prisao-domiciliar"
     }
   ]
 }
