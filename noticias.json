@@ -2,6 +2,15 @@
   "atualizado": "2026-12-06",
   "itens": [
     {
+      "id": "2026-12-06-dosimetria-maioria",
+      "data": "2026-12-06",
+      "unidade": "Jurisprudência – STF",
+      "titulo": "STF forma maioria (6 a 0) para declarar constitucional a Lei da Dosimetria (Lei 15.402/2026)",
+      "resumo": "Com o voto de Flávio Dino, com ressalvas, o Plenário virtual somou seis votos com o relator, Alexandre de Moraes. A sessão vai até 15/12 e ainda cabe pedido de vista ou destaque.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-06/stf-forma-maioria-para-declarar-constitucional-a-lei-da-dosimetria/"
+    },
+    {
       "id": "2026-12-05-agio",
       "data": "2026-12-05",
       "unidade": "Jurisprudência – STJ",
@@ -18,6 +27,15 @@
       "resumo": "Em HC concedido de ofício na Operação Gutenberg (MS), ministro do STJ viu fundamentação única para todos os presos e trocou a prisão por cautelares, como tornozeleira e entrega de passaporte.",
       "fonte": "Correio do Estado",
       "url": "https://correiodoestado.com.br/cidades/2026/12/05/gutenberg-ministro-do-stj-concede-habeas-corpus-a-reus-de-desvio-milionario.html"
+    },
+    {
+      "id": "2026-12-04-riopreto",
+      "data": "2026-12-04",
+      "unidade": "Sistema prisional de SP",
+      "titulo": "Preso de 34 anos passa mal em centro de detenção de Rio Preto e morre no Hospital de Base",
+      "resumo": "Ele chegou ao hospital sem sinais de circulação e não resistiu à reanimação. Os exames não apontaram a causa da parada cardíaca, e a Polícia Civil registrou o caso como morte suspeita.",
+      "fonte": "Notícias Noroeste",
+      "url": "https://www.noticiasnoroeste.com.br/detento-de-34-anos-morre-no-hospital-de-base-de-sao-jose-do-rio-preto-sp-apos-parada-cardiorrespiratoria/"
     },
     {
       "id": "2026-12-04-chsp-guarulhos",
@@ -342,24 +360,6 @@
       "resumo": "Informativo 911: na domiciliar substitutiva do cárcere e na por falta de estabelecimento adequado, o juízo da execução deve reavaliar a medida periodicamente; o albergue domiciliar dispensa.",
       "fonte": "Informativo STJ 911 (via Damásio Jurisprudência)",
       "url": "https://juris.damasio.com.br/jurisprudencia/julgado/911/prisao-domiciliar"
-    },
-    {
-      "id": "2026-11-24-furto",
-      "data": "2026-11-24",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "6ª Turma do STJ: pequeno valor no furto privilegiado considera só o bem, não danos acessórios",
-      "resumo": "No REsp 2.294.353-PR (Informativo 911), a Turma afastou o uso de gastos com conserto de alarme e janela para negar o privilégio do art. 155, § 2º, do CP: conta apenas o valor da coisa subtraída.",
-      "fonte": "STJ – Informativo 911 (Damásio)",
-      "url": "https://juris.damasio.com.br/jurisprudencia/julgado/911/furto-qualificado-pelo-rompimento-de-obstaculo-e-escalada"
-    },
-    {
-      "id": "2026-11-24-retratacao-revisao",
-      "data": "2026-11-24",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "STJ: retratação da vítima sem apoio nas demais provas não leva à absolvição em revisão criminal",
-      "resumo": "Pesquisa Pronta do STJ reúne precedentes: a retratação isolada não basta para desconstituir a condenação se estiver dissociada do restante do conjunto probatório dos autos.",
-      "fonte": "STJ",
-      "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/24112026-Pesquisa-Pronta-destaca-tese-sobre-retratacao-da-vitima-e-absolvicao-em-revisao-criminal.aspx"
     }
   ]
 }
