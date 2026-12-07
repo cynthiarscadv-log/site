@@ -1,6 +1,15 @@
 {
-  "atualizado": "2026-12-06",
+  "atualizado": "2026-12-07",
   "itens": [
+    {
+      "id": "2026-12-06-reconhecimento",
+      "data": "2026-12-06",
+      "unidade": "Jurisprudência – TJSP",
+      "titulo": "TJSP derruba condenação baseada em reconhecimento fotográfico feito fora do art. 226 do CPP",
+      "resumo": "Fotos foram mostradas às vítimas uma a uma, uma delas por aplicativo de celular. Com base no Tema 1.258 do STJ, que torna obrigatório o rito do art. 226, a condenação foi derrubada.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-06/falha-em-regras-de-reconhecimento-fotografico-invalida-condenacao/"
+    },
     {
       "id": "2026-12-06-progressao",
       "data": "2026-12-06",
@@ -351,15 +360,6 @@
       "resumo": "Pedidos de indulto passaram de 1.181 para 4.308 em um ano, após o STF validar o indulto de 2022. SP, com 30% das execuções do país, conclui a migração ao SEEU em 2026.",
       "fonte": "Conjur",
       "url": "https://conjur.com.br/2026-nov-25/execucao-penal-e-violencia-contra-a-mulher-desafiam-a-justica-criminal-paulista/"
-    },
-    {
-      "id": "2026-11-25-cannabis-salvo-conduto",
-      "data": "2026-11-25",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "STJ: salvo-conduto para cannabis medicinal não exige médico especialista nem terapia prévia",
-      "resumo": "Ministro Carlos Pires Brandão reformou decisão do TJ-CE: o salvo-conduto não pode depender de exigências sem base legal, como especialidade do prescritor, tempo mínimo de tratamento ou prova de hipossuficiência.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-nov-25/salvo-conduto-para-cannabis-dispensa-medico-especialista-e-terapia-previa/"
     }
   ]
 }
