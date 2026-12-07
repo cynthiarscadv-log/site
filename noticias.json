@@ -2,6 +2,15 @@
   "atualizado": "2026-12-07",
   "itens": [
     {
+      "id": "2026-12-07-juri-agravantes",
+      "data": "2026-12-07",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "STJ (3ª Seção): agravantes e atenuantes no Júri só entram na pena se debatidas em plenário",
+      "resumo": "Tese fixada por unanimidade em julgamento virtual encerrado em 2/12. Na confissão, basta tê-la feito diante dos jurados ou ser alegada pela defesa nos debates; não basta constar dos autos.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-07/agravantes-e-atenuantes-dependem-de-debate-frente-ao-juri-decide-stj/"
+    },
+    {
       "id": "2026-12-06-reconhecimento",
       "data": "2026-12-06",
       "unidade": "Jurisprudência – TJSP",
@@ -351,15 +360,6 @@
       "resumo": "Entre 13/10 e 24/11, 3.941 aparelhos foram desativados por IMEI via Anatel, sem ordem judicial, com base em decreto de outubro. Só quatro estados usam o sistema; São Paulo não está entre eles.",
       "fonte": "Brasil 247",
       "url": "https://www.brasil247.com/brasil/governo-bloqueia-quase-4-mil-celulares-em-presidios-em-menos-de-50-dias/"
-    },
-    {
-      "id": "2026-11-25-conta-laranja",
-      "data": "2026-11-25",
-      "unidade": "Jurisprudência – TJSP",
-      "titulo": "Vara de Sertãozinho aplica retroativamente o crime de cessão de conta e afasta furto e lavagem",
-      "resumo": "Sem prova de participação no golpe nem domínio da lavagem, juiz desclassificou a acusação para o novo crime de cessão de conta (Lei 15.397/2026), lei mais benéfica que retroage.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-nov-25/novo-crime-de-cessao-de-conta-laranja-desclassifica-furto-e-lavagem-de-dinheiro/"
     }
   ]
 }
