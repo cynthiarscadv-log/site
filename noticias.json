@@ -218,6 +218,15 @@
       "url": "https://conjur.com.br/2026-dez-02/habeas-corpus-pode-reverter-condenacao-definitiva-por-trafico-sem-novas-provas/"
     },
     {
+      "id": "2026-12-01-pronuncia",
+      "data": "2026-12-01",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "5ª Turma do STJ, por 3 a 2, restabelece pronúncia mesmo com testemunha recuando em juízo",
+      "resumo": "Para a maioria, a pronúncia não se apoiava só em prova do inquérito ou testemunho indireto. Decisão destoa da linha do STJ, e o tema está afetado à 3ª Seção (Tema 1.260).",
+      "fonte": "Migalhas",
+      "url": "https://www.migalhas.com.br/quentes/469586/5-turma-do-stj-manda-reu-a-juri-apesar-de-testemunha-mudar-depoimento"
+    },
+    {
       "id": "2026-12-01-trafico-sem-apreensao",
       "data": "2026-12-01",
       "unidade": "Jurisprudência – STJ",
@@ -351,15 +360,6 @@
       "resumo": "Sem prova de participação no golpe nem domínio da lavagem, juiz desclassificou a acusação para o novo crime de cessão de conta (Lei 15.397/2026), lei mais benéfica que retroage.",
       "fonte": "Conjur",
       "url": "https://conjur.com.br/2026-nov-25/novo-crime-de-cessao-de-conta-laranja-desclassifica-furto-e-lavagem-de-dinheiro/"
-    },
-    {
-      "id": "2026-11-25-anuario-execucao",
-      "data": "2026-11-25",
-      "unidade": "Sistema prisional de SP",
-      "titulo": "Anuário: pedidos de indulto em SP sobem 265% e execução penal é 31% da Seção Criminal do TJSP",
-      "resumo": "Pedidos de indulto passaram de 1.181 para 4.308 em um ano, após o STF validar o indulto de 2022. SP, com 30% das execuções do país, conclui a migração ao SEEU em 2026.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-nov-25/execucao-penal-e-violencia-contra-a-mulher-desafiam-a-justica-criminal-paulista/"
     }
   ]
 }
