@@ -158,6 +158,7 @@ footer h2 { font-family: var(--display); font-size: clamp(32px, 4.4vw, 46px); fo
 .news-follow a:hover { text-decoration: underline; }
 .fine { font-size: 12.5px; color: var(--band-soft); }
 </style>
+<link rel="alternate" type="application/rss+xml" title="CRSC Logística Penal — Notícias" href="/feed.xml">
 </head>
 <body>
 
@@ -376,6 +377,7 @@ footer h2 { font-family: var(--display); font-size: clamp(32px, 4.4vw, 46px); fo
       if (data.atualizado) meta.textContent = "Atualizado em " + fmt(data.atualizado) + ". Notícias de fontes públicas, sempre com link para a reportagem original.";
       items.forEach(function (i) {
         var art = el("article", "item");
+        if (i.id) art.id = i.id;
         var t = el("time", null, fmt(i.data)); t.setAttribute("datetime", i.data || "");
         var body = el("div", "body");
         if (i.unidade) body.appendChild(el("span", "unit", i.unidade));
@@ -386,6 +388,10 @@ footer h2 { font-family: var(--display); font-size: clamp(32px, 4.4vw, 46px); fo
         body.appendChild(a);
         art.appendChild(t); art.appendChild(body); box.appendChild(art);
       });
+      if (location.hash.length > 1) {
+        var alvo = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+        if (alvo) alvo.scrollIntoView({ block: "center" });
+      }
     })
     .catch(function () {
       box.textContent = "";
