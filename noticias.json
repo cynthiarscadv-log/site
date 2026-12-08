@@ -2,6 +2,24 @@
   "atualizado": "2026-12-08",
   "itens": [
     {
+      "id": "2026-12-08-juri-preparacao",
+      "data": "2026-12-08",
+      "unidade": "Jurisprudência – TJRS",
+      "titulo": "TJ-RS anula Júri por falta de tempo para a nova defesa se preparar",
+      "resumo": "3ª Câmara Criminal viu cerceamento: advogados assumiram às vésperas do plenário, o adiamento foi negado e não havia prova de intimação pessoal da ré sobre a data. Novo júri.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-08/tj-rs-anula-juri-por-falta-de-tempo-de-preparacao-para-a-defesa/"
+    },
+    {
+      "id": "2026-12-08-saidinha-boato",
+      "data": "2026-12-08",
+      "unidade": "Sistema prisional de SP",
+      "titulo": "É falso alerta sobre soltura de 50 mil presos na \"saidinha\" de fim de ano",
+      "resumo": "Checagem não achou alerta de polícias sobre saída temporária em 2026; nº de beneficiados não foi divulgado. Em SP, o calendário do Deecrim prevê a saída de 23/12 a 3/1, com decisão judicial caso a caso.",
+      "fonte": "Agência Lupa",
+      "url": "https://www.agencialupa.org/verificacao/2026/12/08/e-falso-que-policias-emitiram-alerta-por-saidinhas-de-fim-de-ano/"
+    },
+    {
       "id": "2026-12-07-semiaberto-limeira",
       "data": "2026-12-07",
       "unidade": "CR de Limeira",
@@ -342,24 +360,6 @@
       "resumo": "Pelo Comunicado Conjunto 839/2026, a UPJ das 1ª a 3ª Varas Cíveis e a Vara da Família de Taboão da Serra terão prazos e atendimento suspensos; urgências e audiências marcadas seguem mantidas.",
       "fonte": "OAB SP – Jornal da Advocacia",
       "url": "https://www.oabsp.org.br/jornaldaadvocacia/26-11-27-1337-tjsp-suspende-prazos-e-atendimento-em-unidades-de-taboao-da-serra-e-guarulhos-para-migracao-ao-eproc"
-    },
-    {
-      "id": "2026-11-26-plantao-forum-federal",
-      "data": "2026-11-26",
-      "unidade": "Fórum Criminal Federal de SP",
-      "titulo": "Justiça Federal define plantão do Fórum Criminal de SP de 27/11 a 4/12",
-      "resumo": "Portaria nº 521 põe a 7ª Vara Federal Criminal no plantão semanal, das 19h de 27/11 ao meio-dia de 4/12. Só medidas urgentes que não podem esperar o expediente, conforme a Resolução CNJ 71/2009.",
-      "fonte": "OAB SP – Jornal da Advocacia",
-      "url": "https://www.oabsp.org.br/jornaldaadvocacia/26-11-26-1341-portaria-n-define-escala-de-plantao-do-forum-criminal-de-sao-paulo"
-    },
-    {
-      "id": "2026-11-26-gaeco-nacional",
-      "data": "2026-11-26",
-      "unidade": "Jurisprudência – STF",
-      "titulo": "STF valida, por unanimidade, resolução do MPF que criou o Gaeco Nacional (ADI 7784)",
-      "resumo": "Plenário virtual entendeu que a norma trata de organização administrativa do MPF, não cria novas atribuições investigatórias e tem atuação cooperativa com o procurador natural do caso.",
-      "fonte": "STF",
-      "url": "https://noticias.stf.jus.br/postsnoticias/stf-reconhece-validade-de-resolucao-que-criou-gaeco-nacional/"
     }
   ]
 }
