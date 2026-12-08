@@ -2,6 +2,15 @@
   "atualizado": "2026-12-08",
   "itens": [
     {
+      "id": "2026-12-07-semiaberto-limeira",
+      "data": "2026-12-07",
+      "unidade": "CR de Limeira",
+      "titulo": "Deecrim de Campinas concede semiaberto a ex-jogador preso no CR de Limeira",
+      "resumo": "Juiz reconheceu requisitos objetivo e subjetivo, com 301 dias remidos por trabalho, estudo e leitura. Efetivação depende de a unidade confirmar bom comportamento; data-base do aberto: 16/10/2026.",
+      "fonte": "Jornal Opção",
+      "url": "https://www.jornalopcao.com.br/ultimas-noticias/justica-autoriza-robinho-a-cumprir-pena-em-regime-semiaberto-903163/"
+    },
+    {
       "id": "2026-12-07-domiciliar-stf",
       "data": "2026-12-07",
       "unidade": "Jurisprudência – STF",
@@ -351,15 +360,6 @@
       "resumo": "No domingo (22), policiais penais barraram visitante com invólucro de substâncias análogas a cocaína, maconha e haxixe; ela foi levada ao 1º DP de Mauá.",
       "fonte": "Repórter Diário",
       "url": "https://www.reporterdiario.com.br/noticia/3935018/policiais-penais-do-cdp-de-maua-impedem-entrada-de-ilicitos/"
-    },
-    {
-      "id": "2026-11-26-exame-psiquiatrico",
-      "data": "2026-11-26",
-      "unidade": "Jurisprudência – TJSP",
-      "titulo": "TJ-SP: falta de exame psiquiátrico não impede progressão ao semiaberto",
-      "resumo": "Com bom comportamento, senso crítico sobre os crimes e laudos social e psicológico favoráveis, a avaliação psiquiátrica foi considerada dispensável; recurso do MP contra a progressão foi negado.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-nov-26/exame-psiquiatrico-e-dispensavel-para-progressao-ao-regime-semiaberto/"
     }
   ]
 }
