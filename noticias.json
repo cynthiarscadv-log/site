@@ -74,6 +74,15 @@
       "url": "https://correiodoestado.com.br/cidades/2026/12/05/gutenberg-ministro-do-stj-concede-habeas-corpus-a-reus-de-desvio-milionario.html"
     },
     {
+      "id": "2026-12-04-plantao-recesso-federal",
+      "data": "2026-12-04",
+      "unidade": "Fórum Criminal Federal de SP",
+      "titulo": "Justiça Federal divulga varas criminais de plantão no recesso forense (20/12 a 6/1)",
+      "resumo": "Fórum Criminal Federal de SP terá varas em plantão de 20/12/2026 a 6/1/2027, só para urgências. Telefone do plantão: (11) 99256-8280; avise por telefone antes de usar o e-mail da vara.",
+      "fonte": "OAB SP – Jornal da Advocacia",
+      "url": "https://www.oabsp.org.br/jornaldaadvocacia/26-12-04-1234-justica-federal-divulga-varas-criminais-de-plantao-durante-o-recesso-forense"
+    },
+    {
       "id": "2026-12-04-riopreto",
       "data": "2026-12-04",
       "unidade": "Sistema prisional de SP",
@@ -351,15 +360,6 @@
       "resumo": "Plenário virtual entendeu que a norma trata de organização administrativa do MPF, não cria novas atribuições investigatórias e tem atuação cooperativa com o procurador natural do caso.",
       "fonte": "STF",
       "url": "https://noticias.stf.jus.br/postsnoticias/stf-reconhece-validade-de-resolucao-que-criou-gaeco-nacional/"
-    },
-    {
-      "id": "2026-11-26-cdp-maua",
-      "data": "2026-11-26",
-      "unidade": "CDP de Mauá",
-      "titulo": "Escâner corporal flagra visitante com drogas escondidas no corpo no CDP de Mauá",
-      "resumo": "No domingo (22), policiais penais barraram visitante com invólucro de substâncias análogas a cocaína, maconha e haxixe; ela foi levada ao 1º DP de Mauá.",
-      "fonte": "Repórter Diário",
-      "url": "https://www.reporterdiario.com.br/noticia/3935018/policiais-penais-do-cdp-de-maua-impedem-entrada-de-ilicitos/"
     }
   ]
 }
