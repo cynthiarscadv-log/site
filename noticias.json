@@ -1,6 +1,15 @@
 {
-  "atualizado": "2026-12-08",
+  "atualizado": "2026-12-09",
   "itens": [
+    {
+      "id": "2026-12-08-colegiada",
+      "data": "2026-12-08",
+      "unidade": "Jurisprudência – TJRS",
+      "titulo": "TJ-RS: vara colegiada não julga organização criminosa se a denúncia não imputa uso de armas",
+      "resumo": "Em HC, a 6ª Câmara Criminal decidiu que, sem imputação de organização armada (art. 1º-A da Lei 12.694/2012), a ação deve ser redistribuída ao juízo singular, e não ao colegiado especializado.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-08/vara-criminal-colegiada-e-incompetente-se-denuncia-nao-descreve-organizacao-armada/"
+    },
     {
       "id": "2026-12-08-juri-preparacao",
       "data": "2026-12-08",
@@ -351,15 +360,6 @@
       "resumo": "Das 15 apreensões na região, 9 ocorreram dentro das unidades e 6 com visitantes. A SAP atribui a alta a mais revistas e cães farejadores; no estado, foram 1.391 celulares em nove meses.",
       "fonte": "Diário do Grande ABC",
       "url": "https://www.dgabc.com.br/Noticia/4371423/apreensao-de-celulares-em-cdps-da-regiao-aumenta-cinco-vezes"
-    },
-    {
-      "id": "2026-11-27-taboao-prazos",
-      "data": "2026-11-27",
-      "unidade": "Sistema prisional de SP",
-      "titulo": "TJSP suspende prazos e atendimento em varas de Taboão da Serra de 30/11 a 4/12 para migrar ao eproc",
-      "resumo": "Pelo Comunicado Conjunto 839/2026, a UPJ das 1ª a 3ª Varas Cíveis e a Vara da Família de Taboão da Serra terão prazos e atendimento suspensos; urgências e audiências marcadas seguem mantidas.",
-      "fonte": "OAB SP – Jornal da Advocacia",
-      "url": "https://www.oabsp.org.br/jornaldaadvocacia/26-11-27-1337-tjsp-suspende-prazos-e-atendimento-em-unidades-de-taboao-da-serra-e-guarulhos-para-migracao-ao-eproc"
     }
   ]
 }
