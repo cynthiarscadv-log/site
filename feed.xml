@@ -6,7 +6,7 @@
     <atom:link href="https://www.crsclogisticapenal.com.br/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Decisões e notícias de execução penal e da SAP selecionadas pela CRSC Logística Penal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 08 Dec 2026 09:00:00 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 09:00:00 -0300</lastBuildDate>
     <item>
       <title>É falso alerta sobre soltura de 50 mil presos na "saidinha" de fim de ano</title>
       <link>https://www.crsclogisticapenal.com.br/#2026-12-08-saidinha-boato</link>
@@ -22,6 +22,14 @@
       <pubDate>Tue, 08 Dec 2026 09:00:00 -0300</pubDate>
       <category>Jurisprudência – TJRS</category>
       <description>3ª Câmara Criminal viu cerceamento: advogados assumiram às vésperas do plenário, o adiamento foi negado e não havia prova de intimação pessoal da ré sobre a data. Novo júri. Fonte: Conjur.</description>
+    </item>
+    <item>
+      <title>TJ-RS: vara colegiada não julga organização criminosa se a denúncia não imputa uso de armas</title>
+      <link>https://www.crsclogisticapenal.com.br/#2026-12-08-colegiada</link>
+      <guid isPermaLink="false">2026-12-08-colegiada</guid>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 -0300</pubDate>
+      <category>Jurisprudência – TJRS</category>
+      <description>Em HC, a 6ª Câmara Criminal decidiu que, sem imputação de organização armada (art. 1º-A da Lei 12.694/2012), a ação deve ser redistribuída ao juízo singular, e não ao colegiado especializado. Fonte: Conjur.</description>
     </item>
     <item>
       <title>Deecrim de Campinas concede semiaberto a ex-jogador preso no CR de Limeira</title>
@@ -94,14 +102,6 @@
       <pubDate>Fri, 04 Dec 2026 09:00:00 -0300</pubDate>
       <category>Sistema prisional de SP</category>
       <description>Ele chegou ao hospital sem sinais de circulação e não resistiu à reanimação. Os exames não apontaram a causa da parada cardíaca, e a Polícia Civil registrou o caso como morte suspeita. Fonte: Notícias Noroeste.</description>
-    </item>
-    <item>
-      <title>Justiça Federal divulga varas criminais de plantão no recesso forense (20/12 a 6/1)</title>
-      <link>https://www.crsclogisticapenal.com.br/#2026-12-04-plantao-recesso-federal</link>
-      <guid isPermaLink="false">2026-12-04-plantao-recesso-federal</guid>
-      <pubDate>Fri, 04 Dec 2026 09:00:00 -0300</pubDate>
-      <category>Fórum Criminal Federal de SP</category>
-      <description>Fórum Criminal Federal de SP terá varas em plantão de 20/12/2026 a 6/1/2027, só para urgências. Telefone do plantão: (11) 99256-8280; avise por telefone antes de usar o e-mail da vara. Fonte: OAB SP – Jornal da Advocacia.</description>
     </item>
   </channel>
 </rss>
