@@ -2,6 +2,24 @@
   "atualizado": "2026-12-09",
   "itens": [
     {
+      "id": "2026-12-09-sigilo-advogado",
+      "data": "2026-12-09",
+      "unidade": "Jurisprudência – STF",
+      "titulo": "STF pauta ação da OAB contra monitoramento de conversas entre presos e advogados",
+      "resumo": "Plenário pode julgar nesta quarta (9/12) a ADI 7.768, relatada por Moraes, que contesta a regra do Pacote Anticrime que permite gravar entrevistas com advogado em presídios federais mediante ordem judicial.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-09/stf-julga-monitoramento-de-conversas-entre-presos-e-advogados/"
+    },
+    {
+      "id": "2026-12-08-celular-senado",
+      "data": "2026-12-08",
+      "unidade": "Sistema prisional de SP",
+      "titulo": "Senado aprova pena de 4 a 6 anos para quem levar celular a presídio; texto vai à sanção",
+      "resumo": "O PL 2.905/2022 também torna crime a posse de celular por preso do regime fechado sem autorização judicial e endurece a punição de agentes omissos. Novas penas só valem após a sanção e não retroagem.",
+      "fonte": "Agência Senado",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/08/senado-aprova-aumento-de-penas-para-uso-de-celulares-em-presidios"
+    },
+    {
       "id": "2026-12-08-colegiada",
       "data": "2026-12-08",
       "unidade": "Jurisprudência – TJRS",
@@ -342,24 +360,6 @@
       "resumo": "A 5ª Turma rejeitou recurso do MPF: sem prova robusta de autoria e adesão consciente ao crime, a presunção de inocência impede reverter absolvições. Na 1ª instância, 12 réus foram condenados.",
       "fonte": "Conjur",
       "url": "https://conjur.com.br/2026-nov-30/falta-de-provas-claras-impede-reverter-absolvicao-decide-trf-3/"
-    },
-    {
-      "id": "2026-11-30-resp-efetividade",
-      "data": "2026-11-30",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "Levantamento: recurso especial criminal no STJ fica 26,9% menos efetivo para a defesa em 2026",
-      "resumo": "De janeiro a julho de 2026, o êxito defensivo do REsp criminal caiu 26,9% frente a 2025. O estudo atribui parte da queda à mudança na 3ª Seção após a aposentadoria de um ministro em abril.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-nov-30/embargadorecurso-especial-criminal-no-stj-perde-efetividade-para-a-defesa/"
-    },
-    {
-      "id": "2026-11-29-celulares-cdps-abc",
-      "data": "2026-11-29",
-      "unidade": "CDPs de Santo André, São Bernardo, Diadema e Mauá",
-      "titulo": "Apreensão de celulares em CDPs do ABC cresce cinco vezes em um ano",
-      "resumo": "Das 15 apreensões na região, 9 ocorreram dentro das unidades e 6 com visitantes. A SAP atribui a alta a mais revistas e cães farejadores; no estado, foram 1.391 celulares em nove meses.",
-      "fonte": "Diário do Grande ABC",
-      "url": "https://www.dgabc.com.br/Noticia/4371423/apreensao-de-celulares-em-cdps-da-regiao-aumenta-cinco-vezes"
     }
   ]
 }
