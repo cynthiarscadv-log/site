@@ -2,6 +2,15 @@
   "atualizado": "2026-12-10",
   "itens": [
     {
+      "id": "2026-12-10-observatorio",
+      "data": "2026-12-10",
+      "unidade": "Sistema prisional de SP",
+      "titulo": "Estudo: 96% das ações policiais em SP entre 2024 e 2025 terminaram em prisão",
+      "resumo": "Rede de Observatórios da Segurança analisou 9.820 ações no estado a partir de notícias publicadas; houve apreensão de drogas em só 20% delas e de armas em 6,1%.",
+      "fonte": "Metrópoles",
+      "url": "https://www.metropoles.com/sao-paulo/policia-fez-prisoes-em-96-das-acoes-em-sp-entre-2024-e-2025-mostra-estudo"
+    },
+    {
       "id": "2026-12-10-sustentacao",
       "data": "2026-12-10",
       "unidade": "Jurisprudência – STJ",
@@ -351,15 +360,6 @@
       "resumo": "Pelo Provimento CSM nº 2.813/2025, não há expediente forense no TJSP em 7 e 8/12/2026, em 1º e 2º graus; habeas corpus e demais urgências seguem pelo Plantão Judiciário.",
       "fonte": "Legalcloud (Provimento CSM nº 2.813/2025 – TJSP)",
       "url": "https://legalcloud.com.br/dia-da-justica-2026-expediente-tjs-trts-trfs/"
-    },
-    {
-      "id": "2026-12-02-stf-hc-trafico",
-      "data": "2026-12-02",
-      "unidade": "Jurisprudência – STF",
-      "titulo": "STF: HC absolve condenado por tráfico com trânsito em julgado, sem novas provas",
-      "resumo": "Ministro Alexandre de Moraes reverteu condenação definitiva de quase 7 anos por tráfico, com nova leitura jurídica dos fatos já provados, à luz do Tema 506 (porte de maconha).",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-dez-02/habeas-corpus-pode-reverter-condenacao-definitiva-por-trafico-sem-novas-provas/"
     }
   ]
 }
