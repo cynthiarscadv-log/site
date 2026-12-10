@@ -182,6 +182,15 @@
       "url": "https://conjur.com.br/2026-dez-04/alexandre-admite-liberdade-do-congresso-e-vota-a-favor-da-lei-da-dosimetria/"
     },
     {
+      "id": "2026-12-03-recesso",
+      "data": "2026-12-03",
+      "unidade": "Sistema prisional de SP",
+      "titulo": "Recesso: prazos processuais ficam suspensos de 20/12 a 20/1; só urgências correm no plantão",
+      "resumo": "Pelo art. 220 do CPC, os prazos param de 20 de dezembro a 20 de janeiro e voltam a correr em 21/1. No recesso, pedidos urgentes (prisões, HCs, alvarás) seguem pelo plantão judiciário.",
+      "fonte": "Jornal do Brasil",
+      "url": "https://www.jb.com.br/editorias/2026/12/03/recesso-judiciario-2026-prazos-suspensos-20-dezembro-20-janeiro.html"
+    },
+    {
       "id": "2026-12-03-emenda142",
       "data": "2026-12-03",
       "unidade": "Sistema prisional de SP",
@@ -351,15 +360,6 @@
       "resumo": "Informativo 912 do STJ: mesmo sem previsão no CPP, a defesa pode interpor apelação adesiva, por analogia ao CPC. O não recebimento equivale à denegação da apelação e cabe RESE (art. 581, XV, CPP).",
       "fonte": "STJ – Informativo de Jurisprudência nº 912",
       "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/"
-    },
-    {
-      "id": "2026-12-01-prisao-especial-pm",
-      "data": "2026-12-01",
-      "unidade": "Jurisprudência – TJRJ",
-      "titulo": "TJ-RJ: expulsão da PM, por si só, não retira de policial preso o direito à prisão especial",
-      "resumo": "Em mandado de segurança, TJ-RJ mandou transferir ex-PM preso por homicídio, ainda sem condenação definitiva, para batalhão especial, com base no art. 295 do CPP; tema diverge de precedentes do STJ.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-dez-01/pm-expulso-da-corporacao-mantem-direito-a-prisao-especial-decide-tj-rj/"
     }
   ]
 }
