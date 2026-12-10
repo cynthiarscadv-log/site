@@ -2,6 +2,33 @@
   "atualizado": "2026-12-10",
   "itens": [
     {
+      "id": "2026-12-10-sustentacao",
+      "data": "2026-12-10",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "STJ anula, de ofício, julgamento de agravo no TJSP que negou sustentação oral à defesa",
+      "resumo": "Min. Reynaldo Soares da Fonseca concedeu HC de ofício: a Câmara Especial de Presidentes do TJSP recusou sustentação por falta de previsão regimental, mas o regimento cede à lei federal e à ampla defesa.",
+      "fonte": "Migalhas",
+      "url": "https://www.migalhas.com.br/quentes/470272/stj-ministro-anula-julgamento-de-agravo-apos-tj-sp-negar-sustentacao-oral"
+    },
+    {
+      "id": "2026-12-10-limeira",
+      "data": "2026-12-10",
+      "unidade": "CR de Limeira",
+      "titulo": "SAP: preso que foi ao semiaberto no CR de Limeira trabalha em oficina interna, sem vaga externa",
+      "resumo": "Secretaria informa que o sentenciado trabalha e estuda dentro da unidade; não há previsão de trabalho externo, limitado pela falta de vagas em empresas credenciadas pela SAP.",
+      "fonte": "Metrópoles",
+      "url": "https://www.metropoles.com/sao-paulo/robinho-trabalha-em-oficina-na-prisao-e-ainda-nao-tem-vaga-externa-diz-sap"
+    },
+    {
+      "id": "2026-12-09-sigilo",
+      "data": "2026-12-09",
+      "unidade": "Jurisprudência – STF",
+      "titulo": "STF inicia julgamento da ADI da OAB contra gravação de conversas entre presos e advogados",
+      "resumo": "Na ADI 7.768 (rel. Moraes), OAB defendeu o sigilo da entrevista no parlatório e a PGR, a validade da norma do pacote anticrime. Após as sustentações, o julgamento foi suspenso sem data.",
+      "fonte": "Consultor Jurídico",
+      "url": "https://conjur.com.br/2026-dez-09/stf-comeca-a-julgar-monitoramento-de-conversas-entre-presos-e-advogados/"
+    },
+    {
       "id": "2026-12-09-pericia",
       "data": "2026-12-09",
       "unidade": "Jurisprudência – STJ",
@@ -333,33 +360,6 @@
       "resumo": "Ministro Alexandre de Moraes reverteu condenação definitiva de quase 7 anos por tráfico, com nova leitura jurídica dos fatos já provados, à luz do Tema 506 (porte de maconha).",
       "fonte": "Conjur",
       "url": "https://conjur.com.br/2026-dez-02/habeas-corpus-pode-reverter-condenacao-definitiva-por-trafico-sem-novas-provas/"
-    },
-    {
-      "id": "2026-12-01-pronuncia",
-      "data": "2026-12-01",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "5ª Turma do STJ, por 3 a 2, restabelece pronúncia mesmo com testemunha recuando em juízo",
-      "resumo": "Para a maioria, a pronúncia não se apoiava só em prova do inquérito ou testemunho indireto. Decisão destoa da linha do STJ, e o tema está afetado à 3ª Seção (Tema 1.260).",
-      "fonte": "Migalhas",
-      "url": "https://www.migalhas.com.br/quentes/469586/5-turma-do-stj-manda-reu-a-juri-apesar-de-testemunha-mudar-depoimento"
-    },
-    {
-      "id": "2026-12-01-trafico-sem-apreensao",
-      "data": "2026-12-01",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "STJ restabelece ação por tráfico contra policial acusado de escoltar carga não apreendida",
-      "resumo": "A 6ª Turma, por unanimidade, reformou decisão e destrancou a acusação de tráfico contra policial civil acusado de receber propina para escoltar caminhão com droga; a falta de apreensão da carga não bastou para trancar.",
-      "fonte": "Migalhas",
-      "url": "https://www.migalhas.com.br/quentes/469614/stj-destranca-acao-por-trafico-contra-policial-mesmo-sem-apreensao-da-carga"
-    },
-    {
-      "id": "2026-12-01-apelacao-adesiva",
-      "data": "2026-12-01",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "STJ admite apelação adesiva da defesa no processo penal; recusa desafia recurso em sentido estrito",
-      "resumo": "Informativo 912 do STJ: mesmo sem previsão no CPP, a defesa pode interpor apelação adesiva, por analogia ao CPC. O não recebimento equivale à denegação da apelação e cabe RESE (art. 581, XV, CPP).",
-      "fonte": "STJ – Informativo de Jurisprudência nº 912",
-      "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/"
     }
   ]
 }
