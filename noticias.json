@@ -1,6 +1,33 @@
 {
-  "atualizado": "2026-12-09",
+  "atualizado": "2026-12-10",
   "itens": [
+    {
+      "id": "2026-12-09-pericia",
+      "data": "2026-12-09",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "STJ (3ª Seção) começa a julgar se arma precisa de apreensão e perícia para aumentar pena no roubo",
+      "resumo": "Tema 1.407: o relator votou que a perícia é dispensável se outras provas mostrarem o uso da arma, exigindo fundamentação concreta. Pedido de vista suspendeu o julgamento.",
+      "fonte": "Migalhas",
+      "url": "https://www.migalhas.com.br/quentes/470199/stj-julga-necessidade-de-pericia-em-arma-para-majorar-pena-por-roubo"
+    },
+    {
+      "id": "2026-12-09-majorantes",
+      "data": "2026-12-09",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "STJ: relator do Tema 1.422 muda voto e passa a rejeitar majorantes aplicadas em cascata",
+      "resumo": "Na 3ª Seção, o relator passou a defender a soma das frações de aumento aplicada uma só vez sobre a pena intermediária, como propôs voto-vista anterior. Novo pedido de vista adiou a tese.",
+      "fonte": "Migalhas",
+      "url": "https://www.migalhas.com.br/quentes/470211/stj-sebastiao-reve-voto-e-rejeita-efeito-cascata-de-majorantes"
+    },
+    {
+      "id": "2026-12-09-juri",
+      "data": "2026-12-09",
+      "unidade": "Jurisprudência – TJMG",
+      "titulo": "TJ-MG: júri pode decidir de forma diferente para cada vítima; juiz não pode mandar votar de novo",
+      "resumo": "Jurados negaram intenção de matar quanto a uma das vítimas e o juiz repetiu a votação. O TJ-MG anulou a condenação nesse ponto e mandou fazer novo júri, sem pena maior que a anterior.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-09/decisoes-distintas-do-juri-para-cada-vitima-nao-autorizam-nova-votacao/"
+    },
     {
       "id": "2026-12-09-sigilo-advogado",
       "data": "2026-12-09",
@@ -333,33 +360,6 @@
       "resumo": "Em mandado de segurança, TJ-RJ mandou transferir ex-PM preso por homicídio, ainda sem condenação definitiva, para batalhão especial, com base no art. 295 do CPP; tema diverge de precedentes do STJ.",
       "fonte": "Conjur",
       "url": "https://conjur.com.br/2026-dez-01/pm-expulso-da-corporacao-mantem-direito-a-prisao-especial-decide-tj-rj/"
-    },
-    {
-      "id": "2026-12-01-prevaricacao",
-      "data": "2026-12-01",
-      "unidade": "Jurisprudência – STF",
-      "titulo": "STF: divergir na interpretação da lei não é prevaricação de juízes e membros do MP (ADPF 881)",
-      "resumo": "Plenário do STF, em julgamento virtual unânime, afastou o enquadramento como prevaricação de posições jurídicas de juízes e promotores; segue possível a responsabilização por dolo ou fraude.",
-      "fonte": "Consultor Jurídico (ConJur)",
-      "url": "https://conjur.com.br/2026-dez-01/stf-nega-que-magistratura-e-mp-corram-risco-de-punicao-por-prevaricacao/"
-    },
-    {
-      "id": "2026-11-30-pl-celulares",
-      "data": "2026-11-30",
-      "unidade": "Sistema prisional de SP",
-      "titulo": "Senado pode votar nesta quinta (3/12) projeto que endurece punições por celular em presídios",
-      "resumo": "PL 2.905/2022 prevê 4 a 6 anos de reclusão a quem facilitar a entrada de celular, falta grave ao preso flagrado, revista do detento antes e depois das visitas e bloqueio de sinal pelas operadoras.",
-      "fonte": "Agência Senado",
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/11/30/senado-pode-votar-aumento-de-punicao-para-uso-de-celular-em-presidios"
-    },
-    {
-      "id": "2026-11-30-trf3-santos",
-      "data": "2026-11-30",
-      "unidade": "Jurisprudência – TRF-3",
-      "titulo": "TRF-3 mantém absolvição de 15 réus por falta de prova em caso de tráfico pelo Porto de Santos",
-      "resumo": "A 5ª Turma rejeitou recurso do MPF: sem prova robusta de autoria e adesão consciente ao crime, a presunção de inocência impede reverter absolvições. Na 1ª instância, 12 réus foram condenados.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-nov-30/falta-de-provas-claras-impede-reverter-absolvicao-decide-trf-3/"
     }
   ]
 }
