@@ -6,7 +6,7 @@
     <atom:link href="https://www.crsclogisticapenal.com.br/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Decisões e notícias de execução penal e da SAP selecionadas pela CRSC Logística Penal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 09:00:00 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:00:00 -0300</lastBuildDate>
     <item>
       <title>STF pauta ação da OAB contra monitoramento de conversas entre presos e advogados</title>
       <link>https://www.crsclogisticapenal.com.br/#2026-12-09-sigilo-advogado</link>
@@ -14,6 +14,30 @@
       <pubDate>Wed, 09 Dec 2026 09:00:00 -0300</pubDate>
       <category>Jurisprudência – STF</category>
       <description>Plenário pode julgar nesta quarta (9/12) a ADI 7.768, relatada por Moraes, que contesta a regra do Pacote Anticrime que permite gravar entrevistas com advogado em presídios federais mediante ordem judicial. Fonte: Conjur.</description>
+    </item>
+    <item>
+      <title>STJ (3ª Seção) começa a julgar se arma precisa de apreensão e perícia para aumentar pena no roubo</title>
+      <link>https://www.crsclogisticapenal.com.br/#2026-12-09-pericia</link>
+      <guid isPermaLink="false">2026-12-09-pericia</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 -0300</pubDate>
+      <category>Jurisprudência – STJ</category>
+      <description>Tema 1.407: o relator votou que a perícia é dispensável se outras provas mostrarem o uso da arma, exigindo fundamentação concreta. Pedido de vista suspendeu o julgamento. Fonte: Migalhas.</description>
+    </item>
+    <item>
+      <title>STJ: relator do Tema 1.422 muda voto e passa a rejeitar majorantes aplicadas em cascata</title>
+      <link>https://www.crsclogisticapenal.com.br/#2026-12-09-majorantes</link>
+      <guid isPermaLink="false">2026-12-09-majorantes</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 -0300</pubDate>
+      <category>Jurisprudência – STJ</category>
+      <description>Na 3ª Seção, o relator passou a defender a soma das frações de aumento aplicada uma só vez sobre a pena intermediária, como propôs voto-vista anterior. Novo pedido de vista adiou a tese. Fonte: Migalhas.</description>
+    </item>
+    <item>
+      <title>TJ-MG: júri pode decidir de forma diferente para cada vítima; juiz não pode mandar votar de novo</title>
+      <link>https://www.crsclogisticapenal.com.br/#2026-12-09-juri</link>
+      <guid isPermaLink="false">2026-12-09-juri</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 -0300</pubDate>
+      <category>Jurisprudência – TJMG</category>
+      <description>Jurados negaram intenção de matar quanto a uma das vítimas e o juiz repetiu a votação. O TJ-MG anulou a condenação nesse ponto e mandou fazer novo júri, sem pena maior que a anterior. Fonte: Conjur.</description>
     </item>
     <item>
       <title>É falso alerta sobre soltura de 50 mil presos na "saidinha" de fim de ano</title>
@@ -78,30 +102,6 @@
       <pubDate>Sun, 06 Dec 2026 09:00:00 -0300</pubDate>
       <category>Jurisprudência – TJSP</category>
       <description>Fotos foram mostradas às vítimas uma a uma, uma delas por aplicativo de celular. Com base no Tema 1.258 do STJ, que torna obrigatório o rito do art. 226, a condenação foi derrubada. Fonte: Conjur.</description>
-    </item>
-    <item>
-      <title>TJSP: preventiva em outro processo não impede, por si só, progressão ao semiaberto</title>
-      <link>https://www.crsclogisticapenal.com.br/#2026-12-06-progressao</link>
-      <guid isPermaLink="false">2026-12-06-progressao</guid>
-      <pubDate>Sun, 06 Dec 2026 09:00:00 -0300</pubDate>
-      <category>Jurisprudência – TJSP</category>
-      <description>Desembargador do Núcleo 4.0 concede tutela recursal: a cautelar não equivale a falta disciplinar e, no caso, a preventiva de 2015 já tinha alvará de soltura desde 2018. Fonte: Conjur.</description>
-    </item>
-    <item>
-      <title>STF forma maioria (6 a 0) para declarar constitucional a Lei da Dosimetria (Lei 15.402/2026)</title>
-      <link>https://www.crsclogisticapenal.com.br/#2026-12-06-dosimetria-maioria</link>
-      <guid isPermaLink="false">2026-12-06-dosimetria-maioria</guid>
-      <pubDate>Sun, 06 Dec 2026 09:00:00 -0300</pubDate>
-      <category>Jurisprudência – STF</category>
-      <description>Com o voto de Flávio Dino, com ressalvas, o Plenário virtual somou seis votos com o relator, Alexandre de Moraes. A sessão vai até 15/12 e ainda cabe pedido de vista ou destaque. Fonte: Conjur.</description>
-    </item>
-    <item>
-      <title>STJ revoga preventivas de 15 réus: decreto usou justificativa genérica, sem individualizar prisões</title>
-      <link>https://www.crsclogisticapenal.com.br/#2026-12-05-gutenberg</link>
-      <guid isPermaLink="false">2026-12-05-gutenberg</guid>
-      <pubDate>Sat, 05 Dec 2026 09:00:00 -0300</pubDate>
-      <category>Jurisprudência – STJ</category>
-      <description>Em HC concedido de ofício na Operação Gutenberg (MS), ministro do STJ viu fundamentação única para todos os presos e trocou a prisão por cautelares, como tornozeleira e entrega de passaporte. Fonte: Correio do Estado.</description>
     </item>
   </channel>
 </rss>
