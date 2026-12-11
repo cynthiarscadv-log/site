@@ -2,6 +2,15 @@
   "atualizado": "2026-12-11",
   "itens": [
     {
+      "id": "2026-12-10-pena-base",
+      "data": "2026-12-10",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "STJ (Tema 1.351): aumento da pena-base deve seguir o cálculo mais favorável entre 1/6 e 1/8",
+      "resumo": "3ª Seção fixou parâmetro padrão por circunstância negativa: 1/6 da pena mínima ou 1/8 do intervalo legal, o que for melhor ao réu. Outra fração exige fundamentação, e o juiz deve explicitar o cálculo.",
+      "fonte": "Migalhas",
+      "url": "https://www.migalhas.com.br/quentes/470160/stj-define-calculo-mais-benefico-como-padrao-para-aumento-da-pena-base"
+    },
+    {
       "id": "2026-12-10-observatorio",
       "data": "2026-12-10",
       "unidade": "Sistema prisional de SP",
@@ -351,15 +360,6 @@
       "resumo": "Em decisão monocrática, o ministro Reynaldo Soares da Fonseca absolveu acusado de disparo de arma de fogo por falta de prova da materialidade: não houve exame dos vestígios do tiro.",
       "fonte": "Conjur",
       "url": "https://conjur.com.br/2026-dez-02/falta-de-pericia-em-vestigios-de-disparo-com-arma-de-fogo-gera-absolvicao/"
-    },
-    {
-      "id": "2026-12-02-dia-da-justica",
-      "data": "2026-12-02",
-      "unidade": "Sistema prisional de SP",
-      "titulo": "TJSP fica sem expediente na segunda (7/12) e na terça (8/12, Dia da Justiça); urgências no plantão",
-      "resumo": "Pelo Provimento CSM nº 2.813/2025, não há expediente forense no TJSP em 7 e 8/12/2026, em 1º e 2º graus; habeas corpus e demais urgências seguem pelo Plantão Judiciário.",
-      "fonte": "Legalcloud (Provimento CSM nº 2.813/2025 – TJSP)",
-      "url": "https://legalcloud.com.br/dia-da-justica-2026-expediente-tjs-trts-trfs/"
     }
   ]
 }
