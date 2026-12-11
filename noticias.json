@@ -38,6 +38,15 @@
       "url": "https://www.metropoles.com/sao-paulo/robinho-trabalha-em-oficina-na-prisao-e-ainda-nao-tem-vaga-externa-diz-sap"
     },
     {
+      "id": "2026-12-09-rede-social",
+      "data": "2026-12-09",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "STJ: ver foto do suspeito em rede social antes de reconhecimento irregular não é prova autônoma",
+      "resumo": "6ª Turma (REsp 2.269.318-RS, julgado em 1º/12 e divulgado no Informativo 913) entendeu que a identificação prévia pela rede social integra a mesma cadeia do reconhecimento feito fora do art. 226 do CPP.",
+      "fonte": "Jurídico AI (Informativo STJ nº 913)",
+      "url": "https://juridico.ai/informativos/stj/informativo-913-stj/"
+    },
+    {
       "id": "2026-12-09-sigilo",
       "data": "2026-12-09",
       "unidade": "Jurisprudência – STF",
@@ -351,15 +360,6 @@
       "resumo": "Dados da SAP de 25/11 apontam 5.186 presos para 2.485 vagas nos quatro CDPs; só o CDP IV não está superlotado. Sindicato relata falta de efetivo. A SAP nega irregularidades.",
       "fonte": "Gama Livre / Ponte Jornalismo",
       "url": "https://www.gamalivre.com.br/2026/12/cadeia-com-pedido-de-ajuda-tem-comida.html"
-    },
-    {
-      "id": "2026-12-02-stj-pericia-disparo",
-      "data": "2026-12-02",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "STJ: arma não apreendida não dispensa perícia nos vestígios do disparo; réu é absolvido",
-      "resumo": "Em decisão monocrática, o ministro Reynaldo Soares da Fonseca absolveu acusado de disparo de arma de fogo por falta de prova da materialidade: não houve exame dos vestígios do tiro.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-dez-02/falta-de-pericia-em-vestigios-de-disparo-com-arma-de-fogo-gera-absolvicao/"
     }
   ]
 }
