@@ -2,6 +2,15 @@
   "atualizado": "2026-12-12",
   "itens": [
     {
+      "id": "2026-12-12-reconhecimento",
+      "data": "2026-12-12",
+      "unidade": "Jurisprudência – STF/STJ/TJSP/CNJ",
+      "titulo": "STJ absolve condenado por roubo: reconhecimento por foto sem registro do procedimento é prova nula",
+      "resumo": "No HC 963.148, Schietti invalidou reconhecimento fotográfico sem auto nem registro das fotos exibidas (art. 226 do CPP). Confirmação em juízo não sana o vício, pois a prova é irrepetível.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-12/erros-procedimentais-em-reconhecimento-fotografico-anulam-condenacao/"
+    },
+    {
       "id": "2026-12-11-recurso-mp-limeira",
       "data": "2026-12-11",
       "unidade": "CR de Limeira",
@@ -351,15 +360,6 @@
       "resumo": "A 5ª Turma, por unanimidade, aplicou o Tema 1.178 e concedeu a gratuidade a condenado que ajuizou revisão criminal: sem dados concretos, a contratação de defensor não afasta a presunção de hipossuficiência.",
       "fonte": "Migalhas",
       "url": "https://www.migalhas.com.br/quentes/469721/stj-assistencia-por-advogado-particular-nao-afasta-justica-gratuita"
-    },
-    {
-      "id": "2026-12-02-stj-pro-reo",
-      "data": "2026-12-02",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "Corte Especial do STJ nega perdão da ofendida, mas absolve por prova frágil: vale o in dubio pro reo",
-      "resumo": "Em ação penal originária por injúria, o perdão foi recusado por ser a representação irretratável após a denúncia. No mérito, réu absolvido (art. 386, VII, CPP): in dubio pro societate não vale no julgamento.",
-      "fonte": "Migalhas",
-      "url": "https://www.migalhas.com.br/quentes/469742/stj-nega-homologar-perdao-de-ofendida-mas-absolve-reu-acusado-de-injuria"
     }
   ]
 }
