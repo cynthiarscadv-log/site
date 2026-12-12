@@ -2,6 +2,15 @@
   "atualizado": "2026-12-12",
   "itens": [
     {
+      "id": "2026-12-11-recurso-mp-limeira",
+      "data": "2026-12-11",
+      "unidade": "CR de Limeira",
+      "titulo": "MP recorre do semiaberto concedido a ex-jogador no CR de Limeira e pede exame criminológico",
+      "resumo": "Promotoria sustenta que o relatório de acompanhamento da pena não substitui o exame criminológico; juiz o dispensou por entender que a exigência de 2024 não retroage. Recurso ainda sem data para julgamento.",
+      "fonte": "Portal Democrata",
+      "url": "https://portaldemocrata.com.br/2026/12/11/ministerio-publico-recorre-da-decisao-que-concedeu-regime-semiaberto-a-robinho/"
+    },
+    {
       "id": "2026-12-10-pena-base",
       "data": "2026-12-10",
       "unidade": "Jurisprudência – STJ",
@@ -351,15 +360,6 @@
       "resumo": "Em ação penal originária por injúria, o perdão foi recusado por ser a representação irretratável após a denúncia. No mérito, réu absolvido (art. 386, VII, CPP): in dubio pro societate não vale no julgamento.",
       "fonte": "Migalhas",
       "url": "https://www.migalhas.com.br/quentes/469742/stj-nega-homologar-perdao-de-ofendida-mas-absolve-reu-acusado-de-injuria"
-    },
-    {
-      "id": "2026-12-02-pinheiros-condicoes",
-      "data": "2026-12-02",
-      "unidade": "Complexo Prisional de Pinheiros (CDPs I a IV)",
-      "titulo": "Familiares denunciam comida estragada, furúnculos e falta de água nos CDPs de Pinheiros",
-      "resumo": "Dados da SAP de 25/11 apontam 5.186 presos para 2.485 vagas nos quatro CDPs; só o CDP IV não está superlotado. Sindicato relata falta de efetivo. A SAP nega irregularidades.",
-      "fonte": "Gama Livre / Ponte Jornalismo",
-      "url": "https://www.gamalivre.com.br/2026/12/cadeia-com-pedido-de-ajuda-tem-comida.html"
     }
   ]
 }
