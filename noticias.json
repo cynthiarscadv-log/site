@@ -20,6 +20,15 @@
       "url": "https://portaldemocrata.com.br/2026/12/11/ministerio-publico-recorre-da-decisao-que-concedeu-regime-semiaberto-a-robinho/"
     },
     {
+      "id": "2026-12-10-trafico-apreensao",
+      "data": "2026-12-10",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "STJ (3ª Seção): relator vota para admitir prova do tráfico sem apreensão da droga; vista suspende",
+      "resumo": "Paciornik propôs rever o entendimento do HC 686.312 (2023) e aceitar, excepcionalmente, materialidade por outras provas. Pedido de vista de Marluce Caldas suspendeu o julgamento.",
+      "fonte": "Migalhas",
+      "url": "https://www.migalhas.com.br/quentes/470289/3-secao-do-stj-analisa-exigencia-de-apreensao-de-droga-para-comprovar-trafico"
+    },
+    {
       "id": "2026-12-10-pena-base",
       "data": "2026-12-10",
       "unidade": "Jurisprudência – STJ",
@@ -351,15 +360,6 @@
       "resumo": "Por maioria, a Corte Especial manteve a restrição e rejeitou proposta de superar a jurisprudência defensiva. Teses das turmas criminais firmadas em HC não abrem essa via recursal.",
       "fonte": "Conjur",
       "url": "https://conjur.com.br/2026-dez-02/stj-rejeita-embargos-de-divergencia-baseados-em-hc-ou-mandado-de-seguranca/"
-    },
-    {
-      "id": "2026-12-02-gratuidade-revisao",
-      "data": "2026-12-02",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "STJ: ter advogado particular não impede justiça gratuita em revisão criminal",
-      "resumo": "A 5ª Turma, por unanimidade, aplicou o Tema 1.178 e concedeu a gratuidade a condenado que ajuizou revisão criminal: sem dados concretos, a contratação de defensor não afasta a presunção de hipossuficiência.",
-      "fonte": "Migalhas",
-      "url": "https://www.migalhas.com.br/quentes/469721/stj-assistencia-por-advogado-particular-nao-afasta-justica-gratuita"
     }
   ]
 }
