@@ -2,6 +2,15 @@
   "atualizado": "2026-12-13",
   "itens": [
     {
+      "id": "2026-12-12-espingarda",
+      "data": "2026-12-12",
+      "unidade": "Jurisprudência – TJSP",
+      "titulo": "Vara de Nhandeara (SP) absolve acusado de manter espingarda herdada com registro vencido",
+      "resumo": "Juiz viu ausência de tipicidade material: arma de herança familiar, mantida em propriedade rural, sem uso ilícito; o mero vencimento do documento não tornaria o artefato ilícito (art. 12 do Estatuto).",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-12/homem-e-absolvido-por-manter-espingarda-herdada-em-propriedade-rural/"
+    },
+    {
       "id": "2026-12-12-reconhecimento",
       "data": "2026-12-12",
       "unidade": "Jurisprudência – STF/STJ/TJSP/CNJ",
@@ -72,6 +81,15 @@
       "resumo": "Secretaria informa que o sentenciado trabalha e estuda dentro da unidade; não há previsão de trabalho externo, limitado pela falta de vagas em empresas credenciadas pela SAP.",
       "fonte": "Metrópoles",
       "url": "https://www.metropoles.com/sao-paulo/robinho-trabalha-em-oficina-na-prisao-e-ainda-nao-tem-vaga-externa-diz-sap"
+    },
+    {
+      "id": "2026-12-09-assecuratoria",
+      "data": "2026-12-09",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "STJ: limite de 40 salários mínimos não protege valor bloqueado com indício de origem ilícita",
+      "resumo": "No REsp 2.269.318 (Inf. 913), a 6ª Turma afastou a aplicação automática, por analogia, da impenhorabilidade do art. 833, X, do CPC a valores alvo de medida assecuratória penal.",
+      "fonte": "Informativo 913 do STJ (Damásio)",
+      "url": "https://juris.damasio.com.br/jurisprudencia/julgado/913/medida-assecuratoria-penal"
     },
     {
       "id": "2026-12-09-rede-social",
@@ -342,24 +360,6 @@
       "resumo": "Negar acesso ao acordo de colaboração de corréu e anexos que embasaram a acusação contraria a Súmula Vinculante 14. Sigilo só com decisão fundamentada; ação fica suspensa até a defesa ter acesso.",
       "fonte": "Conjur",
       "url": "https://conjur.com.br/2026-dez-03/nunes-marques-garante-acesso-de-reu-a-delacao-e-suspende-acao-penal-no-stj/"
-    },
-    {
-      "id": "2026-12-03-ip-email-provas",
-      "data": "2026-12-03",
-      "unidade": "Jurisprudência – JFSP (Santos)",
-      "titulo": "Justiça Federal em Santos anula provas: e-mail e IP obtidos sem ordem judicial e rejeita denúncia",
-      "resumo": "6ª Vara Federal de Santos entendeu que e-mail e IP não são mero dado cadastral (art. 10, §3º, Marco Civil) e exigem autorização judicial. Sem as provas derivadas, faltou indício mínimo de autoria.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-dez-03/obter-endereco-eletronico-e-ip-sem-autorizacao-judicial-anula-provas/"
-    },
-    {
-      "id": "2026-12-02-pinheiros",
-      "data": "2026-12-02",
-      "unidade": "Complexo Prisional de Pinheiros",
-      "titulo": "Familiares denunciam comida estragada e surto de furúnculos no Complexo de Pinheiros",
-      "resumo": "Relatos citam refeições impróprias, racionamento de água e falta de policiais penais; sindicato levou o caso ao MPT. A SAP nega irregularidades na água e na alimentação.",
-      "fonte": "Ponte Jornalismo (via Gama Livre)",
-      "url": "https://www.gamalivre.com.br/2026/12/cadeia-com-pedido-de-ajuda-tem-comida.html"
     }
   ]
 }
