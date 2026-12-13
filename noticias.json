@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-12",
+  "atualizado": "2026-12-13",
   "itens": [
     {
       "id": "2026-12-12-reconhecimento",
@@ -9,6 +9,15 @@
       "resumo": "No HC 963.148, Schietti invalidou reconhecimento fotográfico sem auto nem registro das fotos exibidas (art. 226 do CPP). Confirmação em juízo não sana o vício, pois a prova é irrepetível.",
       "fonte": "Conjur",
       "url": "https://conjur.com.br/2026-dez-12/erros-procedimentais-em-reconhecimento-fotografico-anulam-condenacao/"
+    },
+    {
+      "id": "2026-12-11-juri-orcrim",
+      "data": "2026-12-11",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "STJ manda refazer júri quando absolvição pelo quesito genérico contraria a prova",
+      "resumo": "5ª Turma anulou absolvição por organização criminosa armada: jurados reconheceram autoria e materialidade, mas absolveram sem apoio nas teses do plenário. Novo júri só para esse crime.",
+      "fonte": "STJ",
+      "url": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/11122026-stj-determina-novo-juri-de-mandante-da-morte-de-psicologa-por-crime-de-organizacao-criminosa.aspx"
     },
     {
       "id": "2026-12-11-recurso-mp-limeira",
@@ -344,22 +353,13 @@
       "url": "https://conjur.com.br/2026-dez-03/obter-endereco-eletronico-e-ip-sem-autorizacao-judicial-anula-provas/"
     },
     {
-      "id": "2026-12-02-hospital-cdp-guarulhos",
+      "id": "2026-12-02-pinheiros",
       "data": "2026-12-02",
-      "unidade": "CDP II de Guarulhos",
-      "titulo": "STJ manda levar réu preso no CDP II de Guarulhos a hospital em até 48 h para exames",
-      "resumo": "Liminar parcial do ministro Rogerio Schietti determina escolta a hospital para avaliação médica após perda de peso relatada pela defesa; preventiva é mantida e o preso volta à unidade após alta.",
-      "fonte": "SP Diário",
-      "url": "https://spdiario.com.br/noticias/noticias-de-sp/stj-manda-levar-milton-leite-a-hospital-em-ate-48-horas-para-investigar-perda-de-peso.html"
-    },
-    {
-      "id": "2026-12-02-embargos-hc",
-      "data": "2026-12-02",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "STJ: acórdão de HC ou mandado de segurança não serve de paradigma em embargos de divergência",
-      "resumo": "Por maioria, a Corte Especial manteve a restrição e rejeitou proposta de superar a jurisprudência defensiva. Teses das turmas criminais firmadas em HC não abrem essa via recursal.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-dez-02/stj-rejeita-embargos-de-divergencia-baseados-em-hc-ou-mandado-de-seguranca/"
+      "unidade": "Complexo Prisional de Pinheiros",
+      "titulo": "Familiares denunciam comida estragada e surto de furúnculos no Complexo de Pinheiros",
+      "resumo": "Relatos citam refeições impróprias, racionamento de água e falta de policiais penais; sindicato levou o caso ao MPT. A SAP nega irregularidades na água e na alimentação.",
+      "fonte": "Ponte Jornalismo (via Gama Livre)",
+      "url": "https://www.gamalivre.com.br/2026/12/cadeia-com-pedido-de-ajuda-tem-comida.html"
     }
   ]
 }
