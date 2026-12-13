@@ -6,7 +6,7 @@
     <atom:link href="https://www.crsclogisticapenal.com.br/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Decisões e notícias de execução penal e da SAP selecionadas pela CRSC Logística Penal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 12 Dec 2026 09:00:00 -0300</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 09:00:00 -0300</lastBuildDate>
     <item>
       <title>STJ absolve condenado por roubo: reconhecimento por foto sem registro do procedimento é prova nula</title>
       <link>https://www.crsclogisticapenal.com.br/#2026-12-12-reconhecimento</link>
@@ -22,6 +22,14 @@
       <pubDate>Fri, 11 Dec 2026 09:00:00 -0300</pubDate>
       <category>CR de Limeira</category>
       <description>Promotoria sustenta que o relatório de acompanhamento da pena não substitui o exame criminológico; juiz o dispensou por entender que a exigência de 2024 não retroage. Recurso ainda sem data para julgamento. Fonte: Portal Democrata.</description>
+    </item>
+    <item>
+      <title>STJ manda refazer júri quando absolvição pelo quesito genérico contraria a prova</title>
+      <link>https://www.crsclogisticapenal.com.br/#2026-12-11-juri-orcrim</link>
+      <guid isPermaLink="false">2026-12-11-juri-orcrim</guid>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 -0300</pubDate>
+      <category>Jurisprudência – STJ</category>
+      <description>5ª Turma anulou absolvição por organização criminosa armada: jurados reconheceram autoria e materialidade, mas absolveram sem apoio nas teses do plenário. Novo júri só para esse crime. Fonte: STJ.</description>
     </item>
     <item>
       <title>STJ (3ª Seção): relator vota para admitir prova do tráfico sem apreensão da droga; vista suspende</title>
@@ -94,14 +102,6 @@
       <pubDate>Wed, 09 Dec 2026 09:00:00 -0300</pubDate>
       <category>Jurisprudência – STJ</category>
       <description>Tema 1.407: o relator votou que a perícia é dispensável se outras provas mostrarem o uso da arma, exigindo fundamentação concreta. Pedido de vista suspendeu o julgamento. Fonte: Migalhas.</description>
-    </item>
-    <item>
-      <title>STJ: relator do Tema 1.422 muda voto e passa a rejeitar majorantes aplicadas em cascata</title>
-      <link>https://www.crsclogisticapenal.com.br/#2026-12-09-majorantes</link>
-      <guid isPermaLink="false">2026-12-09-majorantes</guid>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 -0300</pubDate>
-      <category>Jurisprudência – STJ</category>
-      <description>Na 3ª Seção, o relator passou a defender a soma das frações de aumento aplicada uma só vez sobre a pena intermediária, como propôs voto-vista anterior. Novo pedido de vista adiou a tese. Fonte: Migalhas.</description>
     </item>
   </channel>
 </rss>
