@@ -20,6 +20,15 @@
       "url": "https://conjur.com.br/2026-dez-12/erros-procedimentais-em-reconhecimento-fotografico-anulam-condenacao/"
     },
     {
+      "id": "2026-12-11-prazos-stj",
+      "data": "2026-12-11",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "STJ suspende prazos de 20/12 a 31/1; plantão para urgências vai até 6/1, das 13h às 18h",
+      "resumo": "Portaria STJ/GP 1.038/2026 suspende prazos no STJ de 20/12/2026 a 31/1/2027. Plantão só para urgências de 20/12 a 6/1 (13h–18h; 24 e 31/12, 8h–12h). Decisões seguem publicadas no DJEN.",
+      "fonte": "STJ",
+      "url": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/11122026-stj-suspende-prazos-processuais-a-partir-de-20-de-dezembro.aspx"
+    },
+    {
       "id": "2026-12-11-juri-orcrim",
       "data": "2026-12-11",
       "unidade": "Jurisprudência – STJ",
@@ -351,15 +360,6 @@
       "resumo": "Para o ministro, avisar o investigado sobre o direito a defensor apenas ao final torna o interrogatório nulo (art. 564, IV, CPP); o aviso do direito ao silêncio não supre essa informação. Ato sai dos autos.",
       "fonte": "Conjur",
       "url": "https://conjur.com.br/2026-dez-03/nao-informar-direito-a-advogado-anula-interrogatorio-policial/"
-    },
-    {
-      "id": "2026-12-03-acesso-delacao",
-      "data": "2026-12-03",
-      "unidade": "Jurisprudência – STF",
-      "titulo": "Nunes Marques garante à defesa acesso a delação usada contra o réu e suspende ação penal no STJ",
-      "resumo": "Negar acesso ao acordo de colaboração de corréu e anexos que embasaram a acusação contraria a Súmula Vinculante 14. Sigilo só com decisão fundamentada; ação fica suspensa até a defesa ter acesso.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-dez-03/nunes-marques-garante-acesso-de-reu-a-delacao-e-suspende-acao-penal-no-stj/"
     }
   ]
 }
