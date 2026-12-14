@@ -2,6 +2,15 @@
   "atualizado": "2026-12-14",
   "itens": [
     {
+      "id": "2026-12-14-lava-jato",
+      "data": "2026-12-14",
+      "unidade": "Jurisprudência – TRF4",
+      "titulo": "TRF-4 mantém trancamento de ações da Lava Jato baseadas em dados ilícitos dos sistemas da Odebrecht",
+      "resumo": "A 8ª Turma negou recursos do MPF e confirmou que provas vindas dos sistemas Drousys e My Web Day B, já invalidadas pelo STF (Rcl 43.007), contaminam as ações nelas fundadas.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-14/trf-4-mantem-trancamento-de-acoes-da-lava-jato-por-prova-inicial-imprestavel/"
+    },
+    {
       "id": "2026-12-12-panetone",
       "data": "2026-12-12",
       "unidade": "Sistema prisional de SP",
@@ -351,15 +360,6 @@
       "resumo": "Caso de receptação em que o acordo não previu reparação do dano; o TJ-CE negou legitimidade à vítima. A tese fixada valerá para todos os processos com ANPP.",
       "fonte": "Consultor Jurídico",
       "url": "https://conjur.com.br/2026-dez-03/stj-julga-se-vitima-pode-recorrer-contra-homologacao-de-anpp/"
-    },
-    {
-      "id": "2026-12-03-domiciliar",
-      "data": "2026-12-03",
-      "unidade": "Sistema prisional de SP",
-      "titulo": "Família pede domiciliar humanitária a mãe condenada ao semiaberto e mantida presa na capital",
-      "resumo": "Ré primária, condenada por crime sem violência, cumpre pena longe da comarca da família; HC foi negado pela Justiça de SP e pedido de domiciliar no processo segue sem resposta.",
-      "fonte": "Brasil de Fato",
-      "url": "https://www.brasildefato.com.br/2026/12/03/familia-pede-prisao-domiciliar-humanitaria-para-mae-que-teve-filho-de-4-anos-morto-pela-pm/"
     }
   ]
 }
