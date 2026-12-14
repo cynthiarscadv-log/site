@@ -2,6 +2,15 @@
   "atualizado": "2026-12-14",
   "itens": [
     {
+      "id": "2026-12-14-abelhas",
+      "data": "2026-12-14",
+      "unidade": "Penitenciária Feminina de Tupi Paulista",
+      "titulo": "Enxame de abelhas pica 9 pessoas na Penitenciária Feminina de Tupi Paulista",
+      "resumo": "Segundo a SAP, o ataque no sábado (12/12) atingiu 5 policiais penais, 3 presas e 1 bombeiro, todos atendidos; colmeia teria sido retirada. Familiares dizem que ela segue sobre a área de atendimento a advogados.",
+      "fonte": "Maisnova FM",
+      "url": "https://www.maisnova.com.br/noticias/conta-ai/14-12-2026/prisao-onde-esta-deolane-bezerra-sofre-ataque-de-abelhas-nove-pessoas-sao-picadas"
+    },
+    {
       "id": "2026-12-14-lava-jato",
       "data": "2026-12-14",
       "unidade": "Jurisprudência – TRF4",
@@ -351,15 +360,6 @@
       "resumo": "3º Grupo de Câmaras Criminais manteve pena de 25 anos por roubo em Bertioga: para o colegiado, o reconhecimento pelas vítimas e demais provas sustentam a condenação, apesar de laudo papiloscópico e dados de celular.",
       "fonte": "Metrópoles",
       "url": "https://www.metropoles.com/sao-paulo/tjsp-nega-revisao-criminal-a-homem-que-diz-ter-sido-confundido-com-ladrao"
-    },
-    {
-      "id": "2026-12-03-anpp-vitima",
-      "data": "2026-12-03",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "3ª Seção do STJ vai definir se a vítima pode recorrer da decisão que homologa ANPP",
-      "resumo": "Caso de receptação em que o acordo não previu reparação do dano; o TJ-CE negou legitimidade à vítima. A tese fixada valerá para todos os processos com ANPP.",
-      "fonte": "Consultor Jurídico",
-      "url": "https://conjur.com.br/2026-dez-03/stj-julga-se-vitima-pode-recorrer-contra-homologacao-de-anpp/"
     }
   ]
 }
