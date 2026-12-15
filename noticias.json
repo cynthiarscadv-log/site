@@ -2,6 +2,15 @@
   "atualizado": "2026-12-15",
   "itens": [
     {
+      "id": "2026-12-14-franco-rocha",
+      "data": "2026-12-14",
+      "unidade": "Penitenciária de Franco da Rocha",
+      "titulo": "Body scan flagra duas visitantes com quase 180 g de maconha em penitenciária de Franco da Rocha",
+      "resumo": "Nos dias de visita de 12 e 13/12, o scanner corporal apontou volumes suspeitos e as visitantes entregaram pacotes de cerca de 81 g e 97 g. Foram levadas à delegacia e a unidade abriu apuração interna.",
+      "fonte": "Jornal Regional",
+      "url": "https://jr.jor.br/2026/12/14/visitantes-sao-detidas-com-droga-em-visitas-na-penitenciaria-de-franco-da-rocha/"
+    },
+    {
       "id": "2026-12-14-abelhas",
       "data": "2026-12-14",
       "unidade": "Penitenciária Feminina de Tupi Paulista",
@@ -351,15 +360,6 @@
       "resumo": "Emenda da Segurança Pública, publicada em 3/12, cria o Sistema de Políticas Penais, define funções das polícias penais na custódia e prevê regime mais duro a líderes de facção, a depender de lei.",
       "fonte": "Tribuna do Sertão",
       "url": "https://www.tribunadosertao.com.br/politica/2026/12/03/1036237-promulgada-emenda-da-seguranca-publica-e-lula-cria-ministerio-para-a-area"
-    },
-    {
-      "id": "2026-12-03-revisao-digitais",
-      "data": "2026-12-03",
-      "unidade": "Jurisprudência – TJSP",
-      "titulo": "TJSP nega revisão criminal mesmo com laudo de digitais e localização favoráveis ao condenado",
-      "resumo": "3º Grupo de Câmaras Criminais manteve pena de 25 anos por roubo em Bertioga: para o colegiado, o reconhecimento pelas vítimas e demais provas sustentam a condenação, apesar de laudo papiloscópico e dados de celular.",
-      "fonte": "Metrópoles",
-      "url": "https://www.metropoles.com/sao-paulo/tjsp-nega-revisao-criminal-a-homem-que-diz-ter-sido-confundido-com-ladrao"
     }
   ]
 }
