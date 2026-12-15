@@ -2,6 +2,33 @@
   "atualizado": "2026-12-15",
   "itens": [
     {
+      "id": "2026-12-15-busca-generica",
+      "data": "2026-12-15",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "STJ (5ª Turma) anula busca em empresa autorizada sem indicar o que se procurava",
+      "resumo": "Por 3 a 2, a Turma concedeu HC de ofício (HC 1.086.496/MA): a ordem de busca não dizia o objeto da diligência. Provas e derivadas foram declaradas ilícitas e devem sair dos autos.",
+      "fonte": "Folha Piauí",
+      "url": "https://folhapiaui.com.br/stj-anula-busca-do-gaeco-na-mais-saude-distribuidora-de-teresina/"
+    },
+    {
+      "id": "2026-12-15-majorantes",
+      "data": "2026-12-15",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "Majorantes em cascata: relator propõe somar frações e modular efeitos; 3ª Seção tem pedido de vista",
+      "resumo": "No Tema 1.422, a tese proposta soma as causas de aumento e aplica de uma vez sobre a pena da 2ª fase, com modulação para não rever condenações definitivas. Julgamento parou com vista.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-15/guinada-sobre-majorantes-em-cascata-na-hora-de-fixar-tese-gera-debate-no-stj/"
+    },
+    {
+      "id": "2026-12-15-baixada",
+      "data": "2026-12-15",
+      "unidade": "CPP de Mongaguá e CDPs de Praia Grande e São Vicente",
+      "titulo": "Polícia Penal registra 3 apreensões com visitantes em unidades da Baixada Santista",
+      "resumo": "Em 12 e 13/12, o body scan levou a apreensões de maconha com haxixe, ecstasy, cigarros e papel de seda em Mongaguá, Praia Grande e São Vicente. Visitantes foram à delegacia e houve apuração interna.",
+      "fonte": "BS9",
+      "url": "https://www.bs9.com.br/estado/2026/12/15/policia-penal-apreende-maconha-haxixe-ecstasy-papel-de-seda-e-cigarros-com-visitantes-casos-foram-registrados-em-sao-vicente-mongagua-e-praia-grande.html"
+    },
+    {
       "id": "2026-12-14-franco-rocha",
       "data": "2026-12-14",
       "unidade": "Penitenciária de Franco da Rocha",
@@ -333,33 +360,6 @@
       "resumo": "Decisão de 4/12 determina remoção imediata ao CHSP e exige laudo com exames, diagnóstico e avaliação de internação. Antes, o STJ já havia ordenado avaliação médica em 48 h.",
       "fonte": "Metrópoles",
       "url": "https://www.metropoles.com/colunas/rogerio-pagnan/justica-manda-levar-milton-leite-a-hospital-do-sistema-prisional"
-    },
-    {
-      "id": "2026-12-04-dosimetria",
-      "data": "2026-12-04",
-      "unidade": "Jurisprudência – STF",
-      "titulo": "STF: Moraes vota pela validade da Lei da Dosimetria; Toffoli e Gilmar acompanham",
-      "resumo": "Relator de quatro ações, Moraes rejeitou as teses de inconstitucionalidade da Lei 15.402/2026, que abranda penas de crimes contra a democracia. Julgamento virtual vai até 15/12.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-dez-04/alexandre-admite-liberdade-do-congresso-e-vota-a-favor-da-lei-da-dosimetria/"
-    },
-    {
-      "id": "2026-12-03-recesso",
-      "data": "2026-12-03",
-      "unidade": "Sistema prisional de SP",
-      "titulo": "Recesso: prazos processuais ficam suspensos de 20/12 a 20/1; só urgências correm no plantão",
-      "resumo": "Pelo art. 220 do CPC, os prazos param de 20 de dezembro a 20 de janeiro e voltam a correr em 21/1. No recesso, pedidos urgentes (prisões, HCs, alvarás) seguem pelo plantão judiciário.",
-      "fonte": "Jornal do Brasil",
-      "url": "https://www.jb.com.br/editorias/2026/12/03/recesso-judiciario-2026-prazos-suspensos-20-dezembro-20-janeiro.html"
-    },
-    {
-      "id": "2026-12-03-emenda142",
-      "data": "2026-12-03",
-      "unidade": "Sistema prisional de SP",
-      "titulo": "EC 142 é promulgada: Constituição passa a prever Sistema de Políticas Penais e a Polícia Penal",
-      "resumo": "Emenda da Segurança Pública, publicada em 3/12, cria o Sistema de Políticas Penais, define funções das polícias penais na custódia e prevê regime mais duro a líderes de facção, a depender de lei.",
-      "fonte": "Tribuna do Sertão",
-      "url": "https://www.tribunadosertao.com.br/politica/2026/12/03/1036237-promulgada-emenda-da-seguranca-publica-e-lula-cria-ministerio-para-a-area"
     }
   ]
 }
