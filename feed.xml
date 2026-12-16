@@ -6,7 +6,7 @@
     <atom:link href="https://www.crsclogisticapenal.com.br/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Decisões e notícias de execução penal e da SAP selecionadas pela CRSC Logística Penal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 15 Dec 2026 09:00:00 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:00:00 -0300</lastBuildDate>
     <item>
       <title>Majorantes em cascata: relator propõe somar frações e modular efeitos; 3ª Seção tem pedido de vista</title>
       <link>https://www.crsclogisticapenal.com.br/#2026-12-15-majorantes</link>
@@ -14,6 +14,22 @@
       <pubDate>Tue, 15 Dec 2026 09:00:00 -0300</pubDate>
       <category>Jurisprudência – STJ</category>
       <description>No Tema 1.422, a tese proposta soma as causas de aumento e aplica de uma vez sobre a pena da 2ª fase, com modulação para não rever condenações definitivas. Julgamento parou com vista. Fonte: Conjur.</description>
+    </item>
+    <item>
+      <title>Escâner corporal flagra visitantes com drogas nas penitenciárias de Lucélia e Flórida Paulista</title>
+      <link>https://www.crsclogisticapenal.com.br/#2026-12-15-lucelia</link>
+      <guid isPermaLink="false">2026-12-15-lucelia</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 -0300</pubDate>
+      <category>Penitenciárias de Lucélia e Flórida Paulista</category>
+      <description>No domingo (13), uma visitante entregou folha com aparência de droga sintética em Lucélia; em Flórida Paulista, outra entregou 73 g de suposta maconha e 12 comprimidos. Unidades abriram apuração interna. Fonte: Impacto Notícias.</description>
+    </item>
+    <item>
+      <title>TRF-1: juiz que recebe a denúncia sem ter atuado no inquérito pode julgar a ação penal</title>
+      <link>https://www.crsclogisticapenal.com.br/#2026-12-15-garantias</link>
+      <guid isPermaLink="false">2026-12-15-garantias</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 -0300</pubDate>
+      <category>Jurisprudência – TRF1</category>
+      <description>2ª Seção seguiu o STF: a competência do juiz das garantias cessa com o oferecimento da denúncia. Sem atuação judicial na investigação, não há separação entre juiz das garantias e da instrução. Fonte: Conjur.</description>
     </item>
     <item>
       <title>STJ (5ª Turma) anula busca em empresa autorizada sem indicar o que se procurava</title>
@@ -86,22 +102,6 @@
       <pubDate>Fri, 11 Dec 2026 09:00:00 -0300</pubDate>
       <category>CR de Limeira</category>
       <description>Promotoria sustenta que o relatório de acompanhamento da pena não substitui o exame criminológico; juiz o dispensou por entender que a exigência de 2024 não retroage. Recurso ainda sem data para julgamento. Fonte: Portal Democrata.</description>
-    </item>
-    <item>
-      <title>STJ suspende prazos de 20/12 a 31/1; plantão para urgências vai até 6/1, das 13h às 18h</title>
-      <link>https://www.crsclogisticapenal.com.br/#2026-12-11-prazos-stj</link>
-      <guid isPermaLink="false">2026-12-11-prazos-stj</guid>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 -0300</pubDate>
-      <category>Jurisprudência – STJ</category>
-      <description>Portaria STJ/GP 1.038/2026 suspende prazos no STJ de 20/12/2026 a 31/1/2027. Plantão só para urgências de 20/12 a 6/1 (13h–18h; 24 e 31/12, 8h–12h). Decisões seguem publicadas no DJEN. Fonte: STJ.</description>
-    </item>
-    <item>
-      <title>STJ manda refazer júri quando absolvição pelo quesito genérico contraria a prova</title>
-      <link>https://www.crsclogisticapenal.com.br/#2026-12-11-juri-orcrim</link>
-      <guid isPermaLink="false">2026-12-11-juri-orcrim</guid>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 -0300</pubDate>
-      <category>Jurisprudência – STJ</category>
-      <description>5ª Turma anulou absolvição por organização criminosa armada: jurados reconheceram autoria e materialidade, mas absolveram sem apoio nas teses do plenário. Novo júri só para esse crime. Fonte: STJ.</description>
     </item>
   </channel>
 </rss>
