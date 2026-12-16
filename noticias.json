@@ -2,6 +2,15 @@
   "atualizado": "2026-12-16",
   "itens": [
     {
+      "id": "2026-12-16-domiciliar-descumprimento",
+      "data": "2026-12-16",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "STJ (3ª Seção) vai fixar tese: domiciliar conta como pena se o preso descumpriu condições?",
+      "resumo": "Afetado como repetitivo (REsp 2.279.996): define se o tempo em prisão domiciliar vale como pena cumprida quando houve descumprimento sem decisão expressa de suspensão ou revogação.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-16/stj-julga-se-tempo-de-domiciliar-conta-quando-preso-descumpriu-condicoes/"
+    },
+    {
       "id": "2026-12-16-dosimetria",
       "data": "2026-12-16",
       "unidade": "Jurisprudência – STF",
@@ -9,6 +18,15 @@
       "resumo": "Plenário virtual encerrado em 15/12 confirmou a lei; Fachin apontou vício formal em parte das regras de progressão. Redução de pena não é automática: a aplicação será analisada caso a caso na execução.",
       "fonte": "SBT News",
       "url": "https://sbtnews.sbt.com.br/noticia/politica/stf-deve-concluir-julgamento-da-lei-da-dosimetria-nesta-terca"
+    },
+    {
+      "id": "2026-12-15-domiciliar-maes",
+      "data": "2026-12-15",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "STJ (5ª Turma): domiciliar para mães protege a criança e exceções devem ser lidas de forma restrita",
+      "resumo": "Turma restabeleceu domiciliar de mãe de criança de 11 anos. Restrição só cabe em hipóteses como descumprimento das condições ou crime praticado no ambiente em que a criança vive.",
+      "fonte": "STJ",
+      "url": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/15122026-prisao-domiciliar-para-maes-e-medida-de-protecao-a-crianca--nao-beneficio-a-presa--afirma-quinta-turma.aspx"
     },
     {
       "id": "2026-12-15-lucelia",
@@ -342,24 +360,6 @@
       "resumo": "Com o voto de Flávio Dino, com ressalvas, o Plenário virtual somou seis votos com o relator, Alexandre de Moraes. A sessão vai até 15/12 e ainda cabe pedido de vista ou destaque.",
       "fonte": "Conjur",
       "url": "https://conjur.com.br/2026-dez-06/stf-forma-maioria-para-declarar-constitucional-a-lei-da-dosimetria/"
-    },
-    {
-      "id": "2026-12-05-agio",
-      "data": "2026-12-05",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "STJ: ágio interno declarado ao Fisco não configura crime tributário; 5ª Turma absolve empresário",
-      "resumo": "Por maioria, a 5ª Turma concedeu HC e afastou condenação por declaração falsa: a lei da época não vedava o ágio interno e a amortização foi informada ao Fisco, sem dolo de fraude.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-dez-05/stj-afasta-crime-tributario-em-amortizacao-de-agio-interno-glosada-pelo-fisco/"
-    },
-    {
-      "id": "2026-12-05-gutenberg",
-      "data": "2026-12-05",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "STJ revoga preventivas de 15 réus: decreto usou justificativa genérica, sem individualizar prisões",
-      "resumo": "Em HC concedido de ofício na Operação Gutenberg (MS), ministro do STJ viu fundamentação única para todos os presos e trocou a prisão por cautelares, como tornozeleira e entrega de passaporte.",
-      "fonte": "Correio do Estado",
-      "url": "https://correiodoestado.com.br/cidades/2026/12/05/gutenberg-ministro-do-stj-concede-habeas-corpus-a-reus-de-desvio-milionario.html"
     }
   ]
 }
