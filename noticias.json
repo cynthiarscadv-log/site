@@ -2,6 +2,15 @@
   "atualizado": "2026-12-16",
   "itens": [
     {
+      "id": "2026-12-16-dosimetria",
+      "data": "2026-12-16",
+      "unidade": "Jurisprudência – STF",
+      "titulo": "STF conclui julgamento e valida a Lei da Dosimetria (Lei 15.402/2026) por 8 votos a 2",
+      "resumo": "Plenário virtual encerrado em 15/12 confirmou a lei; Fachin apontou vício formal em parte das regras de progressão. Redução de pena não é automática: a aplicação será analisada caso a caso na execução.",
+      "fonte": "SBT News",
+      "url": "https://sbtnews.sbt.com.br/noticia/politica/stf-deve-concluir-julgamento-da-lei-da-dosimetria-nesta-terca"
+    },
+    {
       "id": "2026-12-15-lucelia",
       "data": "2026-12-15",
       "unidade": "Penitenciárias de Lucélia e Flórida Paulista",
@@ -351,15 +360,6 @@
       "resumo": "Em HC concedido de ofício na Operação Gutenberg (MS), ministro do STJ viu fundamentação única para todos os presos e trocou a prisão por cautelares, como tornozeleira e entrega de passaporte.",
       "fonte": "Correio do Estado",
       "url": "https://correiodoestado.com.br/cidades/2026/12/05/gutenberg-ministro-do-stj-concede-habeas-corpus-a-reus-de-desvio-milionario.html"
-    },
-    {
-      "id": "2026-12-04-plantao-recesso-federal",
-      "data": "2026-12-04",
-      "unidade": "Fórum Criminal Federal de SP",
-      "titulo": "Justiça Federal divulga varas criminais de plantão no recesso forense (20/12 a 6/1)",
-      "resumo": "Fórum Criminal Federal de SP terá varas em plantão de 20/12/2026 a 6/1/2027, só para urgências. Telefone do plantão: (11) 99256-8280; avise por telefone antes de usar o e-mail da vara.",
-      "fonte": "OAB SP – Jornal da Advocacia",
-      "url": "https://www.oabsp.org.br/jornaldaadvocacia/26-12-04-1234-justica-federal-divulga-varas-criminais-de-plantao-durante-o-recesso-forense"
     }
   ]
 }
