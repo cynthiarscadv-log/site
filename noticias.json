@@ -74,6 +74,15 @@
       "url": "https://www.bs9.com.br/estado/2026/12/15/policia-penal-apreende-maconha-haxixe-ecstasy-papel-de-seda-e-cigarros-com-visitantes-casos-foram-registrados-em-sao-vicente-mongagua-e-praia-grande.html"
     },
     {
+      "id": "2026-12-14-hc-supressao",
+      "data": "2026-12-14",
+      "unidade": "Jurisprudência – STF",
+      "titulo": "STF: HC contra decisão individual do STJ, sem agravo ao colegiado, é supressão de instância",
+      "resumo": "Dino negou HC de três condenados em SP: a defesa não levou a decisão monocrática do STJ à Turma. HC não substitui recurso ou revisão criminal nem discute bloqueio de bens sem risco à liberdade.",
+      "fonte": "SpaceMoney",
+      "url": "https://www.spacemoney.com.br/investimentos/criptomoedas/stf-rejeita-recurso-pena-criptoativos"
+    },
+    {
       "id": "2026-12-14-franco-rocha",
       "data": "2026-12-14",
       "unidade": "Penitenciária de Franco da Rocha",
@@ -126,6 +135,15 @@
       "resumo": "No HC 963.148, Schietti invalidou reconhecimento fotográfico sem auto nem registro das fotos exibidas (art. 226 do CPP). Confirmação em juízo não sana o vício, pois a prova é irrepetível.",
       "fonte": "Conjur",
       "url": "https://conjur.com.br/2026-dez-12/erros-procedimentais-em-reconhecimento-fotografico-anulam-condenacao/"
+    },
+    {
+      "id": "2026-12-11-prazos-tjsp",
+      "data": "2026-12-11",
+      "unidade": "Jurisprudência – TJSP",
+      "titulo": "TJSP mantém prazos suspensos de 7 a 20/1/2027; só medidas urgentes correm",
+      "resumo": "Comunicado Conjunto 996/2026 suspende prazos, publicações e intimações de 7 a 20/1/2027, salvo urgências. Sem audiências no período, exceto adolescentes internados, art. 798-A do CPP e casos urgentes.",
+      "fonte": "OAB SP – Jornal da Advocacia",
+      "url": "https://www.oabsp.org.br/jornaldaadvocacia/26-12-11-1110-tjsp-suspende-prazos-processuais-de-7-a-de-janeiro-de"
     },
     {
       "id": "2026-12-11-prazos-stj",
@@ -342,24 +360,6 @@
       "resumo": "Fotos foram mostradas às vítimas uma a uma, uma delas por aplicativo de celular. Com base no Tema 1.258 do STJ, que torna obrigatório o rito do art. 226, a condenação foi derrubada.",
       "fonte": "Conjur",
       "url": "https://conjur.com.br/2026-dez-06/falha-em-regras-de-reconhecimento-fotografico-invalida-condenacao/"
-    },
-    {
-      "id": "2026-12-06-progressao",
-      "data": "2026-12-06",
-      "unidade": "Jurisprudência – TJSP",
-      "titulo": "TJSP: preventiva em outro processo não impede, por si só, progressão ao semiaberto",
-      "resumo": "Desembargador do Núcleo 4.0 concede tutela recursal: a cautelar não equivale a falta disciplinar e, no caso, a preventiva de 2015 já tinha alvará de soltura desde 2018.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-dez-06/prisao-preventiva-em-outro-processo-nao-impede-progressao-de-regime/"
-    },
-    {
-      "id": "2026-12-06-dosimetria-maioria",
-      "data": "2026-12-06",
-      "unidade": "Jurisprudência – STF",
-      "titulo": "STF forma maioria (6 a 0) para declarar constitucional a Lei da Dosimetria (Lei 15.402/2026)",
-      "resumo": "Com o voto de Flávio Dino, com ressalvas, o Plenário virtual somou seis votos com o relator, Alexandre de Moraes. A sessão vai até 15/12 e ainda cabe pedido de vista ou destaque.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-dez-06/stf-forma-maioria-para-declarar-constitucional-a-lei-da-dosimetria/"
     }
   ]
 }
