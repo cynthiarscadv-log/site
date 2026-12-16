@@ -1,6 +1,24 @@
 {
-  "atualizado": "2026-12-15",
+  "atualizado": "2026-12-16",
   "itens": [
+    {
+      "id": "2026-12-15-lucelia",
+      "data": "2026-12-15",
+      "unidade": "Penitenciárias de Lucélia e Flórida Paulista",
+      "titulo": "Escâner corporal flagra visitantes com drogas nas penitenciárias de Lucélia e Flórida Paulista",
+      "resumo": "No domingo (13), uma visitante entregou folha com aparência de droga sintética em Lucélia; em Flórida Paulista, outra entregou 73 g de suposta maconha e 12 comprimidos. Unidades abriram apuração interna.",
+      "fonte": "Impacto Notícias",
+      "url": "https://www.impactonoticias.com.br/2026/12/policia-penal-flagra-visitantes-com-drogas-em-presidios-de-lucelia-e-florida-paulista/"
+    },
+    {
+      "id": "2026-12-15-garantias",
+      "data": "2026-12-15",
+      "unidade": "Jurisprudência – TRF1",
+      "titulo": "TRF-1: juiz que recebe a denúncia sem ter atuado no inquérito pode julgar a ação penal",
+      "resumo": "2ª Seção seguiu o STF: a competência do juiz das garantias cessa com o oferecimento da denúncia. Sem atuação judicial na investigação, não há separação entre juiz das garantias e da instrução.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-15/juiz-que-recebe-denuncia-sem-atuar-no-inquerito-pode-julgar-a-acao-penal/"
+    },
     {
       "id": "2026-12-15-busca-generica",
       "data": "2026-12-15",
@@ -342,24 +360,6 @@
       "resumo": "Fórum Criminal Federal de SP terá varas em plantão de 20/12/2026 a 6/1/2027, só para urgências. Telefone do plantão: (11) 99256-8280; avise por telefone antes de usar o e-mail da vara.",
       "fonte": "OAB SP – Jornal da Advocacia",
       "url": "https://www.oabsp.org.br/jornaldaadvocacia/26-12-04-1234-justica-federal-divulga-varas-criminais-de-plantao-durante-o-recesso-forense"
-    },
-    {
-      "id": "2026-12-04-riopreto",
-      "data": "2026-12-04",
-      "unidade": "Sistema prisional de SP",
-      "titulo": "Preso de 34 anos passa mal em centro de detenção de Rio Preto e morre no Hospital de Base",
-      "resumo": "Ele chegou ao hospital sem sinais de circulação e não resistiu à reanimação. Os exames não apontaram a causa da parada cardíaca, e a Polícia Civil registrou o caso como morte suspeita.",
-      "fonte": "Notícias Noroeste",
-      "url": "https://www.noticiasnoroeste.com.br/detento-de-34-anos-morre-no-hospital-de-base-de-sao-jose-do-rio-preto-sp-apos-parada-cardiorrespiratoria/"
-    },
-    {
-      "id": "2026-12-04-chsp-guarulhos",
-      "data": "2026-12-04",
-      "unidade": "CDP II de Guarulhos",
-      "titulo": "Justiça de SP manda levar réu preso no CDP II de Guarulhos ao hospital do sistema penitenciário",
-      "resumo": "Decisão de 4/12 determina remoção imediata ao CHSP e exige laudo com exames, diagnóstico e avaliação de internação. Antes, o STJ já havia ordenado avaliação médica em 48 h.",
-      "fonte": "Metrópoles",
-      "url": "https://www.metropoles.com/colunas/rogerio-pagnan/justica-manda-levar-milton-leite-a-hospital-do-sistema-prisional"
     }
   ]
 }
