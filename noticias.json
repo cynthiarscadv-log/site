@@ -2,6 +2,24 @@
   "atualizado": "2026-12-17",
   "itens": [
     {
+      "id": "2026-12-16-pinheiros",
+      "data": "2026-12-16",
+      "unidade": "CDP IV de Pinheiros",
+      "titulo": "Preso provisório diabético morre de broncopneumonia após queixas de dor no CDP IV de Pinheiros",
+      "resumo": "Detido desde outubro, foi atendido no ambulatório em 5/12 e piorou no dia 6, morrendo após ser levado a unidade de saúde; óbito aponta infecção generalizada. SAP diz que havia acompanhamento médico.",
+      "fonte": "Metrópoles",
+      "url": "https://www.metropoles.com/colunas/demetrio-vecchioli/ex-assessor-de-subprefeito-morre-apos-prisao-por-726-kg-de-maconha"
+    },
+    {
+      "id": "2026-12-16-associacao",
+      "data": "2026-12-16",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "STJ (3ª Seção) vai fixar tese: condenação por associação ao tráfico afasta o tráfico privilegiado?",
+      "resumo": "Recurso relatado pelo min. Rogerio Schietti foi afetado ao rito da relevância em 16/12. Hoje a jurisprudência da Corte é majoritariamente desfavorável ao réu; a tese terá efeito vinculante.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-16/stj-julga-se-condenacao-por-associacao-ao-trafico-afasta-redutor-de-pena/"
+    },
+    {
       "id": "2026-12-16-domiciliar-descumprimento",
       "data": "2026-12-16",
       "unidade": "Jurisprudência – STJ",
@@ -342,24 +360,6 @@
       "resumo": "Juiz reconheceu requisitos objetivo e subjetivo, com 301 dias remidos por trabalho, estudo e leitura. Efetivação depende de a unidade confirmar bom comportamento; data-base do aberto: 16/10/2026.",
       "fonte": "Jornal Opção",
       "url": "https://www.jornalopcao.com.br/ultimas-noticias/justica-autoriza-robinho-a-cumprir-pena-em-regime-semiaberto-903163/"
-    },
-    {
-      "id": "2026-12-07-domiciliar-stf",
-      "data": "2026-12-07",
-      "unidade": "Jurisprudência – STF",
-      "titulo": "STF: Mendonça mantém preventiva e nega domiciliar a presa de Tupi Paulista apesar de filha menor",
-      "resumo": "Para o ministro, primariedade e maternidade não garantem domiciliar automática: há risco concreto de os crimes financeiros seguirem de casa. Novos laudos devem ir ao juízo de origem.",
-      "fonte": "O Tempo",
-      "url": "https://www.otempo.com.br/politica/2026/12/7/mendonca-nega-prisao-domiciliar-a-deolane-bezerra-e-aponta-risco-de-continuidade-de-crimes"
-    },
-    {
-      "id": "2026-12-07-juri-agravantes",
-      "data": "2026-12-07",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "STJ (3ª Seção): agravantes e atenuantes no Júri só entram na pena se debatidas em plenário",
-      "resumo": "Tese fixada por unanimidade em julgamento virtual encerrado em 2/12. Na confissão, basta tê-la feito diante dos jurados ou ser alegada pela defesa nos debates; não basta constar dos autos.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-dez-07/agravantes-e-atenuantes-dependem-de-debate-frente-ao-juri-decide-stj/"
     }
   ]
 }
