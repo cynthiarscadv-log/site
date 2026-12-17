@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-16",
+  "atualizado": "2026-12-17",
   "itens": [
     {
       "id": "2026-12-16-domiciliar-descumprimento",
@@ -18,6 +18,15 @@
       "resumo": "Plenário virtual encerrado em 15/12 confirmou a lei; Fachin apontou vício formal em parte das regras de progressão. Redução de pena não é automática: a aplicação será analisada caso a caso na execução.",
       "fonte": "SBT News",
       "url": "https://sbtnews.sbt.com.br/noticia/politica/stf-deve-concluir-julgamento-da-lei-da-dosimetria-nesta-terca"
+    },
+    {
+      "id": "2026-12-15-ouvir-dizer",
+      "data": "2026-12-15",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "STJ (6ª Turma): quem ouviu a confissão dos próprios acusados não é testemunha de \"ouvir dizer\"",
+      "resumo": "Informativo 914 (REsp 2.256.187-SP): depoimento de quem ouviu dos réus que foram autores das agressões não se equipara a testemunho indireto, pois a fonte da informação é identificada.",
+      "fonte": "Informativo 914/STJ (via Damásio)",
+      "url": "https://juris.damasio.com.br/jurisprudencia/julgado/914/homicidio-resp-2-256-187-sp"
     },
     {
       "id": "2026-12-15-domiciliar-maes",
@@ -351,15 +360,6 @@
       "resumo": "Tese fixada por unanimidade em julgamento virtual encerrado em 2/12. Na confissão, basta tê-la feito diante dos jurados ou ser alegada pela defesa nos debates; não basta constar dos autos.",
       "fonte": "Conjur",
       "url": "https://conjur.com.br/2026-dez-07/agravantes-e-atenuantes-dependem-de-debate-frente-ao-juri-decide-stj/"
-    },
-    {
-      "id": "2026-12-06-reconhecimento",
-      "data": "2026-12-06",
-      "unidade": "Jurisprudência – TJSP",
-      "titulo": "TJSP derruba condenação baseada em reconhecimento fotográfico feito fora do art. 226 do CPP",
-      "resumo": "Fotos foram mostradas às vítimas uma a uma, uma delas por aplicativo de celular. Com base no Tema 1.258 do STJ, que torna obrigatório o rito do art. 226, a condenação foi derrubada.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-dez-06/falha-em-regras-de-reconhecimento-fotografico-invalida-condenacao/"
     }
   ]
 }
