@@ -6,7 +6,7 @@
     <atom:link href="https://www.crsclogisticapenal.com.br/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Decisões e notícias de execução penal e da SAP selecionadas pela CRSC Logística Penal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:00:00 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 09:00:00 -0300</lastBuildDate>
     <item>
       <title>STF conclui julgamento e valida a Lei da Dosimetria (Lei 15.402/2026) por 8 votos a 2</title>
       <link>https://www.crsclogisticapenal.com.br/#2026-12-16-dosimetria</link>
@@ -22,6 +22,14 @@
       <pubDate>Wed, 16 Dec 2026 09:00:00 -0300</pubDate>
       <category>Jurisprudência – STJ</category>
       <description>Afetado como repetitivo (REsp 2.279.996): define se o tempo em prisão domiciliar vale como pena cumprida quando houve descumprimento sem decisão expressa de suspensão ou revogação. Fonte: Conjur.</description>
+    </item>
+    <item>
+      <title>STJ (6ª Turma): quem ouviu a confissão dos próprios acusados não é testemunha de "ouvir dizer"</title>
+      <link>https://www.crsclogisticapenal.com.br/#2026-12-15-ouvir-dizer</link>
+      <guid isPermaLink="false">2026-12-15-ouvir-dizer</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 -0300</pubDate>
+      <category>Jurisprudência – STJ</category>
+      <description>Informativo 914 (REsp 2.256.187-SP): depoimento de quem ouviu dos réus que foram autores das agressões não se equipara a testemunho indireto, pois a fonte da informação é identificada. Fonte: Informativo 914/STJ (via Damásio).</description>
     </item>
     <item>
       <title>Majorantes em cascata: relator propõe somar frações e modular efeitos; 3ª Seção tem pedido de vista</title>
@@ -94,14 +102,6 @@
       <pubDate>Mon, 14 Dec 2026 09:00:00 -0300</pubDate>
       <category>Penitenciária de Franco da Rocha</category>
       <description>Nos dias de visita de 12 e 13/12, o scanner corporal apontou volumes suspeitos e as visitantes entregaram pacotes de cerca de 81 g e 97 g. Foram levadas à delegacia e a unidade abriu apuração interna. Fonte: JR – jr.jor.br.</description>
-    </item>
-    <item>
-      <title>Enxame de abelhas pica 9 pessoas na Penitenciária Feminina de Tupi Paulista</title>
-      <link>https://www.crsclogisticapenal.com.br/#2026-12-14-abelhas</link>
-      <guid isPermaLink="false">2026-12-14-abelhas</guid>
-      <pubDate>Mon, 14 Dec 2026 09:00:00 -0300</pubDate>
-      <category>Penitenciária Feminina de Tupi Paulista</category>
-      <description>Segundo a SAP, o ataque no sábado (12/12) atingiu 5 policiais penais, 3 presas e 1 bombeiro, todos atendidos; colmeia teria sido retirada. Familiares dizem que ela segue sobre a área de atendimento a advogados. Fonte: Maisnova FM.</description>
     </item>
   </channel>
 </rss>
