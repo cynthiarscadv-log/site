@@ -11,6 +11,24 @@
       "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/operacao-combate-esquema-que-abastecia-presidio-com-drogas-e-celulares-no-litoral-de-sp/"
     },
     {
+      "id": "2026-12-16-racismo",
+      "data": "2026-12-16",
+      "unidade": "Jurisprudência – TJSP",
+      "titulo": "TJSP tranca ação penal contra advogado: ofensa não motivada por raça não configura racismo",
+      "resumo": "16ª Câmara Criminal concedeu HC impetrado pela OAB-SP: o crime de racismo exige que a ofensa seja praticada em razão de raça, cor, etnia ou procedência nacional. Faltou justa causa.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-16/manifestacao-ofensiva-mas-nao-cometida-em-razao-de-raca/"
+    },
+    {
+      "id": "2026-12-16-prescricao",
+      "data": "2026-12-16",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "STJ afasta prescrição por acórdão confirmatório e manda executar penas da explosão de 1998 na BA",
+      "resumo": "Acolhendo MPBA e MPF, o STJ entendeu que o acórdão do TJBA que confirmou a condenação em 2021 interrompeu o prazo prescricional e determinou a execução das penas de 10 anos e 6 meses.",
+      "fonte": "BNews",
+      "url": "https://www.bnews.com.br/noticias/crime-e-justica-bahia/stj-determina-prisao-de-responsaveis-por-explosao-de-fabrica-clandestina-de-fogos-em-santo-antonio-de-jesus.html"
+    },
+    {
       "id": "2026-12-16-pinheiros",
       "data": "2026-12-16",
       "unidade": "CDP IV de Pinheiros",
@@ -342,24 +360,6 @@
       "resumo": "3ª Câmara Criminal viu cerceamento: advogados assumiram às vésperas do plenário, o adiamento foi negado e não havia prova de intimação pessoal da ré sobre a data. Novo júri.",
       "fonte": "Conjur",
       "url": "https://conjur.com.br/2026-dez-08/tj-rs-anula-juri-por-falta-de-tempo-de-preparacao-para-a-defesa/"
-    },
-    {
-      "id": "2026-12-08-saidinha-boato",
-      "data": "2026-12-08",
-      "unidade": "Sistema prisional de SP",
-      "titulo": "É falso alerta sobre soltura de 50 mil presos na \"saidinha\" de fim de ano",
-      "resumo": "Checagem não achou alerta de polícias sobre saída temporária em 2026; nº de beneficiados não foi divulgado. Em SP, o calendário do Deecrim prevê a saída de 23/12 a 3/1, com decisão judicial caso a caso.",
-      "fonte": "Agência Lupa",
-      "url": "https://www.agencialupa.org/verificacao/2026/12/08/e-falso-que-policias-emitiram-alerta-por-saidinhas-de-fim-de-ano/"
-    },
-    {
-      "id": "2026-12-07-falta-grave",
-      "data": "2026-12-07",
-      "unidade": "Jurisprudência – STF",
-      "titulo": "Gilmar Mendes afasta falta grave de preso de SP flagrado com maconha para consumo pessoal",
-      "resumo": "No HC 260.960, o ministro aplicou o Tema 506: sem crime, a posse para uso próprio não justifica falta grave, só sanção mais branda. A 5ª Turma do STJ tem entendimento oposto.",
-      "fonte": "98 FM Natal",
-      "url": "https://98fmnatal.com.br/destaque_mais/stf-posse-maconha-presidio-consumo-pessoal-nao-e-falta-grave/425122/"
     }
   ]
 }
