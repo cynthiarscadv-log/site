@@ -2,6 +2,15 @@
   "atualizado": "2026-12-18",
   "itens": [
     {
+      "id": "2026-12-18-reconhecimento",
+      "data": "2026-12-18",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "STJ estende absolvição a corréu: reconhecimento por mais vítimas não salva procedimento viciado",
+      "resumo": "Min. Joel Paciornik (STJ) estendeu absolvição dada a corréu por nulidade do reconhecimento fotográfico. Confirmação em juízo, depoimentos e prisão no mesmo veículo não suprem o vício original.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-18/numero-maior-de-vitimas-nao-valida-reconhecimento-viciado-desde-o-inicio/"
+    },
+    {
       "id": "2026-12-17-pena-base",
       "data": "2026-12-17",
       "unidade": "Jurisprudência – STJ",
@@ -351,15 +360,6 @@
       "resumo": "Plenário pode julgar nesta quarta (9/12) a ADI 7.768, relatada por Moraes, que contesta a regra do Pacote Anticrime que permite gravar entrevistas com advogado em presídios federais mediante ordem judicial.",
       "fonte": "Conjur",
       "url": "https://conjur.com.br/2026-dez-09/stf-julga-monitoramento-de-conversas-entre-presos-e-advogados/"
-    },
-    {
-      "id": "2026-12-08-celular-senado",
-      "data": "2026-12-08",
-      "unidade": "Sistema prisional de SP",
-      "titulo": "Senado aprova pena de 4 a 6 anos para quem levar celular a presídio; texto vai à sanção",
-      "resumo": "O PL 2.905/2022 também torna crime a posse de celular por preso do regime fechado sem autorização judicial e endurece a punição de agentes omissos. Novas penas só valem após a sanção e não retroagem.",
-      "fonte": "Agência Senado",
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/08/senado-aprova-aumento-de-penas-para-uso-de-celulares-em-presidios"
     }
   ]
 }
