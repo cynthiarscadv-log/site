@@ -6,7 +6,15 @@
     <atom:link href="https://www.crsclogisticapenal.com.br/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Decisões e notícias de execução penal e da SAP selecionadas pela CRSC Logística Penal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 17 Dec 2026 09:00:00 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:00:00 -0300</lastBuildDate>
+    <item>
+      <title>STJ (5ª Turma): presidir entidade assistencial não basta, sozinho, para elevar a pena-base</title>
+      <link>https://www.crsclogisticapenal.com.br/#2026-12-17-pena-base</link>
+      <guid isPermaLink="false">2026-12-17-pena-base</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 -0300</pubDate>
+      <category>Jurisprudência – STJ</category>
+      <description>Por maioria, a 5ª Turma reduziu pena por peculato de 4 anos e 2 meses para 3 anos e 6 meses: o cargo de presidente e a natureza assistencial da entidade lesada não justificam, por si sós, aumentar a pena-base. Fonte: Migalhas.</description>
+    </item>
     <item>
       <title>Operação Cavalo de Troia mira rede que levava drogas e celulares ao CPP de Mongaguá</title>
       <link>https://www.crsclogisticapenal.com.br/#2026-12-17-mongagua</link>
@@ -94,14 +102,6 @@
       <pubDate>Tue, 15 Dec 2026 09:00:00 -0300</pubDate>
       <category>Jurisprudência – TRF1</category>
       <description>2ª Seção seguiu o STF: a competência do juiz das garantias cessa com o oferecimento da denúncia. Sem atuação judicial na investigação, não há separação entre juiz das garantias e da instrução. Fonte: Conjur.</description>
-    </item>
-    <item>
-      <title>STJ (5ª Turma): domiciliar para mães protege a criança e exceções devem ser lidas de forma restrita</title>
-      <link>https://www.crsclogisticapenal.com.br/#2026-12-15-domiciliar-maes</link>
-      <guid isPermaLink="false">2026-12-15-domiciliar-maes</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 -0300</pubDate>
-      <category>Jurisprudência – STJ</category>
-      <description>Turma restabeleceu domiciliar de mãe de criança de 11 anos. Restrição só cabe em hipóteses como descumprimento das condições ou crime praticado no ambiente em que a criança vive. Fonte: STJ.</description>
     </item>
   </channel>
 </rss>
