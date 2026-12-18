@@ -1,6 +1,15 @@
 {
-  "atualizado": "2026-12-17",
+  "atualizado": "2026-12-18",
   "itens": [
+    {
+      "id": "2026-12-17-pena-base",
+      "data": "2026-12-17",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "STJ (5ª Turma): presidir entidade assistencial não basta, sozinho, para elevar a pena-base",
+      "resumo": "Por maioria, a 5ª Turma reduziu pena por peculato de 4 anos e 2 meses para 3 anos e 6 meses: o cargo de presidente e a natureza assistencial da entidade lesada não justificam, por si sós, aumentar a pena-base.",
+      "fonte": "Migalhas",
+      "url": "https://www.migalhas.com.br/quentes/470828/stj-reduz-pena-de-presidente-de-apae-condenada-por-desviar-r-207-mil"
+    },
     {
       "id": "2026-12-17-mongagua",
       "data": "2026-12-17",
@@ -351,15 +360,6 @@
       "resumo": "Em HC, a 6ª Câmara Criminal decidiu que, sem imputação de organização armada (art. 1º-A da Lei 12.694/2012), a ação deve ser redistribuída ao juízo singular, e não ao colegiado especializado.",
       "fonte": "Conjur",
       "url": "https://conjur.com.br/2026-dez-08/vara-criminal-colegiada-e-incompetente-se-denuncia-nao-descreve-organizacao-armada/"
-    },
-    {
-      "id": "2026-12-08-juri-preparacao",
-      "data": "2026-12-08",
-      "unidade": "Jurisprudência – TJRS",
-      "titulo": "TJ-RS anula Júri por falta de tempo para a nova defesa se preparar",
-      "resumo": "3ª Câmara Criminal viu cerceamento: advogados assumiram às vésperas do plenário, o adiamento foi negado e não havia prova de intimação pessoal da ré sobre a data. Novo júri.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-dez-08/tj-rs-anula-juri-por-falta-de-tempo-de-preparacao-para-a-defesa/"
     }
   ]
 }
