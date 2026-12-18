@@ -74,6 +74,15 @@
       "url": "https://sbtnews.sbt.com.br/noticia/politica/stf-deve-concluir-julgamento-da-lei-da-dosimetria-nesta-terca"
     },
     {
+      "id": "2026-12-15-caraguatatuba",
+      "data": "2026-12-15",
+      "unidade": "CDP de Caraguatatuba",
+      "titulo": "Body scan flagra maconha escondida no chinelo de visitante no CDP de Caraguatatuba",
+      "resumo": "Escâner corporal apontou irregularidade no calçado de uma visitante; havia cerca de 4 g de maconha. Ela foi levada à delegacia e excluída do rol de visitas; a unidade abriu apuração interna.",
+      "fonte": "CBN Vale",
+      "url": "https://www.cbnvale.com.br/mulher-tenta-entrar-em-presidio-de-caraguatatuba-com-maconha-escondida-em-chinelo/"
+    },
+    {
       "id": "2026-12-15-ouvir-dizer",
       "data": "2026-12-15",
       "unidade": "Jurisprudência – STJ",
@@ -351,15 +360,6 @@
       "resumo": "O PL 2.905/2022 também torna crime a posse de celular por preso do regime fechado sem autorização judicial e endurece a punição de agentes omissos. Novas penas só valem após a sanção e não retroagem.",
       "fonte": "Agência Senado",
       "url": "https://www12.senado.leg.br/noticias/materias/2026/12/08/senado-aprova-aumento-de-penas-para-uso-de-celulares-em-presidios"
-    },
-    {
-      "id": "2026-12-08-colegiada",
-      "data": "2026-12-08",
-      "unidade": "Jurisprudência – TJRS",
-      "titulo": "TJ-RS: vara colegiada não julga organização criminosa se a denúncia não imputa uso de armas",
-      "resumo": "Em HC, a 6ª Câmara Criminal decidiu que, sem imputação de organização armada (art. 1º-A da Lei 12.694/2012), a ação deve ser redistribuída ao juízo singular, e não ao colegiado especializado.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-dez-08/vara-criminal-colegiada-e-incompetente-se-denuncia-nao-descreve-organizacao-armada/"
     }
   ]
 }
