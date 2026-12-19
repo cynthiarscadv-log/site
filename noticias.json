@@ -2,6 +2,24 @@
   "atualizado": "2026-12-19",
   "itens": [
     {
+      "id": "2026-12-19-art14a",
+      "data": "2026-12-19",
+      "unidade": "Jurisprudência – TJPR",
+      "titulo": "Juiz de Londrina (PR) anula oitiva de guardas sem advogado em inquérito sobre morte em abordagem",
+      "resumo": "Em HC, a Vara do Júri entendeu que o art. 14-A do CPP exige citação para constituir defensor em 48 h; aviso genérico de direitos não supre a regra. Depoimentos foram desentranhados.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-19/interrogatorio-de-agente-de-seguranca-por-morte-em-abordagem-exige-advogado/"
+    },
+    {
+      "id": "2026-12-18-trabalho-externo",
+      "data": "2026-12-18",
+      "unidade": "CR de Limeira",
+      "titulo": "Ex-jogador no semiaberto do CR de Limeira pede trabalho externo; MP requisita dados à unidade",
+      "resumo": "Defesa pediu autorização para trabalho fora da unidade sem indicar vaga nem empregador. O MP pediu ao CR de Limeira informações sobre vaga, jornada e local antes de opinar; recurso contra a progressão segue pendente.",
+      "fonte": "NC News",
+      "url": "https://ncnews.com.br/2026/12/18/robinho-pede-trabalho-externo-prisao/"
+    },
+    {
       "id": "2026-12-18-plantao-hibrido",
       "data": "2026-12-18",
       "unidade": "Jurisprudência – STF/STJ/TJSP/CNJ",
@@ -342,24 +360,6 @@
       "resumo": "Secretaria informa que o sentenciado trabalha e estuda dentro da unidade; não há previsão de trabalho externo, limitado pela falta de vagas em empresas credenciadas pela SAP.",
       "fonte": "Metrópoles",
       "url": "https://www.metropoles.com/sao-paulo/robinho-trabalha-em-oficina-na-prisao-e-ainda-nao-tem-vaga-externa-diz-sap"
-    },
-    {
-      "id": "2026-12-09-assecuratoria",
-      "data": "2026-12-09",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "STJ: limite de 40 salários mínimos não protege valor bloqueado com indício de origem ilícita",
-      "resumo": "No REsp 2.269.318 (Inf. 913), a 6ª Turma afastou a aplicação automática, por analogia, da impenhorabilidade do art. 833, X, do CPC a valores alvo de medida assecuratória penal.",
-      "fonte": "Informativo 913 do STJ (Damásio)",
-      "url": "https://juris.damasio.com.br/jurisprudencia/julgado/913/medida-assecuratoria-penal"
-    },
-    {
-      "id": "2026-12-09-rede-social",
-      "data": "2026-12-09",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "STJ: ver foto do suspeito em rede social antes de reconhecimento irregular não é prova autônoma",
-      "resumo": "6ª Turma (REsp 2.269.318-RS, julgado em 1º/12 e divulgado no Informativo 913) entendeu que a identificação prévia pela rede social integra a mesma cadeia do reconhecimento feito fora do art. 226 do CPP.",
-      "fonte": "Jurídico AI (Informativo STJ nº 913)",
-      "url": "https://juridico.ai/informativos/stj/informativo-913-stj/"
     }
   ]
 }
