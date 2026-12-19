@@ -11,6 +11,15 @@
       "url": "https://conjur.com.br/2026-dez-19/interrogatorio-de-agente-de-seguranca-por-morte-em-abordagem-exige-advogado/"
     },
     {
+      "id": "2026-12-18-biometria",
+      "data": "2026-12-18",
+      "unidade": "Sistema prisional de SP",
+      "titulo": "Reconhecimento facial já identifica visitantes em 37 presídios de SP e presos em 25 unidades",
+      "resumo": "Governo paulista amplia biometria facial e o modelo \"Contato Zero\", que reduz o contato físico entre presos e policiais penais; pacote de R$ 106 milhões desde a criação da Polícia Penal, em 2025.",
+      "fonte": "Metrópoles",
+      "url": "https://www.metropoles.com/sao-paulo/contato-zero-e-biometria-facial-conheca-as-novidades-dos-presidios-de-sp"
+    },
+    {
       "id": "2026-12-18-trabalho-externo",
       "data": "2026-12-18",
       "unidade": "CR de Limeira",
@@ -351,15 +360,6 @@
       "resumo": "Min. Reynaldo Soares da Fonseca concedeu HC de ofício: a Câmara Especial de Presidentes do TJSP recusou sustentação por falta de previsão regimental, mas o regimento cede à lei federal e à ampla defesa.",
       "fonte": "Migalhas",
       "url": "https://www.migalhas.com.br/quentes/470272/stj-ministro-anula-julgamento-de-agravo-apos-tj-sp-negar-sustentacao-oral"
-    },
-    {
-      "id": "2026-12-10-limeira",
-      "data": "2026-12-10",
-      "unidade": "CR de Limeira",
-      "titulo": "SAP: preso que foi ao semiaberto no CR de Limeira trabalha em oficina interna, sem vaga externa",
-      "resumo": "Secretaria informa que o sentenciado trabalha e estuda dentro da unidade; não há previsão de trabalho externo, limitado pela falta de vagas em empresas credenciadas pela SAP.",
-      "fonte": "Metrópoles",
-      "url": "https://www.metropoles.com/sao-paulo/robinho-trabalha-em-oficina-na-prisao-e-ainda-nao-tem-vaga-externa-diz-sap"
     }
   ]
 }
