@@ -1,6 +1,24 @@
 {
-  "atualizado": "2026-12-18",
+  "atualizado": "2026-12-19",
   "itens": [
+    {
+      "id": "2026-12-18-tupi-paulista",
+      "data": "2026-12-18",
+      "unidade": "Penitenciária Feminina de Tupi Paulista",
+      "titulo": "Ventilador pega fogo em cela da Penitenciária Feminina de Tupi Paulista; SAP diz que não há feridos",
+      "resumo": "Segundo a SAP, o aparelho ficou ligado em cela vazia na noite de 17/12 e policiais penais apagaram o fogo. A Polícia Científica periciou o local; a família de uma presa contesta a versão.",
+      "fonte": "Metrópoles",
+      "url": "https://www.metropoles.com/sao-paulo/incendio-em-cela-de-deolane-nao-deixou-feridos-diz-governo-de-sao-paulo"
+    },
+    {
+      "id": "2026-12-18-dolo-eventual",
+      "data": "2026-12-18",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "STJ (5ª Turma), por 3 a 2, mantém júri que condenou motorista por homicídio com dolo eventual",
+      "resumo": "Para a maioria, desclassificar para homicídio culposo exigiria reexaminar provas e rever a decisão dos jurados; a Turma reafirmou que o dolo eventual é compatível com qualificadoras objetivas.",
+      "fonte": "Migalhas",
+      "url": "https://www.migalhas.com.br/quentes/470935/stj-mantem-condenacao-pelo-juri-por-homicidio-doloso-no-transito"
+    },
     {
       "id": "2026-12-18-reconhecimento",
       "data": "2026-12-18",
@@ -9,6 +27,15 @@
       "resumo": "Min. Joel Paciornik (STJ) estendeu absolvição dada a corréu por nulidade do reconhecimento fotográfico. Confirmação em juízo, depoimentos e prisão no mesmo veículo não suprem o vício original.",
       "fonte": "Conjur",
       "url": "https://conjur.com.br/2026-dez-18/numero-maior-de-vitimas-nao-valida-reconhecimento-viciado-desde-o-inicio/"
+    },
+    {
+      "id": "2026-12-17-domiciliar-saude",
+      "data": "2026-12-17",
+      "unidade": "Jurisprudência – STF",
+      "titulo": "STF: preso que precisa de tratamento indisponível no cárcere tem direito à prisão domiciliar",
+      "resumo": "Com base em relatório médico e precedentes do STF, Alexandre de Moraes trocou a preventiva de um ex-deputado estadual do RJ por domiciliar com tornozeleira, apesar do parecer contrário da PGR.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-17/alexandre-concede-prisao-domiciliar-a-rodrigo-bacellar-ex-presidente-da-alerj/"
     },
     {
       "id": "2026-12-17-pena-base",
@@ -27,6 +54,15 @@
       "resumo": "Polícia Civil, Polícia Penal e MP cumpriram 12 mandados de busca e 19 medidas de prisão temporária e regressão de regime; 25 investigados. Presos do semiaberto usariam saídas para trabalho.",
       "fonte": "Agência SP",
       "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/operacao-combate-esquema-que-abastecia-presidio-com-drogas-e-celulares-no-litoral-de-sp/"
+    },
+    {
+      "id": "2026-12-16-saidinha-assis",
+      "data": "2026-12-16",
+      "unidade": "Penitenciária de Assis",
+      "titulo": "Saída temporária de fim de ano começa em 23/12; na Penitenciária de Assis, 772 presos estão aptos",
+      "resumo": "Último benefício de 2026 vai de 23/12 ao início de janeiro de 2027. Em Assis, pouco mais da metade dos 1.486 presos está apta; faltas disciplinares e requisitos legais excluem os demais.",
+      "fonte": "Jornal da Comarca",
+      "url": "https://jornaldacomarca.com.br/mais-de-700-presos-devem-deixar-a-penitenciaria-de-assis-durante-a-saidinha-de-natal-2026/"
     },
     {
       "id": "2026-12-16-racismo",
@@ -324,42 +360,6 @@
       "resumo": "Na ADI 7.768 (rel. Moraes), OAB defendeu o sigilo da entrevista no parlatório e a PGR, a validade da norma do pacote anticrime. Após as sustentações, o julgamento foi suspenso sem data.",
       "fonte": "Consultor Jurídico",
       "url": "https://conjur.com.br/2026-dez-09/stf-comeca-a-julgar-monitoramento-de-conversas-entre-presos-e-advogados/"
-    },
-    {
-      "id": "2026-12-09-pericia",
-      "data": "2026-12-09",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "STJ (3ª Seção) começa a julgar se arma precisa de apreensão e perícia para aumentar pena no roubo",
-      "resumo": "Tema 1.407: o relator votou que a perícia é dispensável se outras provas mostrarem o uso da arma, exigindo fundamentação concreta. Pedido de vista suspendeu o julgamento.",
-      "fonte": "Migalhas",
-      "url": "https://www.migalhas.com.br/quentes/470199/stj-julga-necessidade-de-pericia-em-arma-para-majorar-pena-por-roubo"
-    },
-    {
-      "id": "2026-12-09-majorantes",
-      "data": "2026-12-09",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "STJ: relator do Tema 1.422 muda voto e passa a rejeitar majorantes aplicadas em cascata",
-      "resumo": "Na 3ª Seção, o relator passou a defender a soma das frações de aumento aplicada uma só vez sobre a pena intermediária, como propôs voto-vista anterior. Novo pedido de vista adiou a tese.",
-      "fonte": "Migalhas",
-      "url": "https://www.migalhas.com.br/quentes/470211/stj-sebastiao-reve-voto-e-rejeita-efeito-cascata-de-majorantes"
-    },
-    {
-      "id": "2026-12-09-juri",
-      "data": "2026-12-09",
-      "unidade": "Jurisprudência – TJMG",
-      "titulo": "TJ-MG: júri pode decidir de forma diferente para cada vítima; juiz não pode mandar votar de novo",
-      "resumo": "Jurados negaram intenção de matar quanto a uma das vítimas e o juiz repetiu a votação. O TJ-MG anulou a condenação nesse ponto e mandou fazer novo júri, sem pena maior que a anterior.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-dez-09/decisoes-distintas-do-juri-para-cada-vitima-nao-autorizam-nova-votacao/"
-    },
-    {
-      "id": "2026-12-09-sigilo-advogado",
-      "data": "2026-12-09",
-      "unidade": "Jurisprudência – STF",
-      "titulo": "STF pauta ação da OAB contra monitoramento de conversas entre presos e advogados",
-      "resumo": "Plenário pode julgar nesta quarta (9/12) a ADI 7.768, relatada por Moraes, que contesta a regra do Pacote Anticrime que permite gravar entrevistas com advogado em presídios federais mediante ordem judicial.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-dez-09/stf-julga-monitoramento-de-conversas-entre-presos-e-advogados/"
     }
   ]
 }
