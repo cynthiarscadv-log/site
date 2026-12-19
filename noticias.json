@@ -2,6 +2,15 @@
   "atualizado": "2026-12-19",
   "itens": [
     {
+      "id": "2026-12-18-plantao-hibrido",
+      "data": "2026-12-18",
+      "unidade": "Jurisprudência – STF/STJ/TJSP/CNJ",
+      "titulo": "Recesso: plantão criminal do TJSP na Capital funciona em formato híbrido de 19/12 a 6/1",
+      "resumo": "Comunicado Conjunto 998/2026 adota, em caráter experimental, plantão criminal híbrido na Capital, com equipe presencial no Fórum da Barra Funda. Na 1ª instância, o plantão especial atende das 9h às 13h.",
+      "fonte": "NC News / TJSP",
+      "url": "https://ncnews.com.br/2026/12/18/recesso-tjsp-2026-2027-prazos-plantao-judiciario/"
+    },
+    {
       "id": "2026-12-18-tupi-paulista",
       "data": "2026-12-18",
       "unidade": "Penitenciária Feminina de Tupi Paulista",
@@ -351,15 +360,6 @@
       "resumo": "6ª Turma (REsp 2.269.318-RS, julgado em 1º/12 e divulgado no Informativo 913) entendeu que a identificação prévia pela rede social integra a mesma cadeia do reconhecimento feito fora do art. 226 do CPP.",
       "fonte": "Jurídico AI (Informativo STJ nº 913)",
       "url": "https://juridico.ai/informativos/stj/informativo-913-stj/"
-    },
-    {
-      "id": "2026-12-09-sigilo",
-      "data": "2026-12-09",
-      "unidade": "Jurisprudência – STF",
-      "titulo": "STF inicia julgamento da ADI da OAB contra gravação de conversas entre presos e advogados",
-      "resumo": "Na ADI 7.768 (rel. Moraes), OAB defendeu o sigilo da entrevista no parlatório e a PGR, a validade da norma do pacote anticrime. Após as sustentações, o julgamento foi suspenso sem data.",
-      "fonte": "Consultor Jurídico",
-      "url": "https://conjur.com.br/2026-dez-09/stf-comeca-a-julgar-monitoramento-de-conversas-entre-presos-e-advogados/"
     }
   ]
 }
