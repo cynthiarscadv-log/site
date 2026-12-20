@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-19",
+  "atualizado": "2026-12-20",
   "itens": [
     {
       "id": "2026-12-19-art14a",
@@ -63,6 +63,15 @@
       "resumo": "Min. Joel Paciornik (STJ) estendeu absolvição dada a corréu por nulidade do reconhecimento fotográfico. Confirmação em juízo, depoimentos e prisão no mesmo veículo não suprem o vício original.",
       "fonte": "Conjur",
       "url": "https://conjur.com.br/2026-dez-18/numero-maior-de-vitimas-nao-valida-reconhecimento-viciado-desde-o-inicio/"
+    },
+    {
+      "id": "2026-12-17-vagas-prisionais",
+      "data": "2026-12-17",
+      "unidade": "Jurisprudência – CNJ",
+      "titulo": "CNJ, Senappen e CNPCP firmam metodologia nacional para certificar a capacidade real dos presídios",
+      "resumo": "Orientação técnica prevê teste a partir de 2027: a vaga passa a considerar estrutura de trabalho, saúde e atendimento jurídico, e vagas improvisadas ou desativadas saem do cálculo de lotação.",
+      "fonte": "Agência CNJ (via Bahia na Política)",
+      "url": "https://bahianapolitica.com.br/metodologia-nacional-auxiliara-na-definicao-da-capacidade-maxima-das-prisoes-brasileiras/"
     },
     {
       "id": "2026-12-17-domiciliar-saude",
@@ -351,15 +360,6 @@
       "resumo": "Rede de Observatórios da Segurança analisou 9.820 ações no estado a partir de notícias publicadas; houve apreensão de drogas em só 20% delas e de armas em 6,1%.",
       "fonte": "Metrópoles",
       "url": "https://www.metropoles.com/sao-paulo/policia-fez-prisoes-em-96-das-acoes-em-sp-entre-2024-e-2025-mostra-estudo"
-    },
-    {
-      "id": "2026-12-10-sustentacao",
-      "data": "2026-12-10",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "STJ anula, de ofício, julgamento de agravo no TJSP que negou sustentação oral à defesa",
-      "resumo": "Min. Reynaldo Soares da Fonseca concedeu HC de ofício: a Câmara Especial de Presidentes do TJSP recusou sustentação por falta de previsão regimental, mas o regimento cede à lei federal e à ampla defesa.",
-      "fonte": "Migalhas",
-      "url": "https://www.migalhas.com.br/quentes/470272/stj-ministro-anula-julgamento-de-agravo-apos-tj-sp-negar-sustentacao-oral"
     }
   ]
 }
