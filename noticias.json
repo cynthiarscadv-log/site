@@ -2,6 +2,15 @@
   "atualizado": "2026-12-20",
   "itens": [
     {
+      "id": "2026-12-19-droga-presidio",
+      "data": "2026-12-19",
+      "unidade": "Jurisprudência – TJGO",
+      "titulo": "TJ-GO: levar droga ao presídio, sem indício de venda, não basta para condenar por tráfico",
+      "resumo": "1ª Seção Criminal do TJ-GO, por unanimidade, desclassificou tráfico para porte (art. 28) e declarou a prescrição: não cabe exigir que o acusado prove o consumo próprio.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-19/tj-go-desclassifica-trafico-para-porte-pessoal-por-falta-de-provas-de-comercializacao/"
+    },
+    {
       "id": "2026-12-19-sustentacao-oral",
       "data": "2026-12-19",
       "unidade": "Jurisprudência – STJ",
@@ -351,15 +360,6 @@
       "resumo": "Paciornik propôs rever o entendimento do HC 686.312 (2023) e aceitar, excepcionalmente, materialidade por outras provas. Pedido de vista de Marluce Caldas suspendeu o julgamento.",
       "fonte": "Migalhas",
       "url": "https://www.migalhas.com.br/quentes/470289/3-secao-do-stj-analisa-exigencia-de-apreensao-de-droga-para-comprovar-trafico"
-    },
-    {
-      "id": "2026-12-10-pena-base",
-      "data": "2026-12-10",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "STJ (Tema 1.351): aumento da pena-base deve seguir o cálculo mais favorável entre 1/6 e 1/8",
-      "resumo": "3ª Seção fixou parâmetro padrão por circunstância negativa: 1/6 da pena mínima ou 1/8 do intervalo legal, o que for melhor ao réu. Outra fração exige fundamentação, e o juiz deve explicitar o cálculo.",
-      "fonte": "Migalhas",
-      "url": "https://www.migalhas.com.br/quentes/470160/stj-define-calculo-mais-benefico-como-padrao-para-aumento-da-pena-base"
     }
   ]
 }
