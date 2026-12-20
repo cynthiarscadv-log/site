@@ -6,7 +6,7 @@
     <atom:link href="https://www.crsclogisticapenal.com.br/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Decisões e notícias de execução penal e da SAP selecionadas pela CRSC Logística Penal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 19 Dec 2026 09:00:00 -0300</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 09:00:00 -0300</lastBuildDate>
     <item>
       <title>Juiz de Londrina (PR) anula oitiva de guardas sem advogado em inquérito sobre morte em abordagem</title>
       <link>https://www.crsclogisticapenal.com.br/#2026-12-19-art14a</link>
@@ -64,6 +64,14 @@
       <description>Governo paulista amplia biometria facial e o modelo "Contato Zero", que reduz o contato físico entre presos e policiais penais; pacote de R$ 106 milhões desde a criação da Polícia Penal, em 2025. Fonte: Metrópoles.</description>
     </item>
     <item>
+      <title>CNJ, Senappen e CNPCP firmam metodologia nacional para certificar a capacidade real dos presídios</title>
+      <link>https://www.crsclogisticapenal.com.br/#2026-12-17-vagas-prisionais</link>
+      <guid isPermaLink="false">2026-12-17-vagas-prisionais</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 -0300</pubDate>
+      <category>Jurisprudência – CNJ</category>
+      <description>Orientação técnica prevê teste a partir de 2027: a vaga passa a considerar estrutura de trabalho, saúde e atendimento jurídico, e vagas improvisadas ou desativadas saem do cálculo de lotação. Fonte: Agência CNJ (via Bahia na Política).</description>
+    </item>
+    <item>
       <title>STJ (5ª Turma): presidir entidade assistencial não basta, sozinho, para elevar a pena-base</title>
       <link>https://www.crsclogisticapenal.com.br/#2026-12-17-pena-base</link>
       <guid isPermaLink="false">2026-12-17-pena-base</guid>
@@ -94,14 +102,6 @@
       <pubDate>Wed, 16 Dec 2026 09:00:00 -0300</pubDate>
       <category>Penitenciária de Assis</category>
       <description>Último benefício de 2026 vai de 23/12 ao início de janeiro de 2027. Em Assis, pouco mais da metade dos 1.486 presos está apta; faltas disciplinares e requisitos legais excluem os demais. Fonte: Jornal da Comarca.</description>
-    </item>
-    <item>
-      <title>TJSP tranca ação penal contra advogado: ofensa não motivada por raça não configura racismo</title>
-      <link>https://www.crsclogisticapenal.com.br/#2026-12-16-racismo</link>
-      <guid isPermaLink="false">2026-12-16-racismo</guid>
-      <pubDate>Wed, 16 Dec 2026 09:00:00 -0300</pubDate>
-      <category>Jurisprudência – TJSP</category>
-      <description>16ª Câmara Criminal concedeu HC impetrado pela OAB-SP: o crime de racismo exige que a ofensa seja praticada em razão de raça, cor, etnia ou procedência nacional. Faltou justa causa. Fonte: Conjur.</description>
     </item>
   </channel>
 </rss>
