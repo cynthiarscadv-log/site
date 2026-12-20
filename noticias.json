@@ -2,6 +2,15 @@
   "atualizado": "2026-12-20",
   "itens": [
     {
+      "id": "2026-12-19-sustentacao-oral",
+      "data": "2026-12-19",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "STJ: regimento do TJSP não pode impedir sustentação oral garantida pelo Estatuto da Advocacia",
+      "resumo": "Em HC, o ministro Reynaldo Soares da Fonseca anulou julgamento de agravo interno no TJSP feito sem a sustentação oral pedida pela defesa e mandou rejulgar com intimação prévia.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-19/regimento-de-tribunal-nao-pode-barrar-sustentacao-oral-prevista-em-lei/"
+    },
+    {
       "id": "2026-12-19-art14a",
       "data": "2026-12-19",
       "unidade": "Jurisprudência – TJPR",
@@ -351,15 +360,6 @@
       "resumo": "3ª Seção fixou parâmetro padrão por circunstância negativa: 1/6 da pena mínima ou 1/8 do intervalo legal, o que for melhor ao réu. Outra fração exige fundamentação, e o juiz deve explicitar o cálculo.",
       "fonte": "Migalhas",
       "url": "https://www.migalhas.com.br/quentes/470160/stj-define-calculo-mais-benefico-como-padrao-para-aumento-da-pena-base"
-    },
-    {
-      "id": "2026-12-10-observatorio",
-      "data": "2026-12-10",
-      "unidade": "Sistema prisional de SP",
-      "titulo": "Estudo: 96% das ações policiais em SP entre 2024 e 2025 terminaram em prisão",
-      "resumo": "Rede de Observatórios da Segurança analisou 9.820 ações no estado a partir de notícias publicadas; houve apreensão de drogas em só 20% delas e de armas em 6,1%.",
-      "fonte": "Metrópoles",
-      "url": "https://www.metropoles.com/sao-paulo/policia-fez-prisoes-em-96-das-acoes-em-sp-entre-2024-e-2025-mostra-estudo"
     }
   ]
 }
