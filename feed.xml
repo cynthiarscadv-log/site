@@ -6,7 +6,15 @@
     <atom:link href="https://www.crsclogisticapenal.com.br/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Decisões e notícias de execução penal e da SAP selecionadas pela CRSC Logística Penal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sun, 20 Dec 2026 09:00:00 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:00:00 -0300</lastBuildDate>
+    <item>
+      <title>STJ solta ex-secretários de Bauru: afastamento do cargo reduz risco à instrução e afasta preventiva</title>
+      <link>https://www.crsclogisticapenal.com.br/#2026-12-20-exoneracao</link>
+      <guid isPermaLink="false">2026-12-20-exoneracao</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 -0300</pubDate>
+      <category>Jurisprudência – STJ</category>
+      <description>Ministra Maria Marluce Caldas trocou a preventiva por cautelares (entrega de passaporte, comparecimento, proibição de contato) porque a exoneração e a suspensão da licitação esvaziaram o risco ao processo. Fonte: ConJur.</description>
+    </item>
     <item>
       <title>STJ: regimento do TJSP não pode impedir sustentação oral garantida pelo Estatuto da Advocacia</title>
       <link>https://www.crsclogisticapenal.com.br/#2026-12-19-sustentacao-oral</link>
@@ -94,14 +102,6 @@
       <pubDate>Thu, 17 Dec 2026 09:00:00 -0300</pubDate>
       <category>Jurisprudência – STJ</category>
       <description>Por maioria, a 5ª Turma reduziu pena por peculato de 4 anos e 2 meses para 3 anos e 6 meses: o cargo de presidente e a natureza assistencial da entidade lesada não justificam, por si sós, aumentar a pena-base. Fonte: Migalhas.</description>
-    </item>
-    <item>
-      <title>Operação Cavalo de Troia mira rede que levava drogas e celulares ao CPP de Mongaguá</title>
-      <link>https://www.crsclogisticapenal.com.br/#2026-12-17-mongagua</link>
-      <guid isPermaLink="false">2026-12-17-mongagua</guid>
-      <pubDate>Thu, 17 Dec 2026 09:00:00 -0300</pubDate>
-      <category>CPP de Mongaguá</category>
-      <description>Polícia Civil, Polícia Penal e MP cumpriram 12 mandados de busca e 19 medidas de prisão temporária e regressão de regime; 25 investigados. Presos do semiaberto usariam saídas para trabalho. Fonte: Agência SP.</description>
     </item>
   </channel>
 </rss>
