@@ -2,6 +2,24 @@
   "atualizado": "2026-12-21",
   "itens": [
     {
+      "id": "2026-12-21-cannabis-medicinal",
+      "data": "2026-12-21",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "STJ troca preventiva por cautelares para acusado de tráfico ligado a associação de cannabis",
+      "resumo": "Em habeas corpus, após negativa no TJSP, o ministro Reynaldo Soares da Fonseca substituiu a prisão preventiva por medidas cautelares, a serem fixadas pelo juízo de Marília. O caso apura cultivo de cannabis medicinal.",
+      "fonte": "Giro Marília",
+      "url": "https://www.giromarilia.com.br/cidades/marilia/defesa-consegue-liberdade-para-acusado-de-trafico-com-cannabis-medicinal-na-emanacan/"
+    },
+    {
+      "id": "2026-12-21-29-anos",
+      "data": "2026-12-21",
+      "unidade": "Jurisprudência – TJSP",
+      "titulo": "11ª Vara Criminal de SP absolve acusado de estelionato por cheque sem fundo após 29 anos de processo",
+      "resumo": "O juiz julgou a ação improcedente em 2/10 por falta de provas suficientes. O caso ficou suspenso de 2004 a 2016 e a denúncia só veio em 2023. Sem recurso do MP, a absolvição transitou em julgado.",
+      "fonte": "Metrópoles",
+      "url": "https://www.metropoles.com/sao-paulo/homem-e-absolvido-29-anos-depois-de-usar-cheque-sem-fundo-que-lesou-cliente"
+    },
+    {
       "id": "2026-12-21-plantao-campinas",
       "data": "2026-12-21",
       "unidade": "CDP de Sorocaba",
@@ -342,24 +360,6 @@
       "resumo": "No HC 963.148, Schietti invalidou reconhecimento fotográfico sem auto nem registro das fotos exibidas (art. 226 do CPP). Confirmação em juízo não sana o vício, pois a prova é irrepetível.",
       "fonte": "Conjur",
       "url": "https://conjur.com.br/2026-dez-12/erros-procedimentais-em-reconhecimento-fotografico-anulam-condenacao/"
-    },
-    {
-      "id": "2026-12-11-prazos-tjsp",
-      "data": "2026-12-11",
-      "unidade": "Jurisprudência – TJSP",
-      "titulo": "TJSP mantém prazos suspensos de 7 a 20/1/2027; só medidas urgentes correm",
-      "resumo": "Comunicado Conjunto 996/2026 suspende prazos, publicações e intimações de 7 a 20/1/2027, salvo urgências. Sem audiências no período, exceto adolescentes internados, art. 798-A do CPP e casos urgentes.",
-      "fonte": "OAB SP – Jornal da Advocacia",
-      "url": "https://www.oabsp.org.br/jornaldaadvocacia/26-12-11-1110-tjsp-suspende-prazos-processuais-de-7-a-de-janeiro-de"
-    },
-    {
-      "id": "2026-12-11-prazos-stj",
-      "data": "2026-12-11",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "STJ suspende prazos de 20/12 a 31/1; plantão para urgências vai até 6/1, das 13h às 18h",
-      "resumo": "Portaria STJ/GP 1.038/2026 suspende prazos no STJ de 20/12/2026 a 31/1/2027. Plantão só para urgências de 20/12 a 6/1 (13h–18h; 24 e 31/12, 8h–12h). Decisões seguem publicadas no DJEN.",
-      "fonte": "STJ",
-      "url": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/11122026-stj-suspende-prazos-processuais-a-partir-de-20-de-dezembro.aspx"
     }
   ]
 }
