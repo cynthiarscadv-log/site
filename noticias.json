@@ -1,6 +1,15 @@
 {
-  "atualizado": "2026-12-20",
+  "atualizado": "2026-12-21",
   "itens": [
+    {
+      "id": "2026-12-20-exoneracao",
+      "data": "2026-12-20",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "STJ solta ex-secretários de Bauru: afastamento do cargo reduz risco à instrução e afasta preventiva",
+      "resumo": "Ministra Maria Marluce Caldas trocou a preventiva por cautelares (entrega de passaporte, comparecimento, proibição de contato) porque a exoneração e a suspensão da licitação esvaziaram o risco ao processo.",
+      "fonte": "ConJur",
+      "url": "https://conjur.com.br/2026-dez-20/stj-solta-secretarios-e-empresario-reus-por-fraude-em-licitacao-bilionaria/"
+    },
     {
       "id": "2026-12-19-droga-presidio",
       "data": "2026-12-19",
@@ -117,6 +126,15 @@
       "resumo": "Polícia Civil, Polícia Penal e MP cumpriram 12 mandados de busca e 19 medidas de prisão temporária e regressão de regime; 25 investigados. Presos do semiaberto usariam saídas para trabalho.",
       "fonte": "Agência SP",
       "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/operacao-combate-esquema-que-abastecia-presidio-com-drogas-e-celulares-no-litoral-de-sp/"
+    },
+    {
+      "id": "2026-12-16-egressos",
+      "data": "2026-12-16",
+      "unidade": "Jurisprudência – CNJ",
+      "titulo": "CNJ propõe política nacional para evitar que egressos do sistema prisional fiquem em situação de rua",
+      "resumo": "Proposta apresentada na sessão de 15/12 prevê resolução conjunta com o CNPCP: documentação, moradia e acesso a serviços na saída, com proteção a gestantes e cuidadoras. Votação deve ficar para 2027.",
+      "fonte": "Alma Preta",
+      "url": "https://almapreta.com.br/sessao/politica/cnj-politica-prevencao-situacao-rua-egressos/"
     },
     {
       "id": "2026-12-16-saidinha-assis",
@@ -342,24 +360,6 @@
       "resumo": "5ª Turma anulou absolvição por organização criminosa armada: jurados reconheceram autoria e materialidade, mas absolveram sem apoio nas teses do plenário. Novo júri só para esse crime.",
       "fonte": "STJ",
       "url": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/11122026-stj-determina-novo-juri-de-mandante-da-morte-de-psicologa-por-crime-de-organizacao-criminosa.aspx"
-    },
-    {
-      "id": "2026-12-11-recurso-mp-limeira",
-      "data": "2026-12-11",
-      "unidade": "CR de Limeira",
-      "titulo": "MP recorre do semiaberto concedido a ex-jogador no CR de Limeira e pede exame criminológico",
-      "resumo": "Promotoria sustenta que o relatório de acompanhamento da pena não substitui o exame criminológico; juiz o dispensou por entender que a exigência de 2024 não retroage. Recurso ainda sem data para julgamento.",
-      "fonte": "Portal Democrata",
-      "url": "https://portaldemocrata.com.br/2026/12/11/ministerio-publico-recorre-da-decisao-que-concedeu-regime-semiaberto-a-robinho/"
-    },
-    {
-      "id": "2026-12-10-trafico-apreensao",
-      "data": "2026-12-10",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "STJ (3ª Seção): relator vota para admitir prova do tráfico sem apreensão da droga; vista suspende",
-      "resumo": "Paciornik propôs rever o entendimento do HC 686.312 (2023) e aceitar, excepcionalmente, materialidade por outras provas. Pedido de vista de Marluce Caldas suspendeu o julgamento.",
-      "fonte": "Migalhas",
-      "url": "https://www.migalhas.com.br/quentes/470289/3-secao-do-stj-analisa-exigencia-de-apreensao-de-droga-para-comprovar-trafico"
     }
   ]
 }
