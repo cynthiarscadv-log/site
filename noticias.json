@@ -2,6 +2,42 @@
   "atualizado": "2026-12-22",
   "itens": [
     {
+      "id": "2026-12-22-saidinha-vale",
+      "data": "2026-12-22",
+      "unidade": "CPP de Tremembé (Pemano) e unidades do Vale do Paraíba",
+      "titulo": "Saída temporária de fim de ano começa no Vale do Paraíba; retorno informado é até 4 de janeiro",
+      "resumo": "Veículos locais falam em cerca de 2,9 mil presos do semiaberto na região, a maioria em Tremembé. Outros noticiam o calendário do TJSP como 23/12 a 3/1: confira a data na portaria de cada unidade.",
+      "fonte": "Vale 360 News",
+      "url": "https://www.vale360news.com.br/ultima-saida-temporaria-de-2026-coloca-3-mil-presos-nas-ruas-retorno-e-em-4-de-janeiro/"
+    },
+    {
+      "id": "2026-12-21-tupi-atendimento",
+      "data": "2026-12-21",
+      "unidade": "Penitenciária Feminina de Tupi Paulista",
+      "titulo": "Familiar relata que advogada não conseguiu atender presa em Tupi Paulista por falta de internet",
+      "resumo": "Segundo mensagem divulgada pela família, o atendimento estava marcado para 16h40 e a unidade teria alegado estar sem internet. Não localizamos resposta da SAP específica sobre esse episódio.",
+      "fonte": "Metrópoles",
+      "url": "https://www.metropoles.com/celebridades/mae-de-deolane-bezerra-acusa-presidio-de-barrar-contato-com-advogada"
+    },
+    {
+      "id": "2026-12-21-relevancia",
+      "data": "2026-12-21",
+      "unidade": "Jurisprudência – TJSP",
+      "titulo": "TJSP barra recurso especial criminal sem tópico de relevância; STJ rejeita HC substitutivo",
+      "resumo": "Despacho de 16/12 aplicou a Lei 15.484/2026: falta de tópico específico e fundamentado sobre a relevância impede a admissão. No STJ, o HC não foi conhecido por substituir recurso próprio.",
+      "fonte": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/tj-sp-barra-recurso-e-stj-rejeita-habeas-corpus-de-cupertino-contra-condenacao-pela-morte-do-ex-ator-de-chiquititas-e-dos-pais/"
+    },
+    {
+      "id": "2026-12-21-plantao-stj",
+      "data": "2026-12-21",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "STJ divide plantão do recesso entre presidente e vice; prazos ficam suspensos até 31 de janeiro",
+      "resumo": "Salomão analisa os pedidos urgentes, como liminares em HC, até 15/1; Campbell assume na segunda quinzena. Até 6/1, o plantão funciona das 13h às 18h (em 24 e 31/12, das 8h às 12h).",
+      "fonte": "STJ",
+      "url": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/21122026-presidente-e-vice-presidente-do-stj-vao-dividir-plantao-durante-recesso-e-ferias-forenses.aspx"
+    },
+    {
       "id": "2026-12-21-tupi-maus-tratos",
       "data": "2026-12-21",
       "unidade": "Penitenciária Feminina de Tupi Paulista",
@@ -90,6 +126,15 @@
       "resumo": "Em HC, a Vara do Júri entendeu que o art. 14-A do CPP exige citação para constituir defensor em 48 h; aviso genérico de direitos não supre a regra. Depoimentos foram desentranhados.",
       "fonte": "Conjur",
       "url": "https://conjur.com.br/2026-dez-19/interrogatorio-de-agente-de-seguranca-por-morte-em-abordagem-exige-advogado/"
+    },
+    {
+      "id": "2026-12-18-mutiroes",
+      "data": "2026-12-18",
+      "unidade": "Jurisprudência – CNJ",
+      "titulo": "CNJ torna permanentes os mutirões penais: revisão de processos será feita a cada seis meses",
+      "resumo": "Resolução 717/2026 prevê reavaliar processos criminais e de execução penal em todo o país, com relatório público por edição. Prioridades de cada mutirão serão fixadas em portaria da Presidência.",
+      "fonte": "Agência CNJ",
+      "url": "https://www.cnj.jus.br/cnj-regulamenta-mutiroes-penais-semestrais-em-todo-o-pais/"
     },
     {
       "id": "2026-12-18-biometria",
@@ -315,51 +360,6 @@
       "resumo": "Por 3 a 2, a Turma concedeu HC de ofício (HC 1.086.496/MA): a ordem de busca não dizia o objeto da diligência. Provas e derivadas foram declaradas ilícitas e devem sair dos autos.",
       "fonte": "Folha Piauí",
       "url": "https://folhapiaui.com.br/stj-anula-busca-do-gaeco-na-mais-saude-distribuidora-de-teresina/"
-    },
-    {
-      "id": "2026-12-15-majorantes",
-      "data": "2026-12-15",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "Majorantes em cascata: relator propõe somar frações e modular efeitos; 3ª Seção tem pedido de vista",
-      "resumo": "No Tema 1.422, a tese proposta soma as causas de aumento e aplica de uma vez sobre a pena da 2ª fase, com modulação para não rever condenações definitivas. Julgamento parou com vista.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-dez-15/guinada-sobre-majorantes-em-cascata-na-hora-de-fixar-tese-gera-debate-no-stj/"
-    },
-    {
-      "id": "2026-12-15-baixada",
-      "data": "2026-12-15",
-      "unidade": "CPP de Mongaguá e CDPs de Praia Grande e São Vicente",
-      "titulo": "Polícia Penal registra 3 apreensões com visitantes em unidades da Baixada Santista",
-      "resumo": "Em 12 e 13/12, o body scan levou a apreensões de maconha com haxixe, ecstasy, cigarros e papel de seda em Mongaguá, Praia Grande e São Vicente. Visitantes foram à delegacia e houve apuração interna.",
-      "fonte": "BS9",
-      "url": "https://www.bs9.com.br/estado/2026/12/15/policia-penal-apreende-maconha-haxixe-ecstasy-papel-de-seda-e-cigarros-com-visitantes-casos-foram-registrados-em-sao-vicente-mongagua-e-praia-grande.html"
-    },
-    {
-      "id": "2026-12-14-hc-supressao",
-      "data": "2026-12-14",
-      "unidade": "Jurisprudência – STF",
-      "titulo": "STF: HC contra decisão individual do STJ, sem agravo ao colegiado, é supressão de instância",
-      "resumo": "Dino negou HC de três condenados em SP: a defesa não levou a decisão monocrática do STJ à Turma. HC não substitui recurso ou revisão criminal nem discute bloqueio de bens sem risco à liberdade.",
-      "fonte": "SpaceMoney",
-      "url": "https://www.spacemoney.com.br/investimentos/criptomoedas/stf-rejeita-recurso-pena-criptoativos"
-    },
-    {
-      "id": "2026-12-14-franco-rocha",
-      "data": "2026-12-14",
-      "unidade": "Penitenciária de Franco da Rocha",
-      "titulo": "Body scan flagra duas visitantes com quase 180 g de maconha em penitenciária de Franco da Rocha",
-      "resumo": "Nos dias de visita de 12 e 13/12, o scanner corporal apontou volumes suspeitos e as visitantes entregaram pacotes de cerca de 81 g e 97 g. Foram levadas à delegacia e a unidade abriu apuração interna.",
-      "fonte": "JR – jr.jor.br",
-      "url": "https://jr.jor.br/2026/12/14/visitantes-sao-detidas-com-droga-em-visitas-na-penitenciaria-de-franco-da-rocha/"
-    },
-    {
-      "id": "2026-12-14-abelhas",
-      "data": "2026-12-14",
-      "unidade": "Penitenciária Feminina de Tupi Paulista",
-      "titulo": "Enxame de abelhas pica 9 pessoas na Penitenciária Feminina de Tupi Paulista",
-      "resumo": "Segundo a SAP, o ataque no sábado (12/12) atingiu 5 policiais penais, 3 presas e 1 bombeiro, todos atendidos; colmeia teria sido retirada. Familiares dizem que ela segue sobre a área de atendimento a advogados.",
-      "fonte": "Maisnova FM",
-      "url": "https://www.maisnova.com.br/noticias/conta-ai/14-12-2026/prisao-onde-esta-deolane-bezerra-sofre-ataque-de-abelhas-nove-pessoas-sao-picadas"
     }
   ]
 }
