@@ -1,6 +1,33 @@
 {
-  "atualizado": "2026-12-21",
+  "atualizado": "2026-12-22",
   "itens": [
+    {
+      "id": "2026-12-21-tupi-maus-tratos",
+      "data": "2026-12-21",
+      "unidade": "Penitenciária Feminina de Tupi Paulista",
+      "titulo": "SAP nega maus-tratos na Penitenciária Feminina de Tupi Paulista após denúncia de familiar de presa",
+      "resumo": "Familiar relatou isolamento a pão e água e falta de remédios. A SAP diz que são quatro refeições por dia, que remédio exige prescrição e que TJ, MP, Defensoria e OAB fiscalizam a unidade.",
+      "fonte": "Metrópoles",
+      "url": "https://www.metropoles.com/celebridades/presidio-de-deolane-rebate-acusacao-de-maus-tratos-da-mae-da-influenciadora"
+    },
+    {
+      "id": "2026-12-21-franco-rocha-iii",
+      "data": "2026-12-21",
+      "unidade": "Penitenciária III de Franco da Rocha",
+      "titulo": "Body scan flagra visitante com 116 g de suposta maconha na Penitenciária III de Franco da Rocha",
+      "resumo": "No sábado (19/12), o escâner apontou volume na perna da visitante, que entregou o pacote e foi levada à delegacia. O preso que receberia a droga foi para cela especial durante a apuração.",
+      "fonte": "Policial Padrão",
+      "url": "https://policialpadrao.com.br/mulher-tenta-entrar-com-maconha-em-penitenciaria-de-franco-da-rocha-sp-sap/"
+    },
+    {
+      "id": "2026-12-21-dosimetria-revisao",
+      "data": "2026-12-21",
+      "unidade": "Jurisprudência – STF",
+      "titulo": "STF aplica Lei da Dosimetria a mais 27 condenados pelo 8 de janeiro; total de penas revistas é 134",
+      "resumo": "Moraes recalculou as penas pela Lei 15.402/2026: em crimes do mesmo contexto vale a pena do mais grave, sem soma, e a progressão passa de 1/4 para 1/6. A revisão é individual, não automática.",
+      "fonte": "WSCOM",
+      "url": "https://wscom.com.br/destaque/destaque-relevante/2026/12/21/alexandre-de-moraes-revisa-penas-de-mais-27-condenados-pelo-8-de-janeiro-e-total-chega-a-134/"
+    },
     {
       "id": "2026-12-21-cannabis-medicinal",
       "data": "2026-12-21",
@@ -153,6 +180,15 @@
       "resumo": "Polícia Civil, Polícia Penal e MP cumpriram 12 mandados de busca e 19 medidas de prisão temporária e regressão de regime; 25 investigados. Presos do semiaberto usariam saídas para trabalho.",
       "fonte": "Agência SP",
       "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/operacao-combate-esquema-que-abastecia-presidio-com-drogas-e-celulares-no-litoral-de-sp/"
+    },
+    {
+      "id": "2026-12-16-domiciliar-humanitaria",
+      "data": "2026-12-16",
+      "unidade": "Jurisprudência – STF",
+      "titulo": "STF: domiciliar humanitária exige prova de debilidade extrema e de falta de tratamento no cárcere",
+      "resumo": "Toffoli negou seguimento a HC porque o STJ ainda não examinou o pedido (supressão de instância). Diagnóstico grave não basta: órgão oficial deve atestar que não há tratamento possível na prisão.",
+      "fonte": "Olhar Direto",
+      "url": "https://www.olhardireto.com.br/juridico/noticias/sergio-ricardo-cita-tromboembolismo-pulmonar-e-pede-decisao-humanitaria-para-sair-da-cadeia-ministro-nega"
     },
     {
       "id": "2026-12-16-egressos",
@@ -324,42 +360,6 @@
       "resumo": "Segundo a SAP, o ataque no sábado (12/12) atingiu 5 policiais penais, 3 presas e 1 bombeiro, todos atendidos; colmeia teria sido retirada. Familiares dizem que ela segue sobre a área de atendimento a advogados.",
       "fonte": "Maisnova FM",
       "url": "https://www.maisnova.com.br/noticias/conta-ai/14-12-2026/prisao-onde-esta-deolane-bezerra-sofre-ataque-de-abelhas-nove-pessoas-sao-picadas"
-    },
-    {
-      "id": "2026-12-14-lava-jato",
-      "data": "2026-12-14",
-      "unidade": "Jurisprudência – TRF4",
-      "titulo": "TRF-4 mantém trancamento de ações da Lava Jato baseadas em dados ilícitos dos sistemas da Odebrecht",
-      "resumo": "A 8ª Turma negou recursos do MPF e confirmou que provas vindas dos sistemas Drousys e My Web Day B, já invalidadas pelo STF (Rcl 43.007), contaminam as ações nelas fundadas.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-dez-14/trf-4-mantem-trancamento-de-acoes-da-lava-jato-por-prova-inicial-imprestavel/"
-    },
-    {
-      "id": "2026-12-12-panetone",
-      "data": "2026-12-12",
-      "unidade": "Sistema prisional de SP",
-      "titulo": "SAP libera um panetone ou chocotone por preso nas visitas de 19/20 e 26/27 de dezembro",
-      "resumo": "Item simples, até 1 kg, industrializado e lacrado (sem recheio, cobertura ou trufa). Quem não puder levar na visita pode enviar pelo jumbo, com postagem de 19/12 a 2/1.",
-      "fonte": "SAP-SP",
-      "url": "https://www.sap.sp.gov.br/sec_adm_penitenciaria/Noticias/entrada-de-panetones-e-chocotones-nas-unidades-prisionais-no-natal-e-ano-novo"
-    },
-    {
-      "id": "2026-12-12-espingarda",
-      "data": "2026-12-12",
-      "unidade": "Jurisprudência – TJSP",
-      "titulo": "Vara de Nhandeara (SP) absolve acusado de manter espingarda herdada com registro vencido",
-      "resumo": "Juiz viu ausência de tipicidade material: arma de herança familiar, mantida em propriedade rural, sem uso ilícito; o mero vencimento do documento não tornaria o artefato ilícito (art. 12 do Estatuto).",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-dez-12/homem-e-absolvido-por-manter-espingarda-herdada-em-propriedade-rural/"
-    },
-    {
-      "id": "2026-12-12-reconhecimento",
-      "data": "2026-12-12",
-      "unidade": "Jurisprudência – STF/STJ/TJSP/CNJ",
-      "titulo": "STJ absolve condenado por roubo: reconhecimento por foto sem registro do procedimento é prova nula",
-      "resumo": "No HC 963.148, Schietti invalidou reconhecimento fotográfico sem auto nem registro das fotos exibidas (art. 226 do CPP). Confirmação em juízo não sana o vício, pois a prova é irrepetível.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-dez-12/erros-procedimentais-em-reconhecimento-fotografico-anulam-condenacao/"
     }
   ]
 }
