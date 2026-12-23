@@ -6,7 +6,31 @@
     <atom:link href="https://www.crsclogisticapenal.com.br/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Decisões e notícias de execução penal e da SAP selecionadas pela CRSC Logística Penal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 09:00:00 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 09:00:00 -0300</lastBuildDate>
+    <item>
+      <title>Saída temporária de fim de ano começa em SP; estimativa é de 30 mil presos do semiaberto</title>
+      <link>https://www.crsclogisticapenal.com.br/#2026-12-23-saidinha-sp</link>
+      <guid isPermaLink="false">2026-12-23-saidinha-sp</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 -0300</pubDate>
+      <category>Sistema prisional de SP</category>
+      <description>Saídas começaram às 6h de 23/12 e o retorno noticiado é até as 18h de 3/1. No Vale do Paraíba há veículos que informam 4/1: confira a portaria da unidade. Fonte: Diário de Suzano.</description>
+    </item>
+    <item>
+      <title>Indulto de Natal 2026: Decreto 13.218 é publicado e prevê também comutação de penas</title>
+      <link>https://www.crsclogisticapenal.com.br/#2026-12-23-indulto</link>
+      <guid isPermaLink="false">2026-12-23-indulto</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 -0300</pubDate>
+      <category>Sistema prisional de SP</category>
+      <description>Tempo de pena conta até 25/12/2026. Crimes hediondos e tráfico estão entre as exclusões. A soltura não é automática: a decisão cabe ao juízo da execução. Fonte: A Crítica.</description>
+    </item>
+    <item>
+      <title>STJ: trafegar perto de ocorrência policial não autoriza busca pessoal e veicular</title>
+      <link>https://www.crsclogisticapenal.com.br/#2026-12-23-busca-veicular</link>
+      <guid isPermaLink="false">2026-12-23-busca-veicular</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 -0300</pubDate>
+      <category>Jurisprudência – STJ</category>
+      <description>Para o relator, min. Reynaldo Soares da Fonseca, circular perto de operação para recuperar veículo furtado não basta para a revista. O caso veio do TJRS. Fonte: Conjur.</description>
+    </item>
     <item>
       <title>Saída temporária de fim de ano começa no Vale do Paraíba; retorno informado é até 4 de janeiro</title>
       <link>https://www.crsclogisticapenal.com.br/#2026-12-22-saidinha-vale</link>
@@ -78,30 +102,6 @@
       <pubDate>Mon, 21 Dec 2026 09:00:00 -0300</pubDate>
       <category>Jurisprudência – STJ</category>
       <description>Em habeas corpus, após negativa no TJSP, o ministro Reynaldo Soares da Fonseca substituiu a prisão preventiva por medidas cautelares, a serem fixadas pelo juízo de Marília. O caso apura cultivo de cannabis medicinal. Fonte: Giro Marília.</description>
-    </item>
-    <item>
-      <title>11ª Vara Criminal de SP absolve acusado de estelionato por cheque sem fundo após 29 anos de processo</title>
-      <link>https://www.crsclogisticapenal.com.br/#2026-12-21-29-anos</link>
-      <guid isPermaLink="false">2026-12-21-29-anos</guid>
-      <pubDate>Mon, 21 Dec 2026 09:00:00 -0300</pubDate>
-      <category>Jurisprudência – TJSP</category>
-      <description>O juiz julgou a ação improcedente em 2/10 por falta de provas suficientes. O caso ficou suspenso de 2004 a 2016 e a denúncia só veio em 2023. Sem recurso do MP, a absolvição transitou em julgado. Fonte: Metrópoles.</description>
-    </item>
-    <item>
-      <title>STJ solta ex-secretários de Bauru: afastamento do cargo reduz risco à instrução e afasta preventiva</title>
-      <link>https://www.crsclogisticapenal.com.br/#2026-12-20-exoneracao</link>
-      <guid isPermaLink="false">2026-12-20-exoneracao</guid>
-      <pubDate>Sun, 20 Dec 2026 09:00:00 -0300</pubDate>
-      <category>Jurisprudência – STJ</category>
-      <description>Ministra Maria Marluce Caldas trocou a preventiva por cautelares (entrega de passaporte, comparecimento, proibição de contato) porque a exoneração e a suspensão da licitação esvaziaram o risco ao processo. Fonte: ConJur.</description>
-    </item>
-    <item>
-      <title>STJ: regimento do TJSP não pode impedir sustentação oral garantida pelo Estatuto da Advocacia</title>
-      <link>https://www.crsclogisticapenal.com.br/#2026-12-19-sustentacao-oral</link>
-      <guid isPermaLink="false">2026-12-19-sustentacao-oral</guid>
-      <pubDate>Sat, 19 Dec 2026 09:00:00 -0300</pubDate>
-      <category>Jurisprudência – STJ</category>
-      <description>Em HC, o ministro Reynaldo Soares da Fonseca anulou julgamento de agravo interno no TJSP feito sem a sustentação oral pedida pela defesa e mandou rejulgar com intimação prévia. Fonte: Conjur.</description>
     </item>
   </channel>
 </rss>
