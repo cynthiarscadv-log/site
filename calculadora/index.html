@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculadora de execução penal</title>
+<meta name="description" content="Calculadora para advogados: indulto e comutação pelo Decreto 13.218/2026, progressão de regime, livramento condicional e remição de pena.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#eef3f5);--mut:light-dark(#4b5559,#a9b7bd);--pan:light-dark(#e3ecf0,#1b2a32);--line:light-dark(#aebcc3,#3d525d);--slate:light-dark(#22566d,#22566d);--red:light-dark(#c90f08,#ff7a70)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.1;margin:0}
+p{margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Serif+4:wght@600&display=swap">
+</head>
+<body>
+<style>
+header{padding:0 max(4vw,16px) 22px;max-width:1240px;margin:auto}
+header::before{content:"";display:block;width:52px;height:14px;background:#e3120b;margin-bottom:20px}
+h1{font-size:clamp(32px,5vw,46px)}
+header p{color:var(--mut);max-width:62ch;margin-top:8px}
+main{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;max-width:1240px;margin:auto;padding:0 max(4vw,16px) 40px}
+fieldset{border:0;border-top:2px solid var(--ink);margin:0 0 26px;padding:12px 0 0}
+legend{float:left;width:100%;font:600 21px/1.2 "Source Serif 4",Georgia,serif;margin-bottom:12px}
+.f{clear:both;display:grid;gap:14px}
+label{display:block;font-weight:600;font-size:15px}
+label small{display:block;font-weight:400;font-size:13px;color:var(--mut)}
+select,input{width:100%;min-height:46px;margin-top:5px;padding:8px 10px;font:400 16px Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:4px}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.t{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.t b{grid-column:1/-1;font-size:15px;margin-bottom:-6px}
+.t label{font-weight:400;font-size:14px}
+button{min-height:46px;padding:8px 16px;font:600 15px Inter,system-ui,sans-serif;border-radius:4px;border:1px solid var(--ink);background:transparent;color:inherit;cursor:pointer}
+@media(min-width:860px){main{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}.f.d{grid-template-columns:1fr 1fr}aside{position:sticky;top:16px;align-self:start}}
+</style>
+<header>
+<h1 id="titulo">Calculadora de execução penal</h1>
+<p>Indulto 2026, progressão de regime, livramento condicional e remição. Uso exclusivo de advogados.</p>
+<p style="font-weight:600;color:var(--ink)">Uma ferramenta da CRSC Logística Penal</p>
+</header>
+<style>
+[hidden]{display:none!important}
+#entrada,#bloqueio{background:var(--pan);padding:clamp(20px,4vw,36px);max-width:560px;margin:0 max(4vw,16px) 40px;border-radius:4px}
+@media(min-width:1240px){#entrada,#bloqueio,.topo{margin-left:max(4vw,calc((100vw - 1240px)/2 + 4vw))}}
+#entrada h2,#bloqueio h2{font-size:28px;margin-bottom:8px}
+#entrada form{display:grid;gap:14px;margin-top:18px}
+.ck{display:grid;grid-template-columns:24px 1fr;gap:10px;font-weight:400;font-size:14px}
+label.ck input{width:22px;min-height:22px;margin:0}
+.p,a.p{background:#c90f08;border-color:#c90f08;color:#fff;font-weight:700}
+a.p{display:inline-block;padding:12px 20px;border-radius:4px;text-decoration:none;margin:16px 0}
+.err{color:var(--red);font-weight:600;min-height:1.5em}
+button:disabled{opacity:.6}
+details{margin-top:4px;font-size:15px}
+summary{cursor:pointer;padding:8px 0;font-weight:600;font-size:14px;text-decoration:underline;text-underline-offset:3px}
+details p{margin:0 0 8px}
+textarea{width:100%;min-height:96px;margin-top:5px;padding:10px;font:400 16px Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:4px}
+.abas{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:22px}
+.abas button[aria-pressed=true]{background:var(--slate);border-color:var(--slate);color:#fff}
+.zapcrsc{color:inherit;font-weight:700}
+.abas #aba3{grid-column:1/-1}
+#guia h2{font-size:24px;margin:26px 0 8px}#guia h2:first-child{margin-top:0}
+#guia ol{margin:0;padding-left:22px}#guia li{margin-bottom:6px}
+.pena{border:1px solid var(--line);border-radius:4px;padding:14px;display:grid;gap:12px}
+.sup{max-width:560px;padding:0 max(4vw,16px) 40px}
+.sup h2{font-size:24px;margin-bottom:10px}
+.topo{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:0 max(4vw,16px) 18px;max-width:1240px;margin:auto}
+#preco{font:600 34px/1.1 "Source Serif 4",Georgia,serif;margin-top:14px}
+</style>
+<section id="entrada">
+<h2>Faça <span id="nt">2</span> cálculos grátis</h2>
+<p>Cadastre-se para testar. Se já tem cadastro, use o mesmo e-mail e CPF.</p>
+<form id="cad">
+<label for="email">E-mail<input id="email" type="email" autocomplete="email" required></label>
+<label for="cpf">CPF<input id="cpf" type="text" inputmode="numeric" placeholder="000.000.000-00" required></label>
+<label class="ck" for="aceite"><input id="aceite" type="checkbox" required><span>Li e aceito os <a href="termos.html" target="_blank" style="color:inherit">termos de uso e o aviso de privacidade</a>. O e-mail e o CPF servem para controlar os cálculos, reconhecer o pagamento e liberar o acesso. O CPF é guardado de forma embaralhada. As respostas do caso não são guardadas. As mensagens ao suporte ficam guardadas para o atendimento. <span id="contato"></span></span></label>
+<label class="ck" for="contatoOk"><input id="contatoOk" type="checkbox"><span>Opcional: aceito receber da CRSC avisos sobre a calculadora e sobre diligências em unidades prisionais. Posso cancelar quando quiser.</span></label>
+<button class="p" id="ir">Começar</button>
+<p class="err" id="erroCad" role="alert"></p>
+</form>
+</section>
+<div id="uso" hidden>
+<div class="topo"><b id="saldo"></b><button type="button" id="sair">Sair</button></div>
+<section id="bloqueio" hidden>
+<h2 id="btit"></h2>
+<p id="btxt"></p>
+<div id="pagbox">
+<p id="preco"></p>
+<a class="p" id="pagar" target="_blank" rel="noopener">Pagar e liberar</a>
+<p id="semlink" hidden>O pagamento abre em breve.</p>
+<p style="font-size:14px">Pague com o mesmo e-mail ou CPF do cadastro. Depois volte aqui. Você pode desistir em até 7 dias, com devolução integral. Veja os <a href="termos.html" target="_blank" style="color:inherit">termos de uso</a>.</p>
+<p style="margin-top:12px"><button type="button" id="japaguei">Já paguei</button></p>
+<p class="err" id="msgPag" role="status"></p>
+</div>
+</section>
+<main>
+<div>
+<div class="abas"><button type="button" id="aba1" aria-pressed="true">Indulto 2026</button><button type="button" id="aba2" aria-pressed="false">Progressão, livramento e remição</button><button type="button" id="aba3" aria-pressed="false">Como usar e checklist</button></div>
+<div id="guia" hidden></div>
+<form id="form2" autocomplete="off" hidden></form>
+<form id="form" autocomplete="off">
+<div class="al" style="margin-bottom:22px"><b>Primeira vez?</b><p>1. Fale com a família. 2. Entreviste a pessoa presa. 3. Confira nos autos e preencha.</p><p style="margin-top:10px"><button type="button" id="msgfam">Copiar perguntas para a família</button></p></div>
+<div id="campos"></div>
+<p style="font-size:14px;margin-bottom:10px">Cada cálculo concluído desconta 1 do saldo. Repetir os mesmos dados não desconta.</p>
+<button class="p" id="calc">Calcular</button> <button type="button" id="novo">Novo caso</button>
+<p class="err" id="erroCalc" role="alert"></p>
+</form>
+</div>
+<style>
+aside{display:grid;gap:18px}
+.res{background:var(--slate);color:#fff;padding:22px;border-radius:4px}
+.res h2{font-size:clamp(28px,4vw,38px)}
+.res>p{margin-top:8px}
+.kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px;border-top:1px solid #ffffff66;padding-top:14px}
+.kpi b{display:block;font:600 21px/1.2 "Source Serif 4",Georgia,serif}
+.kpi span{font-size:13px}
+.res button{border-color:#fff;margin-top:16px}
+.r{border-top:1px solid var(--line);padding:10px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px}
+.r b{font-size:15px}.r i{font-style:normal;font-weight:700;font-size:14px}.r p{grid-column:1/-1;font-size:14px;color:var(--mut)}
+.r.s i{color:var(--slate)}:root[data-theme=dark] .r.s i{color:#8fd0ea}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .r.s i{color:#8fd0ea}}
+.r.n i{color:var(--red)}
+aside h3{font-size:21px;margin-bottom:10px}
+aside ul{margin:0;padding-left:20px}
+.al{background:var(--pan);padding:14px 16px;border-radius:4px}
+#barra{display:none}@media(max-width:859px){#barra{display:flex;justify-content:space-between;gap:12px;position:sticky;bottom:0;background:var(--slate);color:#fff;padding:14px 16px;font-weight:700;text-decoration:none;border-top:1px solid #ffffff66}}
+footer{max-width:1240px;margin:auto;padding:0 max(4vw,16px) 40px;font-size:14px;color:var(--mut)}
+</style>
+<aside aria-live="polite">
+<div class="res" id="resultado">
+<h2 id="sit"></h2><p id="exp"></p>
+<div class="kpi" id="kpi"></div>
+<button type="button" id="copiar">Copiar relatório</button>
+</div>
+<div class="al" id="alertas" hidden></div>
+<section><h3>A conta</h3><div id="rotas"></div></section>
+<section><h3>Documentos a pedir</h3><ul id="docs"></ul></section>
+<div class="al crsc"><b>Falta a assinatura do preso?</b><p>A CRSC coleta assinatura em procuração, faz visitas e retira documentos em unidades prisionais.</p><p style="margin-top:10px"><a class="zapcrsc" target="_blank" rel="noopener">Pedir uma diligência</a></p></div>
+</aside>
+</main>
+<section class="sup"><h2>Precisa de ajuda?</h2>
+<p style="margin-bottom:14px"><a id="zap" target="_blank" rel="noopener" style="color:inherit;font-weight:600" hidden></a></p>
+<form id="fsup"><label for="mensagem">Conte o que aconteceu<small>Não informe nomes nem dados do preso.</small><textarea id="mensagem" maxlength="1000" required></textarea></label>
+<p style="margin-top:12px"><button id="envsup">Enviar ao suporte</button></p><p id="retsup" role="status"></p></form></section>
+</div>
+<a id="barra" href="#resultado" hidden><span id="bs"></span><span>Ver resultado</span></a>
+<footer>No indulto, meses de 30 dias e anos de 360. Nas demais contas, meses de 30 dias e anos de 365, com possível diferença de alguns dias. <a href="termos.html" target="_blank" style="color:inherit">Termos de uso e privacidade</a>. É uma triagem: confira os autos e o texto oficial da lei antes de peticionar. As respostas são enviadas ao servidor só para o cálculo e não são guardadas. Não informe nomes.</footer>
+<script>
+{
+const SN=['Não','Sim'];
+const Q=[
+['Há impedimento?',[
+ ['crime','Algum crime da lista do art. 1º?','Hediondos, tráfico comum, violência doméstica, organização criminosa e outros',['Não','Sim, junto com outro crime; já cumpriu 2/3 do impeditivo','Sim, junto com outro crime; não cumpriu 2/3 do impeditivo','Sim, em todos os crimes'],0],
+ ['transito','Transitou em julgado para a acusação?','Responda “Sim” também se o recurso dela não busca aumentar a pena (art. 2º, II)',['Sim','Não'],0],
+ ['falta','Falta grave entre 25/12/2025 e 25/12/2026?','',['Não','Em apuração','Sim, reconhecida em audiência'],0],
+ ['faccao','Facção, RDD, segurança máxima ou delação premiada?','Art. 1º, §§ 1º e 3º',['Não','Alegação em discussão','Sim'],0]]],
+['Pena até 25/12/2026',[
+ ['T','pena','Penas somadas (art. 7º)',[6,0,0]],
+ ['T','cump','Cumprida, com remição e detração (art. 5º)',[1,4,0]],
+ ['reinc','É reincidente?','',['Não','Sim','Em discussão'],0],
+ ['regime','Regime atual','',['Fechado','Semiaberto','Aberto','Livramento condicional','Restritiva de direitos','Sursis','Só falta a multa'],1],
+ ['viol','Algum crime com violência ou grave ameaça?','',SN,0]]],
+['Situação que pode ajudar',[
+ ['grupo','Tempo pela metade (art. 9º, § 2º)?','',['Nenhum caso','Maior de 60 anos','Gestante ou mãe de filho até 16 anos','Pai, único responsável','Imprescindível a criança até 12 anos','Pessoa com deficiência','Justiça restaurativa concluída'],0],
+ ['mulher','Mulher presa que atende ao art. 10?','Mãe, avó, 60 anos ou mais, menor de 21 ou com deficiência; sem falta grave e sem crime violento',SN,0],
+ ['estudo','Estudou na prisão?','',['Não','12 meses ou mais nos últimos 3 anos','18 meses ou mais nos últimos 5 anos','Concluiu curso nos últimos 3 anos'],0],
+ ['ext','Semiaberto ou aberto, com 5 saídas ou 12 meses de trabalho externo?','',SN,0],
+ ['saude','Doença ou deficiência do art. 9º, XVI, com laudo?','',SN,0],
+ ['bem','Crime patrimonial sem violência, bem de até 1 salário mínimo?','',SN,0]]],
+['Trabalho e honorários',[
+ ['varias','Mais de uma condenação?','',SN,0],
+ ['priv','Tráfico privilegiado?','Art. 33, § 4º, da Lei 11.343/2006',SN,0],
+ ['papeis','Documentos que a família já tem','',['Tem todos','Faltam alguns','Falta quase tudo'],1],
+ ['N','hora','Valor da sua hora (R$)',150]]]];
+const G={"crime": ["O decreto deixa alguns crimes de fora.", "Por qual crime ele foi condenado? Tem mais de um processo?", "Confirme cada crime e cada processo.", "Artigo de cada condenação, na sentença. Compare com o art. 1º do decreto."], "transito": ["O Ministério Público não pode mais recorrer para aumentar a pena.", "O processo acabou ou ainda tem recurso? Quem recorreu?", "Pergunte se ele assinou ou recebeu algo sobre recurso.", "Certidão de trânsito em julgado para o Ministério Público."], "falta": ["Só impede se a punição foi reconhecida pelo juiz em audiência.", "Ele ficou de castigo no último ano? Perdeu visita ou regime?", "Respondeu a PAD? Teve audiência com o juiz sobre isso? Quando?", "Atestado de conduta, histórico de faltas e decisão do juiz da execução."], "faccao": ["São situações excluídas pelo decreto.", "Em qual unidade ele está? Já foi transferido para presídio federal?", "Trate deste tema só pessoalmente, nunca por mensagem.", "Sentença, unidade atual e decisões de transferência."], "pena": ["É o total de todas as condenações até 25/12/2026.", "Quantos anos ele pegou em cada processo?", "Confirme se há condenação nova ainda não somada.", "Total da pena no cálculo do processo de execução. Exemplo: 5 anos e 4 meses vira 5, 4 e 0."], "cump": ["É o tempo já cumprido, mais os dias remidos e a prisão antes da sentença.", "Quando ele foi preso? Saiu e voltou? Ficou em prisão domiciliar?", "Peça as datas de prisão e soltura. Pergunte se trabalhou ou estudou.", "Pena cumprida e remição no cálculo. Atualize até 25/12/2026."], "reinc": ["Já tinha condenação definitiva quando cometeu o novo crime.", "Ele já tinha sido condenado antes deste processo?", "Pergunte o ano das condenações anteriores.", "Sentença e cálculo de pena. Se houver divergência, marque “Em discussão”."], "regime": ["É onde e como ele cumpre a pena hoje.", "Ele está preso, sai para trabalhar ou já está em casa?", "Confirme se houve progressão ou regressão recente.", "Última decisão sobre regime no processo de execução."], "viol": ["Basta um dos crimes. Roubo entra; furto simples, não.", "Alguém foi ameaçado ou machucado?", "Confirme como o fato aconteceu.", "Artigo da condenação e descrição do fato na sentença."], "grupo": ["Alguns grupos precisam cumprir só metade do tempo.", "Qual a idade dele? Tem filho de até 16 anos ou com deficiência? Quem cuida?", "Pergunte sobre deficiência e justiça restaurativa.", "Documento de identidade, certidão dos filhos, laudo ou atestado. Veja o art. 9º, § 2º."], "mulher": ["É uma regra mais favorável só para mulheres presas.", "Ela tem filho ou neto que depende dela? Qual a idade?", "Pergunte se já foi punida por falta grave e se tem outro processo.", "Certidões, prova dos cuidados e histórico de faltas. Para homem, marque “Não”."], "estudo": ["Curso feito na prisão reduz o tempo exigido.", "Ele estuda ou fez algum curso lá dentro?", "Pergunte qual curso, quando começou e se terminou.", "Atestado de frequência com datas ou certificado."], "ext": ["Vale para quem está no semiaberto ou aberto.", "Quantas saidinhas ele já teve? Trabalha fora?", "Confirme o número de saídas e os meses de trabalho.", "Lista de saídas e atestado de trabalho externo."], "saude": ["O decreto lista os casos no art. 9º, XVI.", "Ele tem doença grave ou deficiência? Toma remédio ou faz tratamento?", "Pergunte se a unidade consegue dar o tratamento.", "Laudo e prontuário. Sem laudo ainda, marque “Não” e peça o documento."], "bem": ["Vale para furto e outros crimes contra o patrimônio, sem violência.", "O que foi levado? Quanto valia?", "Confirme se o bem foi devolvido.", "Auto de avaliação ou nota. Use o salário mínimo da época do fato."], "varias": ["Mais processos dão mais trabalho.", "São quantos processos com condenação?", "Confirme as cidades onde foi processado.", "Cálculo de pena e certidão de antecedentes."], "priv": ["É o tráfico com pena reduzida para réu primário.", "A pena de tráfico foi baixa ou diminuída pelo juiz?", "Pergunte se era a primeira condenação.", "Sentença ou acórdão que aplica o art. 33, § 4º, da Lei 11.343/2006."], "papeis": ["Quanto menos documento, mais horas de trabalho.", "Vocês têm sentença, cálculo de pena e documentos dos filhos?", "Pergunte quem guarda os papéis.", "Separe o que chegou e peça o restante."]};
+const aj=i=>G[i]?`<details><summary>Como descobrir</summary><p>${G[i][0]}</p><p><b>Pergunte à família:</b> ${G[i][1]}</p><p><b>Na entrevista com o preso:</b> ${G[i][2]}</p><p><b>Confira:</b> ${G[i][3]}</p></details>`:'';
+const $=i=>document.getElementById(i);
+document.getElementById('campos').innerHTML=Q.map(([t,fs])=>`<fieldset><legend>${t}</legend><div class="f">${fs.map(f=>{
+ if(f[0]==='T')return `<div><div class="t"><b>${f[2]}</b>${['anos','meses','dias'].map((u,i)=>`<label for="${f[1]}-${u}">${u}<input id="${f[1]}-${u}" type="number" inputmode="numeric" min="0" value=""></label>`).join('')}</div>${aj(f[1])}</div>`;
+ if(f[0]==='N')return `<label for="${f[1]}">${f[2]}<input id="${f[1]}" type="number" inputmode="decimal" min="0" value="${f[3]}"></label>`;
+ return `<div><label for="${f[0]}">${f[1]}${f[2]?`<small>${f[2]}</small>`:''}<select id="${f[0]}"><option value="">Escolha</option>${f[3].map((o,i)=>`<option value="${i}">${o}</option>`).join('')}</select></label>${aj(f[0])}</div>`}).join('')}</div></fieldset>`).join('');
+
+const SEL=Q.flatMap(q=>q[1]).filter(f=>f[0].length>1).map(f=>f[0]);
+
+const API='https://fhvfisxzsffebdrmvdwu.supabase.co/functions/v1/api';
+const esc=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const num=i=>{const v=parseFloat($(i).value);return v>0?v:0},dur=i=>num(i+'-anos')*360+num(i+'-meses')*30+num(i+'-dias');
+let INF={dias:7,inicial:10,limite:30,meses:12,qtdExtra:30},token='',texto='',testes=2;try{token=localStorage.getItem('indulto-acesso')||''}catch{}
+const guarda=t=>{token=t;try{t?localStorage.setItem('indulto-acesso',t):localStorage.removeItem('indulto-acesso')}catch{}};
+async function api(acao,o={}){try{const r=await fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({acao,token,...o})});const d=await r.json();if(d.sair)telaEntrada();return d}catch{return{erro:'Sem conexão. Tente de novo.'}}}
+function telaEntrada(){guarda('');$('entrada').hidden=false;$('uso').hidden=true;$('barra').hidden=true}
+function saldo(d){$('entrada').hidden=true;$('uso').hidden=false;$('barra').hidden=false;$('saldo').textContent=!d.pago?(d.restam===1?'Resta 1 teste grátis':`Restam ${d.restam} testes grátis`):(d.restam===1?'Resta 1 cálculo':`Restam ${d.restam} cálculos`)+(d.inicial?` até ${d.libera}`:' neste mês')+(d.restam&&d.restam<=5?'. Saldo acabando':'')}
+function bloqueia(d){$('bloqueio').hidden=false;const ini=d.pago&&d.inicial;$('btit').textContent=ini?'Limite inicial atingido':d.pago?'Limite do mês atingido':'Seus testes grátis acabaram';$('btxt').textContent=ini?`Nos primeiros ${INF.dias} dias são ${INF.inicial} cálculos. Em ${d.libera}, o limite passa a ${INF.limite} por mês, já descontados os usados.`:d.pago?`O limite renova no dia 1º. Para continuar agora, compre ${INF.qtdExtra} cálculos extras. Nos ${INF.dias} dias após a compra, ${INF.inicial} deles ficam liberados.`:`O plano dá ${INF.meses} meses de acesso: ${INF.inicial} cálculos nos primeiros ${INF.dias} dias e, depois, ${INF.limite} por mês.`;$('pagbox').hidden=ini;$('preco').textContent=d.preco||'';const l=$('pagar');if(d.link){l.href=d.link;l.hidden=false;$('semlink').hidden=true}else{l.hidden=true;$('semlink').hidden=false}$('bloqueio').scrollIntoView({block:'center'})}
+$('cad').addEventListener('submit',async e=>{e.preventDefault();const b=$('ir');b.disabled=true;$('erroCad').textContent='';const d=await api('entrar',{email:$('email').value,cpf:$('cpf').value,aceite:$('aceite').checked,contato:$('contatoOk').checked});b.disabled=false;if(d.erro)return $('erroCad').textContent=d.erro;guarda(d.token);$('cpf').value='';saldo(d);if(!d.restam)bloqueia(d)});
+$('cpf').addEventListener('input',e=>{const d=e.target.value.replace(/\D/g,'').slice(0,11);e.target.value=d.replace(/(\d{3})(\d)/,'$1.$2').replace(/(\d{3})\.(\d{3})(\d)/,'$1.$2.$3').replace(/(\d{3})(\d{1,2})$/,(m,a,b,o)=>d.length>9?a+'-'+b:m)});
+$('sair').addEventListener('click',async()=>{await api('sair');telaEntrada()});
+$('japaguei').addEventListener('click',async e=>{const b=e.currentTarget;b.disabled=true;const d=await api('estado');b.disabled=false;if(d.erro)return $('msgPag').textContent=d.erro;if(d.restam){$('bloqueio').hidden=true;saldo(d);$('msgPag').textContent=''}else $('msgPag').textContent='Pagamento ainda não confirmado. Pix costuma levar alguns minutos.'});
+function limpa(s,e){$('sit').textContent=$('bs').textContent=s;$('exp').textContent=e;$('kpi').innerHTML=$('rotas').innerHTML=$('docs').innerHTML='';$('alertas').hidden=true;$('copiar').hidden=true;document.querySelectorAll('aside section').forEach(x=>x.hidden=true)}
+function mostra(r){$('sit').textContent=$('bs').textContent=r.situacao;$('exp').textContent=r.explicacao;
+ $('kpi').innerHTML=r.kpi.map(([k,x])=>`<div><b>${esc(x)}</b><span>${esc(k)}</span></div>`).join('');
+ $('alertas').hidden=!r.alertas.length;$('alertas').innerHTML=r.alertas.length?'<b>Antes de pedir</b><ul>'+r.alertas.map(x=>`<li>${esc(x)}</li>`).join('')+'</ul>':'';
+ $('rotas').innerHTML=r.rotas.map(x=>`<div class="r ${x.ok?'s':'n'}"><b>${esc(x.nome)}</b><i>${esc(x.rotulo||(x.ok?'Atinge':'Não atinge'))}</i><p>${esc(x.conta)}</p></div>`).join('')||'<p>Há um impedimento, por isso as hipóteses não foram calculadas.</p>';
+ $('docs').innerHTML=r.docs.map(x=>`<li>${esc(x)}</li>`).join('');document.querySelectorAll('aside section').forEach(x=>x.hidden=false);$('copiar').hidden=false;texto=r.texto}
+$('form').addEventListener('input',()=>limpa('Pronto para calcular','Responda tudo e toque em “Calcular”.'));
+$('form').addEventListener('submit',async e=>{e.preventDefault();const a={pena:dur('pena'),cump:dur('cump'),hora:num('hora')};SEL.forEach(i=>a[i]=$(i).value===''?null:+$(i).value);
+ const b=$('calc');b.disabled=true;b.textContent='Calculando';$('erroCalc').textContent='';const d=await api('calcular',{respostas:a});b.disabled=false;b.textContent='Calcular';
+ if(d.bloqueado){$('saldo').textContent=d.pago?'Sem cálculos disponíveis':'Testes grátis encerrados';return bloqueia(d)}if(d.erro)return $('erroCalc').textContent=d.erro;saldo(d);mostra(d.resultado);$('resultado').scrollIntoView({block:'start'})});
+$('novo').addEventListener('click',()=>{SEL.forEach(i=>$(i).value='');['pena','cump'].forEach(p=>['anos','meses','dias'].forEach(u=>$(p+'-'+u).value=''));$('form').dispatchEvent(new Event('input'));$('erroCalc').textContent='';$('crime').focus()});
+$('copiar').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText(texto);b.textContent='Copiado'}catch{b.textContent='Não foi possível copiar'}setTimeout(()=>b.textContent='Copiar relatório',1800)});
+limpa('Pronto para calcular','Responda tudo e toque em “Calcular”.');
+const FAM='Olá! Para analisar o indulto, preciso destas informações. Responda o que souber:\n\n1. Em qual unidade ele(a) está e desde quando?\n2. Por qual crime foi condenado(a)? São quantos processos?\n3. Qual é a pena de cada processo?\n4. Já tinha sido condenado(a) antes?\n5. Está preso(a), no semiaberto, no aberto ou em casa?\n6. Ficou de castigo no último ano?\n7. Trabalha ou estuda na unidade? Já teve saídas temporárias?\n8. Qual a idade? Tem filhos de até 16 anos ou com deficiência? Quem cuida deles?\n9. Tem doença grave ou deficiência? Há laudo?\n\nSe tiver, envie foto da sentença, do cálculo de pena e dos documentos dos filhos.';
+$('msgfam').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText(FAM);b.textContent='Copiado. Cole no WhatsApp'}catch{b.textContent='Não foi possível copiar'}setTimeout(()=>b.textContent='Copiar perguntas para a família',2500)});
+$('fsup').addEventListener('submit',async e=>{e.preventDefault();const b=$('envsup');b.disabled=true;let d;try{d=await(await fetch(API.replace(/api$/,'suporte'),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({token,mensagem:$('mensagem').value})})).json()}catch{d={erro:'Sem conexão. Tente de novo.'}}b.disabled=false;$('retsup').textContent=d.erro||`Recebido. Protocolo ${d.protocolo}. A resposta vai para o e-mail do cadastro.`;if(!d.erro)$('mensagem').value=''});
+
+const DET=(a,b,c)=>`<details><summary>Como descobrir</summary>${a?`<p><b>Pergunte à família:</b> ${a}</p>`:''}${b?`<p><b>Na entrevista com o preso:</b> ${b}</p>`:''}<p><b>Confira:</b> ${c}</p></details>`;
+const S2=(i,t,o,s,d)=>`<div><label for="${i}">${t}${s?`<small>${s}</small>`:''}<select id="${i}"><option value="">Escolha</option>${o.map((x,k)=>Array.isArray(x)?`<option value="${x[0]}">${x[1]}</option>`:`<option value="${k}">${x}</option>`).join('')}</select></label>${d||''}</div>`;
+const N2=(i,t,s)=>`<label for="${i}">${t}${s?`<small>${s}</small>`:''}<input id="${i}" type="number" inputmode="numeric" min="0"></label>`;
+const D2=(i,t,s,d)=>`<div><label for="${i}">${t}${s?`<small>${s}</small>`:''}<input id="${i}" type="date"></label>${d||''}</div>`;
+const T2=(i,t)=>`<div class="t"><b>${t}</b>${['anos','meses','dias'].map(u=>`<label for="${i}-${u}">${u}<input id="${i}-${u}" type="number" inputmode="numeric" min="0"></label>`).join('')}</div>`;
+const TP=[['comum','Sem violência (furto, estelionato, receptação)'],['violento','Com violência ou grave ameaça (roubo simples)'],['hediondo','Hediondo ou equiparado, sem morte (tráfico)'],['morte','Hediondo com morte'],['feminicidio','Feminicídio'],['privilegiado','Tráfico privilegiado'],['associacao','Associação para o tráfico']];
+$('form2').innerHTML=`<fieldset><legend>Condenações</legend><div class="f">${[1,2,3,4].map(n=>`<div class="pena" id="p${n}"${n>1?' hidden':''}><b>Condenação ${n}</b>${S2('tp'+n,'Tipo de crime',TP)}${D2('fa'+n,'Data do crime','A fração depende desta data.')}${T2('pn'+n,'Pena')}</div>`).join('')}
+<button type="button" id="mais">Adicionar condenação</button>${DET('Por quais crimes ele foi condenado? Quando aconteceu cada um?','Há condenação nova ainda não somada?','Sentença: artigo, data do fato e pena final. Milícia, comando de organização criminosa e crimes militares não estão nesta conta.')}
+${S2('re2','É reincidente?',['Não, é primário','Sim. O anterior foi sem violência','Sim. O anterior foi com violência','Sim. O anterior foi hediondo ou tráfico'],'Vale a condenação definitiva antes do novo crime.',DET('Ele já tinha sido condenado antes?','Qual foi o crime anterior e em que ano?','Sentença, certidão de antecedentes e cálculo de pena.'))}</div></fieldset>
+<fieldset><legend>Tempo de prisão</legend><div class="f">${S2('rg2','Regime atual',['Fechado','Semiaberto','Aberto'])}
+${S2('nv2','Já progrediu, regrediu ou teve falta grave?',['Não','Sim'],'Se sim, a contagem da progressão recomeçou.')}
+${D2('ba2','Data-base','Se respondeu “Não”: início da prisão atual. Se “Sim”: data da última progressão, regressão ou falta grave.',DET('Quando ele foi preso? Quando mudou de regime?','Teve falta grave? Em que dia?','Data-base no cálculo de pena do processo de execução.'))}
+${T2('an2','Tempo já cumprido antes da data-base')}
+${D2('fg2','Data da última falta grave','Deixe em branco se não houve.')}
+${N2('rm2','Dias já remidos pelo juiz','Só os que ainda não entraram no tempo cumprido acima.')}
+${S2('ma2','Gestante, mãe ou responsável por criança ou pessoa com deficiência?',['Não','Sim, e atende ao art. 112, § 3º'],'Exige ser primária, sem violência, sem crime contra filho e sem organização criminosa.')}</div></fieldset>
+<fieldset><legend>Remição ainda não reconhecida</legend><div class="f">${N2('tr2','Dias trabalhados','3 dias de trabalho valem 1 dia de pena.')}${N2('ho2','Horas de estudo','12 horas valem 1 dia de pena.')}
+${S2('co2','Concluiu o ensino fundamental, médio ou superior na prisão?',['Não','Sim'],'Acrescenta 1/3 à remição por estudo.')}${N2('li2','Livros lidos e aprovados em 12 meses','4 dias por livro, até 12 livros.')}
+${DET('Ele trabalha ou estuda na unidade? Desde quando?','Em que dias e horários? Terminou algum curso? Participa da leitura?','Atestados de trabalho, frequência escolar e leitura emitidos pela unidade.')}</div></fieldset>
+<p style="font-size:14px;margin-bottom:10px">Cada cálculo concluído desconta 1 do saldo. Repetir os mesmos dados não desconta.</p>
+<button class="p" id="calc2">Calcular</button> <button type="button" id="novo2">Novo caso</button><p class="err" id="erro2" role="alert"></p>`;
+const PRONTO=()=>limpa('Pronto para calcular','Responda tudo e toque em “Calcular”.');
+const aba=n=>{[1,2,3].forEach(k=>$('aba'+k).setAttribute('aria-pressed',n===k));$('form').hidden=n!==1;$('form2').hidden=n!==2;$('guia').hidden=n!==3;document.querySelector('aside').hidden=$('barra').hidden=n===3;PRONTO()};
+$('aba1').addEventListener('click',()=>aba(1));$('aba2').addEventListener('click',()=>aba(2));$('aba3').addEventListener('click',()=>aba(3));
+const CK=[['1. Conversa com a família',['Nome completo e unidade prisional','Data da prisão e se já saiu e voltou','Crimes, número de processos e pena de cada um','Condenações anteriores','Regime atual e última mudança','Castigo ou falta no último ano','Trabalho, estudo, leitura e saídas temporárias','Idade, filhos, quem cuida deles e doenças','Documentos que a família já tem']],
+['2. Entrevista com a pessoa presa',['Explicar que a análise não garante o benefício','Confirmar crimes, datas e recursos pendentes','Perguntar sobre PAD, falta grave e audiência com o juiz','Confirmar datas de prisão, soltura e mudança de regime','Perguntar desde quando trabalha ou estuda e em que horários','Perguntar sobre filhos, saúde e tratamento na unidade','Tratar de facção, transferência e RDD só pessoalmente','Colher a assinatura na procuração']],
+['3. Documentos',['Cálculo de pena atualizado','Sentença e acórdão, com a data de cada crime','Certidão de trânsito em julgado para a acusação','Atestado de conduta e histórico de faltas','Atestados de trabalho, estudo e leitura','Certidões dos filhos, laudos e prova de renda']],
+['4. Antes de calcular',['Penas somadas e tempo cumprido conferidos nos autos','Data-base conferida no cálculo de pena','Dias remidos sem contar duas vezes','Respostas revisadas, porque cada cálculo desconta do saldo']]];
+$('guia').innerHTML=`<h2>Como usar</h2><ol><li>Fale com a família e marque o que já descobriu.</li><li>Entreviste a pessoa presa e confirme os pontos com dúvida.</li><li>Confira tudo nos documentos.</li><li>Escolha a aba: “Indulto 2026” ou “Progressão, livramento e remição”.</li><li>Responda, toque em “Calcular” e copie o relatório.</li></ol><p style="margin-top:10px">Em cada pergunta, toque em “Como descobrir” para ver o que perguntar e onde conferir.</p>`+CK.map(([t,l],a)=>`<h2>${t}</h2>${l.map((x,b)=>`<label class="ck" for="ck${a}-${b}" style="font-size:16px;margin-bottom:12px"><input type="checkbox" id="ck${a}-${b}"><span>${x}</span></label>`).join('')}`).join('')+`<div class="al crsc" style="margin:22px 0"><b>Não consegue ir à unidade?</b><p>A CRSC faz a visita, a entrevista com o seu roteiro e a coleta da procuração.</p><p style="margin-top:10px"><a class="zapcrsc" target="_blank" rel="noopener">Pedir uma diligência</a></p></div><p style="font-size:14px;margin:8px 0 14px">As marcações somem ao fechar a página.</p><button type="button" id="ckcop">Copiar checklist</button> <button type="button" id="cklim">Desmarcar tudo</button>`;
+$('ckcop').addEventListener('click',async e=>{const b=e.currentTarget,t=CK.map(([t,l],a)=>t+'\n'+l.map((x,k)=>($('ck'+a+'-'+k).checked?'[x] ':'[ ] ')+x).join('\n')).join('\n\n');try{await navigator.clipboard.writeText(t);b.textContent='Copiado'}catch{b.textContent='Não foi possível copiar'}setTimeout(()=>b.textContent='Copiar checklist',1800)});
+$('cklim').addEventListener('click',()=>document.querySelectorAll('#guia input').forEach(x=>x.checked=false));
+$('mais').addEventListener('click',e=>{const p=[2,3,4].find(n=>$('p'+n).hidden);if(p)$('p'+p).hidden=false;if(p===4||!p)e.currentTarget.hidden=true});
+const du=i=>num(i+'-anos')*365+num(i+'-meses')*30+num(i+'-dias'),se=i=>$(i).value===''?null:+$(i).value;
+$('form2').addEventListener('input',PRONTO);
+$('form2').addEventListener('submit',async e=>{e.preventDefault();const b=$('calc2'),er=$('erro2');er.textContent='';
+ const a={penas:[1,2,3,4].filter(n=>n===1||(!$('p'+n).hidden&&($('tp'+n).value||$('fa'+n).value||du('pn'+n)))).map(n=>({tipo:$('tp'+n).value,fato:$('fa'+n).value,dias:Math.round(du('pn'+n))})),reinc:se('re2'),regime:se('rg2'),nova:se('nv2'),mae:se('ma2'),base:$('ba2').value,falta:$('fg2').value,antes:Math.round(du('an2')),remidos:Math.round(num('rm2')),trabalho:Math.round(num('tr2')),horas:Math.round(num('ho2')),livros:Math.round(num('li2')),concluiu:se('co2')??0};
+ b.disabled=true;b.textContent='Calculando';let d;try{d=await(await fetch(API.replace(/api$/,'execucao'),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({token,respostas:a})})).json()}catch{d={erro:'Sem conexão. Tente de novo.'}}b.disabled=false;b.textContent='Calcular';
+ if(d.sair)return telaEntrada();if(d.bloqueado){$('saldo').textContent=d.pago?'Sem cálculos disponíveis':'Testes grátis encerrados';return bloqueia(d)}if(d.erro)return er.textContent=d.erro;saldo(d);mostra(d.resultado);$('resultado').scrollIntoView({block:'start'})});
+$('novo2').addEventListener('click',()=>{$('form2').reset();[2,3,4].forEach(n=>$('p'+n).hidden=true);$('mais').hidden=false;$('erro2').textContent='';PRONTO();$('tp1').focus()});
+const pInf=api('info').then(d=>{if(d.erro)return;INF=d;$('titulo').textContent=document.title=d.marca;$('nt').textContent=d.testes;$('contato').textContent=d.contato?`Dúvidas e pedidos sobre seus dados: ${d.contato}.`:'';const z=(d.contato||'').replace(/\D/g,'');if(z.length>9){$('zap').href='https://wa.me/55'+z;$('zap').textContent='Falar no '+d.contato;$('zap').hidden=false;document.querySelectorAll('.zapcrsc').forEach(x=>x.href='https://wa.me/55'+z+'?text='+encodeURIComponent('Olá! Uso a calculadora de execução penal e preciso de uma diligência.'))}});
+if(token)pInf.then(()=>api('estado')).then(d=>{if(d.erro){if(token)$('erroCad').textContent=d.erro;return}saldo(d);if(!d.restam)bloqueia(d)});
+}
+</script>
+</body>
+</html>
