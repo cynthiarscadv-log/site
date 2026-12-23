@@ -1,6 +1,33 @@
 {
-  "atualizado": "2026-12-22",
+  "atualizado": "2026-12-23",
   "itens": [
+    {
+      "id": "2026-12-23-indulto",
+      "data": "2026-12-23",
+      "unidade": "Sistema prisional de SP",
+      "titulo": "Indulto de Natal 2026: Decreto 13.218 é publicado e prevê também comutação de penas",
+      "resumo": "Tempo de pena conta até 25/12/2026. Crimes hediondos e tráfico estão entre as exclusões. A soltura não é automática: a decisão cabe ao juízo da execução.",
+      "fonte": "A Crítica",
+      "url": "https://acritica.net/justica/indulto-natalino-2026-decreto-13218-quem-fica-de-fora-como-pedir/"
+    },
+    {
+      "id": "2026-12-23-busca-veicular",
+      "data": "2026-12-23",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "STJ: trafegar perto de ocorrência policial não autoriza busca pessoal e veicular",
+      "resumo": "Para o relator, min. Reynaldo Soares da Fonseca, circular perto de operação para recuperar veículo furtado não basta para a revista. O caso veio do TJRS.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-23/trafegar-em-area-de-ocorrencia-policial-nao-autoriza-abordagem-e-revista/"
+    },
+    {
+      "id": "2026-12-23-saidinha-sp",
+      "data": "2026-12-23",
+      "unidade": "Sistema prisional de SP",
+      "titulo": "Saída temporária de fim de ano começa em SP; estimativa é de 30 mil presos do semiaberto",
+      "resumo": "Saídas começaram às 6h de 23/12 e o retorno noticiado é até as 18h de 3/1. No Vale do Paraíba há veículos que informam 4/1: confira a portaria da unidade.",
+      "fonte": "Diário de Suzano",
+      "url": "https://www.diariodesuzano.com.br/regiao/2026/12/23/saidinha-de-presos-comeca-nesta-quarta-feira-em-sao-paulo-estimativa-e-de-30-mil.html"
+    },
     {
       "id": "2026-12-22-saidinha-vale",
       "data": "2026-12-22",
@@ -333,33 +360,6 @@
       "resumo": "Turma restabeleceu domiciliar de mãe de criança de 11 anos. Restrição só cabe em hipóteses como descumprimento das condições ou crime praticado no ambiente em que a criança vive.",
       "fonte": "STJ",
       "url": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/15122026-prisao-domiciliar-para-maes-e-medida-de-protecao-a-crianca--nao-beneficio-a-presa--afirma-quinta-turma.aspx"
-    },
-    {
-      "id": "2026-12-15-lucelia",
-      "data": "2026-12-15",
-      "unidade": "Penitenciárias de Lucélia e Flórida Paulista",
-      "titulo": "Escâner corporal flagra visitantes com drogas nas penitenciárias de Lucélia e Flórida Paulista",
-      "resumo": "No domingo (13), uma visitante entregou folha com aparência de droga sintética em Lucélia; em Flórida Paulista, outra entregou 73 g de suposta maconha e 12 comprimidos. Unidades abriram apuração interna.",
-      "fonte": "Impacto Notícias",
-      "url": "https://www.impactonoticias.com.br/2026/12/policia-penal-flagra-visitantes-com-drogas-em-presidios-de-lucelia-e-florida-paulista/"
-    },
-    {
-      "id": "2026-12-15-garantias",
-      "data": "2026-12-15",
-      "unidade": "Jurisprudência – TRF1",
-      "titulo": "TRF-1: juiz que recebe a denúncia sem ter atuado no inquérito pode julgar a ação penal",
-      "resumo": "2ª Seção seguiu o STF: a competência do juiz das garantias cessa com o oferecimento da denúncia. Sem atuação judicial na investigação, não há separação entre juiz das garantias e da instrução.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-dez-15/juiz-que-recebe-denuncia-sem-atuar-no-inquerito-pode-julgar-a-acao-penal/"
-    },
-    {
-      "id": "2026-12-15-busca-generica",
-      "data": "2026-12-15",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "STJ (5ª Turma) anula busca em empresa autorizada sem indicar o que se procurava",
-      "resumo": "Por 3 a 2, a Turma concedeu HC de ofício (HC 1.086.496/MA): a ordem de busca não dizia o objeto da diligência. Provas e derivadas foram declaradas ilícitas e devem sair dos autos.",
-      "fonte": "Folha Piauí",
-      "url": "https://folhapiaui.com.br/stj-anula-busca-do-gaeco-na-mais-saude-distribuidora-de-teresina/"
     }
   ]
 }
