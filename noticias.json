@@ -1,6 +1,24 @@
 {
-  "atualizado": "2026-12-23",
+  "atualizado": "2026-12-24",
   "itens": [
+    {
+      "id": "2026-12-24-domiciliar-atraso",
+      "data": "2026-12-24",
+      "unidade": "Jurisprudência – TJSP",
+      "titulo": "TJSP: atraso do presídio em enviar documentos autoriza domiciliar em pena de três meses",
+      "resumo": "Liminar do plantão criminal, de 19/12, vale até o juízo da execução analisar a progressão ao aberto. A demora poderia esvaziar o pedido, dada a pena curta.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-24/atraso-de-presidio-em-pena-curta-autoriza-prisao-domiciliar-diz-desembargador/"
+    },
+    {
+      "id": "2026-12-24-estelionato-judicial",
+      "data": "2026-12-24",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "STJ: usar processo para tentar obter lucro indevido não configura estelionato",
+      "resumo": "No HC 1.121.325, o relator não conheceu do pedido, mas absolveu três condenados de ofício. Seguem as condenações por associação criminosa e falsidade ideológica.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-24/usar-processo-para-tentar-lucro-indevido-nao-e-estelionato-diz-ministro/"
+    },
     {
       "id": "2026-12-23-indulto",
       "data": "2026-12-23",
@@ -342,24 +360,6 @@
       "resumo": "Escâner corporal apontou irregularidade no calçado de uma visitante; havia cerca de 4 g de maconha. Ela foi levada à delegacia e excluída do rol de visitas; a unidade abriu apuração interna.",
       "fonte": "CBN Vale",
       "url": "https://www.cbnvale.com.br/mulher-tenta-entrar-em-presidio-de-caraguatatuba-com-maconha-escondida-em-chinelo/"
-    },
-    {
-      "id": "2026-12-15-ouvir-dizer",
-      "data": "2026-12-15",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "STJ (6ª Turma): quem ouviu a confissão dos próprios acusados não é testemunha de \"ouvir dizer\"",
-      "resumo": "Informativo 914 (REsp 2.256.187-SP): depoimento de quem ouviu dos réus que foram autores das agressões não se equipara a testemunho indireto, pois a fonte da informação é identificada.",
-      "fonte": "Informativo 914/STJ (via Damásio)",
-      "url": "https://juris.damasio.com.br/jurisprudencia/julgado/914/homicidio-resp-2-256-187-sp"
-    },
-    {
-      "id": "2026-12-15-domiciliar-maes",
-      "data": "2026-12-15",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "STJ (5ª Turma): domiciliar para mães protege a criança e exceções devem ser lidas de forma restrita",
-      "resumo": "Turma restabeleceu domiciliar de mãe de criança de 11 anos. Restrição só cabe em hipóteses como descumprimento das condições ou crime praticado no ambiente em que a criança vive.",
-      "fonte": "STJ",
-      "url": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/15122026-prisao-domiciliar-para-maes-e-medida-de-protecao-a-crianca--nao-beneficio-a-presa--afirma-quinta-turma.aspx"
     }
   ]
 }
