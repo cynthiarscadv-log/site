@@ -6,7 +6,23 @@
     <atom:link href="https://www.crsclogisticapenal.com.br/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Decisões e notícias de execução penal e da SAP selecionadas pela CRSC Logística Penal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 09:00:00 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:00:00 -0300</lastBuildDate>
+    <item>
+      <title>STJ: usar processo para tentar obter lucro indevido não configura estelionato</title>
+      <link>https://www.crsclogisticapenal.com.br/#2026-12-24-estelionato-judicial</link>
+      <guid isPermaLink="false">2026-12-24-estelionato-judicial</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 -0300</pubDate>
+      <category>Jurisprudência – STJ</category>
+      <description>No HC 1.121.325, o relator não conheceu do pedido, mas absolveu três condenados de ofício. Seguem as condenações por associação criminosa e falsidade ideológica. Fonte: Conjur.</description>
+    </item>
+    <item>
+      <title>TJSP: atraso do presídio em enviar documentos autoriza domiciliar em pena de três meses</title>
+      <link>https://www.crsclogisticapenal.com.br/#2026-12-24-domiciliar-atraso</link>
+      <guid isPermaLink="false">2026-12-24-domiciliar-atraso</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 -0300</pubDate>
+      <category>Jurisprudência – TJSP</category>
+      <description>Liminar do plantão criminal, de 19/12, vale até o juízo da execução analisar a progressão ao aberto. A demora poderia esvaziar o pedido, dada a pena curta. Fonte: Conjur.</description>
+    </item>
     <item>
       <title>Saída temporária de fim de ano começa em SP; estimativa é de 30 mil presos do semiaberto</title>
       <link>https://www.crsclogisticapenal.com.br/#2026-12-23-saidinha-sp</link>
@@ -86,22 +102,6 @@
       <pubDate>Mon, 21 Dec 2026 09:00:00 -0300</pubDate>
       <category>Penitenciária III de Franco da Rocha</category>
       <description>No sábado (19/12), o escâner apontou volume na perna da visitante, que entregou o pacote e foi levada à delegacia. O preso que receberia a droga foi para cela especial durante a apuração. Fonte: Policial Padrão.</description>
-    </item>
-    <item>
-      <title>STF aplica Lei da Dosimetria a mais 27 condenados pelo 8 de janeiro; total de penas revistas é 134</title>
-      <link>https://www.crsclogisticapenal.com.br/#2026-12-21-dosimetria-revisao</link>
-      <guid isPermaLink="false">2026-12-21-dosimetria-revisao</guid>
-      <pubDate>Mon, 21 Dec 2026 09:00:00 -0300</pubDate>
-      <category>Jurisprudência – STF</category>
-      <description>Moraes recalculou as penas pela Lei 15.402/2026: em crimes do mesmo contexto vale a pena do mais grave, sem soma, e a progressão passa de 1/4 para 1/6. A revisão é individual, não automática. Fonte: WSCOM.</description>
-    </item>
-    <item>
-      <title>STJ troca preventiva por cautelares para acusado de tráfico ligado a associação de cannabis</title>
-      <link>https://www.crsclogisticapenal.com.br/#2026-12-21-cannabis-medicinal</link>
-      <guid isPermaLink="false">2026-12-21-cannabis-medicinal</guid>
-      <pubDate>Mon, 21 Dec 2026 09:00:00 -0300</pubDate>
-      <category>Jurisprudência – STJ</category>
-      <description>Em habeas corpus, após negativa no TJSP, o ministro Reynaldo Soares da Fonseca substituiu a prisão preventiva por medidas cautelares, a serem fixadas pelo juízo de Marília. O caso apura cultivo de cannabis medicinal. Fonte: Giro Marília.</description>
     </item>
   </channel>
 </rss>
