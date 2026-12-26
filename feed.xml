@@ -6,7 +6,39 @@
     <atom:link href="https://www.crsclogisticapenal.com.br/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Decisões e notícias de execução penal e da SAP selecionadas pela CRSC Logística Penal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 09:00:00 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 09:00:00 -0300</lastBuildDate>
+    <item>
+      <title>STJ (6ª Turma) admite prisão domiciliar a mãe de crianças condenada em regime fechado</title>
+      <link>https://www.crsclogisticapenal.com.br/#2026-12-26-domiciliar-mae</link>
+      <guid isPermaLink="false">2026-12-26-domiciliar-mae</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 -0300</pubDate>
+      <category>Jurisprudência – STJ</category>
+      <description>Por maioria, a Turma concedeu a domiciliar a condenada por tráfico majorado, mãe de crianças de 5 e 7 anos. O TJSP havia negado o pedido por entender que a avó dava apoio. Fonte: Conjur.</description>
+    </item>
+    <item>
+      <title>Saída temporária: PM aponta 23 descumprimentos em Rio Preto e na região de Catanduva</title>
+      <link>https://www.crsclogisticapenal.com.br/#2026-12-25-saidinha-rio-preto</link>
+      <guid isPermaLink="false">2026-12-25-saidinha-rio-preto</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 -0300</pubDate>
+      <category>Sistema prisional de SP</category>
+      <description>Foram 233 fiscalizações no Natal, em área com 730 beneficiados. Na região de Catanduva, os boletins sobre as irregularidades serão enviados ao Judiciário para as medidas cabíveis. Fonte: Diário da Região.</description>
+    </item>
+    <item>
+      <title>STJ: ameaçar para cobrar valor que se acredita devido não configura extorsão</title>
+      <link>https://www.crsclogisticapenal.com.br/#2026-12-25-extorsao</link>
+      <guid isPermaLink="false">2026-12-25-extorsao</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 -0300</pubDate>
+      <category>Jurisprudência – STJ</category>
+      <description>Em caso de SC, a ministra Maria Marluce Caldas afastou a extorsão majorada e restabeleceu a condenação por ameaça. Cabe à acusação provar que a dívida não existe. Fonte: Conjur.</description>
+    </item>
+    <item>
+      <title>TJSP anula sentença que ignorou argumentos centrais da defesa em caso de roubo</title>
+      <link>https://www.crsclogisticapenal.com.br/#2026-12-24-sentenca-nula</link>
+      <guid isPermaLink="false">2026-12-24-sentenca-nula</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 -0300</pubDate>
+      <category>Jurisprudência – TJSP</category>
+      <description>A 3ª Câmara Criminal, por unanimidade, viu nulidade absoluta por ofensa à ampla defesa e ao dever de fundamentar. O processo de Cabreúva volta à origem para nova sentença. Fonte: Conjur.</description>
+    </item>
     <item>
       <title>STJ: usar processo para tentar obter lucro indevido não configura estelionato</title>
       <link>https://www.crsclogisticapenal.com.br/#2026-12-24-estelionato-judicial</link>
@@ -70,38 +102,6 @@
       <pubDate>Mon, 21 Dec 2026 09:00:00 -0300</pubDate>
       <category>Penitenciária Feminina de Tupi Paulista</category>
       <description>Segundo mensagem divulgada pela família, o atendimento estava marcado para 16h40 e a unidade teria alegado estar sem internet. Não localizamos resposta da SAP específica sobre esse episódio. Fonte: Metrópoles.</description>
-    </item>
-    <item>
-      <title>TJSP barra recurso especial criminal sem tópico de relevância; STJ rejeita HC substitutivo</title>
-      <link>https://www.crsclogisticapenal.com.br/#2026-12-21-relevancia</link>
-      <guid isPermaLink="false">2026-12-21-relevancia</guid>
-      <pubDate>Mon, 21 Dec 2026 09:00:00 -0300</pubDate>
-      <category>Jurisprudência – TJSP</category>
-      <description>Despacho de 16/12 aplicou a Lei 15.484/2026: falta de tópico específico e fundamentado sobre a relevância impede a admissão. No STJ, o HC não foi conhecido por substituir recurso próprio. Fonte: CNN Brasil.</description>
-    </item>
-    <item>
-      <title>STJ divide plantão do recesso entre presidente e vice; prazos ficam suspensos até 31 de janeiro</title>
-      <link>https://www.crsclogisticapenal.com.br/#2026-12-21-plantao-stj</link>
-      <guid isPermaLink="false">2026-12-21-plantao-stj</guid>
-      <pubDate>Mon, 21 Dec 2026 09:00:00 -0300</pubDate>
-      <category>Jurisprudência – STJ</category>
-      <description>Salomão analisa os pedidos urgentes, como liminares em HC, até 15/1; Campbell assume na segunda quinzena. Até 6/1, o plantão funciona das 13h às 18h (em 24 e 31/12, das 8h às 12h). Fonte: STJ.</description>
-    </item>
-    <item>
-      <title>Plantão de Campinas mantém prefeito de MS preso no CDP de Sorocaba: revisão cabe ao TJSP</title>
-      <link>https://www.crsclogisticapenal.com.br/#2026-12-21-plantao-campinas</link>
-      <guid isPermaLink="false">2026-12-21-plantao-campinas</guid>
-      <pubDate>Mon, 21 Dec 2026 09:00:00 -0300</pubDate>
-      <category>CDP de Sorocaba</category>
-      <description>Juiz de plantão negou liberdade a prefeito de Ivinhema (MS), preso em flagrante em Jaguariúna por importunação sexual: o plantão não revê preventiva já decretada; a via é habeas corpus no TJSP. Fonte: Dourados News.</description>
-    </item>
-    <item>
-      <title>Body scan flagra visitante com 116 g de suposta maconha na Penitenciária III de Franco da Rocha</title>
-      <link>https://www.crsclogisticapenal.com.br/#2026-12-21-franco-rocha-iii</link>
-      <guid isPermaLink="false">2026-12-21-franco-rocha-iii</guid>
-      <pubDate>Mon, 21 Dec 2026 09:00:00 -0300</pubDate>
-      <category>Penitenciária III de Franco da Rocha</category>
-      <description>No sábado (19/12), o escâner apontou volume na perna da visitante, que entregou o pacote e foi levada à delegacia. O preso que receberia a droga foi para cela especial durante a apuração. Fonte: Policial Padrão.</description>
     </item>
   </channel>
 </rss>
