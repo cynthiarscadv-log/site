@@ -1,6 +1,42 @@
 {
-  "atualizado": "2026-12-24",
+  "atualizado": "2026-12-26",
   "itens": [
+    {
+      "id": "2026-12-26-domiciliar-mae",
+      "data": "2026-12-26",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "STJ (6ª Turma) admite prisão domiciliar a mãe de crianças condenada em regime fechado",
+      "resumo": "Por maioria, a Turma concedeu a domiciliar a condenada por tráfico majorado, mãe de crianças de 5 e 7 anos. O TJSP havia negado o pedido por entender que a avó dava apoio.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-26/stj-admite-concessao-de-domiciliar-a-mae-de-menor-em-regime-fechado/"
+    },
+    {
+      "id": "2026-12-25-saidinha-rio-preto",
+      "data": "2026-12-25",
+      "unidade": "Sistema prisional de SP",
+      "titulo": "Saída temporária: PM aponta 23 descumprimentos em Rio Preto e na região de Catanduva",
+      "resumo": "Foram 233 fiscalizações no Natal, em área com 730 beneficiados. Na região de Catanduva, os boletins sobre as irregularidades serão enviados ao Judiciário para as medidas cabíveis.",
+      "fonte": "Diário da Região",
+      "url": "https://www.diariodaregiao.com.br/m/presos-usam-saidinha-para-cometer-23-deslizes-e-ate-agressao-a-mulher.1796265041441"
+    },
+    {
+      "id": "2026-12-25-extorsao",
+      "data": "2026-12-25",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "STJ: ameaçar para cobrar valor que se acredita devido não configura extorsão",
+      "resumo": "Em caso de SC, a ministra Maria Marluce Caldas afastou a extorsão majorada e restabeleceu a condenação por ameaça. Cabe à acusação provar que a dívida não existe.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-25/ameacar-para-cobrar-quantia-que-acredita-ser-devida-nao-e-extorsao-diz-ministra/"
+    },
+    {
+      "id": "2026-12-24-sentenca-nula",
+      "data": "2026-12-24",
+      "unidade": "Jurisprudência – TJSP",
+      "titulo": "TJSP anula sentença que ignorou argumentos centrais da defesa em caso de roubo",
+      "resumo": "A 3ª Câmara Criminal, por unanimidade, viu nulidade absoluta por ofensa à ampla defesa e ao dever de fundamentar. O processo de Cabreúva volta à origem para nova sentença.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-24/sentenca-que-ignora-argumentos-centrais-da-defesa-e-nula-decide-tj-sp/"
+    },
     {
       "id": "2026-12-24-domiciliar-atraso",
       "data": "2026-12-24",
@@ -324,42 +360,6 @@
       "resumo": "Detido desde outubro, foi atendido no ambulatório em 5/12 e piorou no dia 6, morrendo após ser levado a unidade de saúde; óbito aponta infecção generalizada. SAP diz que havia acompanhamento médico.",
       "fonte": "Metrópoles",
       "url": "https://www.metropoles.com/colunas/demetrio-vecchioli/ex-assessor-de-subprefeito-morre-apos-prisao-por-726-kg-de-maconha"
-    },
-    {
-      "id": "2026-12-16-associacao",
-      "data": "2026-12-16",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "STJ (3ª Seção) vai fixar tese: condenação por associação ao tráfico afasta o tráfico privilegiado?",
-      "resumo": "Recurso relatado pelo min. Rogerio Schietti foi afetado ao rito da relevância em 16/12. Hoje a jurisprudência da Corte é majoritariamente desfavorável ao réu; a tese terá efeito vinculante.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-dez-16/stj-julga-se-condenacao-por-associacao-ao-trafico-afasta-redutor-de-pena/"
-    },
-    {
-      "id": "2026-12-16-domiciliar-descumprimento",
-      "data": "2026-12-16",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "STJ (3ª Seção) vai fixar tese: domiciliar conta como pena se o preso descumpriu condições?",
-      "resumo": "Afetado como repetitivo (REsp 2.279.996): define se o tempo em prisão domiciliar vale como pena cumprida quando houve descumprimento sem decisão expressa de suspensão ou revogação.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-dez-16/stj-julga-se-tempo-de-domiciliar-conta-quando-preso-descumpriu-condicoes/"
-    },
-    {
-      "id": "2026-12-16-dosimetria",
-      "data": "2026-12-16",
-      "unidade": "Jurisprudência – STF",
-      "titulo": "STF conclui julgamento e valida a Lei da Dosimetria (Lei 15.402/2026) por 8 votos a 2",
-      "resumo": "Plenário virtual encerrado em 15/12 confirmou a lei; Fachin apontou vício formal em parte das regras de progressão. Redução de pena não é automática: a aplicação será analisada caso a caso na execução.",
-      "fonte": "SBT News",
-      "url": "https://sbtnews.sbt.com.br/noticia/politica/stf-deve-concluir-julgamento-da-lei-da-dosimetria-nesta-terca"
-    },
-    {
-      "id": "2026-12-15-caraguatatuba",
-      "data": "2026-12-15",
-      "unidade": "CDP de Caraguatatuba",
-      "titulo": "Body scan flagra maconha escondida no chinelo de visitante no CDP de Caraguatatuba",
-      "resumo": "Escâner corporal apontou irregularidade no calçado de uma visitante; havia cerca de 4 g de maconha. Ela foi levada à delegacia e excluída do rol de visitas; a unidade abriu apuração interna.",
-      "fonte": "CBN Vale",
-      "url": "https://www.cbnvale.com.br/mulher-tenta-entrar-em-presidio-de-caraguatatuba-com-maconha-escondida-em-chinelo/"
     }
   ]
 }
