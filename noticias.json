@@ -1,6 +1,60 @@
 {
-  "atualizado": "2026-12-26",
+  "atualizado": "2026-12-28",
   "itens": [
+    {
+      "id": "2026-12-28-tremembe-feminina",
+      "data": "2026-12-28",
+      "unidade": "Penitenciária Feminina II de Tremembé",
+      "titulo": "Seis presas são punidas após recusa em entrar nas celas na Feminina II de Tremembé; GIR foi acionado",
+      "resumo": "O caso ocorreu no domingo (27/12), no fechamento de um pavilhão. Após negociação, as presas foram às celas e seis seguiram para cela disciplinar. A SAP diz que a unidade funciona normalmente.",
+      "fonte": "Vale 360 News",
+      "url": "https://www.vale360news.com.br/seis-detentas-sao-punidas-por-insubordinacao-apos-confusao-em-presidio-feminino-de-tremembe/"
+    },
+    {
+      "id": "2026-12-28-saidinha-itirapina",
+      "data": "2026-12-28",
+      "unidade": "Unidades de Araraquara e Itirapina",
+      "titulo": "Saída temporária: 649 presos de Araraquara e Itirapina foram autorizados; retorno é até 4 de janeiro",
+      "resumo": "Segundo a SAP, são 268 beneficiados em Araraquara e 381 em Itirapina, todos do semiaberto. A autorização depende de decisão judicial individual, e não da administração do presídio.",
+      "fonte": "São Carlos Agora",
+      "url": "https://www.saocarlosagora.com.br/regiao/2026/12/28/mais-de-600-presos-recebem-saida-temporaria-em-araraquara-e-itirapina.html"
+    },
+    {
+      "id": "2026-12-28-prova-digital",
+      "data": "2026-12-28",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "STJ: entrega tardia de prova digital, sem novo prazo à defesa, anula sentença por tráfico",
+      "resumo": "A defesa recebeu cerca de 850 GB de dados às vésperas da sentença. O ministro relator anulou a condenação e mandou reabrir o prazo de alegações finais, sem invalidar toda a instrução.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-28/entrega-tardia-de-prova-digital-sem-novo-prazo-a-defesa-anula-sentenca/"
+    },
+    {
+      "id": "2026-12-28-prova-exterior",
+      "data": "2026-12-28",
+      "unidade": "Jurisprudência – Justiça Federal de Santos",
+      "titulo": "Justiça Federal de Santos: prova colhida no exterior segue a lei local e vale em ação por tráfico",
+      "resumo": "A 6ª Vara Federal condenou três réus a 14 anos por envio de cocaína à Espanha. Para o juiz, cabe à defesa apontar irregularidade grave na prova obtida pelo país cooperante. Cabe recurso.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-28/prova-produzida-no-exterior-segue-lei-local-e-sustenta-condenacao-por-trafico/"
+    },
+    {
+      "id": "2026-12-28-dosimetria-47",
+      "data": "2026-12-28",
+      "unidade": "Jurisprudência – STF",
+      "titulo": "STF reduz penas de mais 47 condenados pelo 8 de janeiro com base na Lei da Dosimetria",
+      "resumo": "Com as novas decisões, o total de penas revistas passa de 380. As análises começaram em 17/12, a pedido das defesas, com prioridade para quem está preso e para as penas menores.",
+      "fonte": "O Povo",
+      "url": "https://www.opovo.com.br/noticias/politica/2026/12/28/moraes-reduz-pena-de-mais-47-condenados-em-atos-do-8-1-total-de-beneficiados-chega-a-384.html"
+    },
+    {
+      "id": "2026-12-27-saidinha-balanco",
+      "data": "2026-12-27",
+      "unidade": "Sistema prisional de SP",
+      "titulo": "Saída temporária em SP: balanço parcial aponta 420 descumprimentos e 12 prisões em flagrante",
+      "resumo": "Dados da PM divulgados em 27/12. A região de Ribeirão Preto lidera, com 121 registros, seguida por Campinas, com 86. O descumprimento é comunicado à Justiça, que decide sobre o benefício.",
+      "fonte": "O Tempo",
+      "url": "https://www.otempo.com.br/brasil/2026/12/27/saidinha-de-fim-de-ano-tem-420-descumprimentos-de-regras-e-12-presos-em-flagrante-em-sao-paulo"
+    },
     {
       "id": "2026-12-26-domiciliar-mae",
       "data": "2026-12-26",
@@ -306,60 +360,6 @@
       "resumo": "Polícia Civil, Polícia Penal e MP cumpriram 12 mandados de busca e 19 medidas de prisão temporária e regressão de regime; 25 investigados. Presos do semiaberto usariam saídas para trabalho.",
       "fonte": "Agência SP",
       "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/operacao-combate-esquema-que-abastecia-presidio-com-drogas-e-celulares-no-litoral-de-sp/"
-    },
-    {
-      "id": "2026-12-16-domiciliar-humanitaria",
-      "data": "2026-12-16",
-      "unidade": "Jurisprudência – STF",
-      "titulo": "STF: domiciliar humanitária exige prova de debilidade extrema e de falta de tratamento no cárcere",
-      "resumo": "Toffoli negou seguimento a HC porque o STJ ainda não examinou o pedido (supressão de instância). Diagnóstico grave não basta: órgão oficial deve atestar que não há tratamento possível na prisão.",
-      "fonte": "Olhar Direto",
-      "url": "https://www.olhardireto.com.br/juridico/noticias/sergio-ricardo-cita-tromboembolismo-pulmonar-e-pede-decisao-humanitaria-para-sair-da-cadeia-ministro-nega"
-    },
-    {
-      "id": "2026-12-16-egressos",
-      "data": "2026-12-16",
-      "unidade": "Jurisprudência – CNJ",
-      "titulo": "CNJ propõe política nacional para evitar que egressos do sistema prisional fiquem em situação de rua",
-      "resumo": "Proposta apresentada na sessão de 15/12 prevê resolução conjunta com o CNPCP: documentação, moradia e acesso a serviços na saída, com proteção a gestantes e cuidadoras. Votação deve ficar para 2027.",
-      "fonte": "Alma Preta",
-      "url": "https://almapreta.com.br/sessao/politica/cnj-politica-prevencao-situacao-rua-egressos/"
-    },
-    {
-      "id": "2026-12-16-saidinha-assis",
-      "data": "2026-12-16",
-      "unidade": "Penitenciária de Assis",
-      "titulo": "Saída temporária de fim de ano começa em 23/12; na Penitenciária de Assis, 772 presos estão aptos",
-      "resumo": "Último benefício de 2026 vai de 23/12 ao início de janeiro de 2027. Em Assis, pouco mais da metade dos 1.486 presos está apta; faltas disciplinares e requisitos legais excluem os demais.",
-      "fonte": "Jornal da Comarca",
-      "url": "https://jornaldacomarca.com.br/mais-de-700-presos-devem-deixar-a-penitenciaria-de-assis-durante-a-saidinha-de-natal-2026/"
-    },
-    {
-      "id": "2026-12-16-racismo",
-      "data": "2026-12-16",
-      "unidade": "Jurisprudência – TJSP",
-      "titulo": "TJSP tranca ação penal contra advogado: ofensa não motivada por raça não configura racismo",
-      "resumo": "16ª Câmara Criminal concedeu HC impetrado pela OAB-SP: o crime de racismo exige que a ofensa seja praticada em razão de raça, cor, etnia ou procedência nacional. Faltou justa causa.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-dez-16/manifestacao-ofensiva-mas-nao-cometida-em-razao-de-raca/"
-    },
-    {
-      "id": "2026-12-16-prescricao",
-      "data": "2026-12-16",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "STJ afasta prescrição por acórdão confirmatório e manda executar penas da explosão de 1998 na BA",
-      "resumo": "Acolhendo MPBA e MPF, o STJ entendeu que o acórdão do TJBA que confirmou a condenação em 2021 interrompeu o prazo prescricional e determinou a execução das penas de 10 anos e 6 meses.",
-      "fonte": "BNews",
-      "url": "https://www.bnews.com.br/noticias/crime-e-justica-bahia/stj-determina-prisao-de-responsaveis-por-explosao-de-fabrica-clandestina-de-fogos-em-santo-antonio-de-jesus.html"
-    },
-    {
-      "id": "2026-12-16-pinheiros",
-      "data": "2026-12-16",
-      "unidade": "CDP IV de Pinheiros",
-      "titulo": "Preso provisório diabético morre de broncopneumonia após queixas de dor no CDP IV de Pinheiros",
-      "resumo": "Detido desde outubro, foi atendido no ambulatório em 5/12 e piorou no dia 6, morrendo após ser levado a unidade de saúde; óbito aponta infecção generalizada. SAP diz que havia acompanhamento médico.",
-      "fonte": "Metrópoles",
-      "url": "https://www.metropoles.com/colunas/demetrio-vecchioli/ex-assessor-de-subprefeito-morre-apos-prisao-por-726-kg-de-maconha"
     }
   ]
 }
