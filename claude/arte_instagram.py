@@ -84,7 +84,7 @@ def main():
         sys.exit("Erro: o nome da fonte não cabe na arte")
     d.text((MARGEM, 900), rodape, font=fonte(tam), fill=CLARO)
     d.text((MARGEM, 960), "CRSC Logística Penal", font=fonte(32, True), fill=OURO)
-    d.text((MARGEM, 1006), "cynthiarscadv-log.github.io/site", font=fonte(23), fill=CINZA)
+    d.text((MARGEM, 1006), "www.crsclogisticapenal.com.br", font=fonte(23), fill=CINZA)
     img.save(sys.argv[2])
 
 

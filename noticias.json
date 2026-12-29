@@ -1,6 +1,15 @@
 {
-  "atualizado": "2026-12-28",
+  "atualizado": "2026-12-29",
   "itens": [
+    {
+      "id": "2026-12-29-saidinha-928",
+      "data": "2026-12-29",
+      "unidade": "Sistema prisional de SP",
+      "titulo": "Saída temporária em SP: 928 dos 27.574 autorizados descumpriram regras; 121 foram recapturados",
+      "resumo": "Balanço da SSP até 28/12 aponta ainda 16 prisões em flagrante. Os casos vão à Justiça, que decide sobre a suspensão do benefício. Segundo a SSP, o retorno é até 18h de 3 de janeiro.",
+      "fonte": "Hora de S. Paulo",
+      "url": "https://horasp.com.br/mais-de-900-presos-descumprem-regras-da-saida-temporaria-em-sp/"
+    },
     {
       "id": "2026-12-28-tremembe-feminina",
       "data": "2026-12-28",
@@ -108,6 +117,26 @@
       "resumo": "No HC 1.121.325, o relator não conheceu do pedido, mas absolveu três condenados de ofício. Seguem as condenações por associação criminosa e falsidade ideológica.",
       "fonte": "Conjur",
       "url": "https://conjur.com.br/2026-dez-24/usar-processo-para-tentar-lucro-indevido-nao-e-estelionato-diz-ministro/"
+    },
+    {
+      "id": "2026-12-23-indulto-regras",
+      "data": "2026-12-23",
+      "unidade": "Indulto 2026 – Decreto 13.218",
+      "titulo": "Indulto 2026: decreto dispensa exame criminológico e fixa regra para concurso com crime impeditivo",
+      "resumo": "Sem violência e pena até 8 anos: 1/5 cumprido, ou 1/3 se reincidente (art. 9º, I). Havendo crime impeditivo, exige-se antes 2/3 da pena dele (art. 7º). A defesa pode requerer (art. 17).",
+      "fonte": "Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13218.htm",
+      "destaque": true
+    },
+    {
+      "id": "2026-12-23-indulto-multa",
+      "data": "2026-12-23",
+      "unidade": "Jurisprudência – TJSP (Deecrim Araçatuba)",
+      "titulo": "Indulto: multa no mínimo legal presume incapacidade econômica e dispensa prova de reparação do dano",
+      "resumo": "Decisão de 1º grau do Deecrim da 2ª RAJ concedeu indulto em furto qualificado, com base no Decreto 12.790/2025, contra o parecer do MP. A pena de multa ficou para o juízo competente.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-23/multa-fixada-no-patamar-minimo-permite-indulto-em-crime-patrimonial-sem-violencia/",
+      "destaque": true
     },
     {
       "id": "2026-12-23-indulto",
@@ -333,33 +362,6 @@
       "resumo": "Orientação técnica prevê teste a partir de 2027: a vaga passa a considerar estrutura de trabalho, saúde e atendimento jurídico, e vagas improvisadas ou desativadas saem do cálculo de lotação.",
       "fonte": "Agência CNJ (via Bahia na Política)",
       "url": "https://bahianapolitica.com.br/metodologia-nacional-auxiliara-na-definicao-da-capacidade-maxima-das-prisoes-brasileiras/"
-    },
-    {
-      "id": "2026-12-17-domiciliar-saude",
-      "data": "2026-12-17",
-      "unidade": "Jurisprudência – STF",
-      "titulo": "STF: preso que precisa de tratamento indisponível no cárcere tem direito à prisão domiciliar",
-      "resumo": "Com base em relatório médico e precedentes do STF, Alexandre de Moraes trocou a preventiva de um ex-deputado estadual do RJ por domiciliar com tornozeleira, apesar do parecer contrário da PGR.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-dez-17/alexandre-concede-prisao-domiciliar-a-rodrigo-bacellar-ex-presidente-da-alerj/"
-    },
-    {
-      "id": "2026-12-17-pena-base",
-      "data": "2026-12-17",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "STJ (5ª Turma): presidir entidade assistencial não basta, sozinho, para elevar a pena-base",
-      "resumo": "Por maioria, a 5ª Turma reduziu pena por peculato de 4 anos e 2 meses para 3 anos e 6 meses: o cargo de presidente e a natureza assistencial da entidade lesada não justificam, por si sós, aumentar a pena-base.",
-      "fonte": "Migalhas",
-      "url": "https://www.migalhas.com.br/quentes/470828/stj-reduz-pena-de-presidente-de-apae-condenada-por-desviar-r-207-mil"
-    },
-    {
-      "id": "2026-12-17-mongagua",
-      "data": "2026-12-17",
-      "unidade": "CPP de Mongaguá",
-      "titulo": "Operação Cavalo de Troia mira rede que levava drogas e celulares ao CPP de Mongaguá",
-      "resumo": "Polícia Civil, Polícia Penal e MP cumpriram 12 mandados de busca e 19 medidas de prisão temporária e regressão de regime; 25 investigados. Presos do semiaberto usariam saídas para trabalho.",
-      "fonte": "Agência SP",
-      "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/operacao-combate-esquema-que-abastecia-presidio-com-drogas-e-celulares-no-litoral-de-sp/"
     }
   ]
 }

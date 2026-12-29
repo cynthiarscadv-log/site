@@ -392,7 +392,7 @@ footer h2 { font-family: var(--display); font-size: clamp(32px, 4.4vw, 46px); fo
     .then(function (data) {
       var items = (data && Array.isArray(data.itens) ? data.itens : [])
         .filter(function (i) { return i && i.titulo && /^https:\/\//.test(i.url || ""); })
-        .sort(function (a, b) { return (b.data || "").localeCompare(a.data || ""); })
+        .sort(function (a, b) { return (b.destaque === true) - (a.destaque === true) || (b.data || "").localeCompare(a.data || ""); })
         .slice(0, 12);
       box.textContent = "";
       if (!items.length) { box.appendChild(el("p", "empty", "Nenhuma notícia publicada ainda. Volte em breve.")); return; }
@@ -402,7 +402,7 @@ footer h2 { font-family: var(--display); font-size: clamp(32px, 4.4vw, 46px); fo
         if (i.id) art.id = i.id;
         var t = el("time", null, fmt(i.data)); t.setAttribute("datetime", i.data || "");
         var body = el("div", "body");
-        if (i.unidade) body.appendChild(el("span", "unit", i.unidade));
+        if (i.unidade) body.appendChild(el("span", "unit", (i.destaque === true ? "Em destaque · " : "") + i.unidade));
         body.appendChild(el("h3", null, i.titulo));
         if (i.resumo) body.appendChild(el("p", null, i.resumo));
         var a = el("a", "src", "Ler em " + (i.fonte || "fonte original") + " ↗");
