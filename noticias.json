@@ -1,6 +1,42 @@
 {
-  "atualizado": "2026-12-29",
+  "atualizado": "2027-01-01",
   "itens": [
+    {
+      "id": "2026-12-30-saidinha-271",
+      "data": "2026-12-30",
+      "unidade": "Sistema prisional de SP",
+      "titulo": "Saída temporária em SP: PM recaptura 271 presos; 1.160 dos 27.576 beneficiados descumpriram regras",
+      "resumo": "Balanço da PM desde 23/12 cita 597 decisões judiciais de recaptura. A região de Ribeirão Preto lidera, com 69 casos. O prazo de retorno informado é até as 18h de 3 de janeiro.",
+      "fonte": "Polícia Militar de SP",
+      "url": "https://portaldenoticias.policiamilitar.sp.gov.br/policia-militar-recaptura-271-sentenciados-durante-a-saida-temporaria-de-fim-de-ano-em-sp/"
+    },
+    {
+      "id": "2026-12-30-sumula-691",
+      "data": "2026-12-30",
+      "unidade": "Jurisprudência – STJ",
+      "titulo": "STJ aplica Súmula 691 e nega HC de prefeito preso no CDP de Sorocaba; mérito segue no TJSP",
+      "resumo": "No plantão, a Presidência não viu ilegalidade evidente que justificasse atuar antes do TJSP, que ainda julgará o mérito. A preventiva, por suspeita de importunação sexual, fica mantida.",
+      "fonte": "Campo Grande News",
+      "url": "https://www.campograndenews.com.br/brasil/cidades/stj-nega-hc-e-juliano-ferro-deve-entrar-2027-preso-por-importunacao-sexual"
+    },
+    {
+      "id": "2026-12-30-progressao",
+      "data": "2026-12-30",
+      "unidade": "Jurisprudência – STF",
+      "titulo": "STF nega reduzir pena de ex-presidente, mas aplica progressão com 1/6 da Lei da Dosimetria",
+      "resumo": "Relator afastou o concurso formal entre os crimes, mas mandou a VEP do DF refazer o cálculo em cinco dias, mesmo no recesso. A decisão não autoriza a progressão imediata.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-30/alexandre-mantem-pena-de-bolsonaro-e-manda-recalcular-prazo-para-progressao/"
+    },
+    {
+      "id": "2026-12-29-sustentacao",
+      "data": "2026-12-29",
+      "unidade": "Lei 15.605/2026 – Habeas corpus",
+      "titulo": "Nova lei garante sustentação oral em habeas corpus; peça a intimação já na petição inicial",
+      "resumo": "A Lei 15.605/2026 altera o art. 664 do CPP e já está em vigor. São 15 minutos de fala, também no agravo interno contra decisão monocrática que extingue o HC ou lhe nega seguimento.",
+      "fonte": "Senado Notícias",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/29/lei-garante-fala-da-defesa-no-julgamento-de-habeas-corpus"
+    },
     {
       "id": "2026-12-29-saidinha-928",
       "data": "2026-12-29",
@@ -326,42 +362,6 @@
       "resumo": "Comunicado Conjunto 998/2026 adota, em caráter experimental, plantão criminal híbrido na Capital, com equipe presencial no Fórum da Barra Funda. Na 1ª instância, o plantão especial atende das 9h às 13h.",
       "fonte": "NC News / TJSP",
       "url": "https://ncnews.com.br/2026/12/18/recesso-tjsp-2026-2027-prazos-plantao-judiciario/"
-    },
-    {
-      "id": "2026-12-18-tupi-paulista",
-      "data": "2026-12-18",
-      "unidade": "Penitenciária Feminina de Tupi Paulista",
-      "titulo": "Ventilador pega fogo em cela da Penitenciária Feminina de Tupi Paulista; SAP diz que não há feridos",
-      "resumo": "Segundo a SAP, o aparelho ficou ligado em cela vazia na noite de 17/12 e policiais penais apagaram o fogo. A Polícia Científica periciou o local; a família de uma presa contesta a versão.",
-      "fonte": "Metrópoles",
-      "url": "https://www.metropoles.com/sao-paulo/incendio-em-cela-de-deolane-nao-deixou-feridos-diz-governo-de-sao-paulo"
-    },
-    {
-      "id": "2026-12-18-dolo-eventual",
-      "data": "2026-12-18",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "STJ (5ª Turma), por 3 a 2, mantém júri que condenou motorista por homicídio com dolo eventual",
-      "resumo": "Para a maioria, desclassificar para homicídio culposo exigiria reexaminar provas e rever a decisão dos jurados; a Turma reafirmou que o dolo eventual é compatível com qualificadoras objetivas.",
-      "fonte": "Migalhas",
-      "url": "https://www.migalhas.com.br/quentes/470935/stj-mantem-condenacao-pelo-juri-por-homicidio-doloso-no-transito"
-    },
-    {
-      "id": "2026-12-18-reconhecimento",
-      "data": "2026-12-18",
-      "unidade": "Jurisprudência – STJ",
-      "titulo": "STJ estende absolvição a corréu: reconhecimento por mais vítimas não salva procedimento viciado",
-      "resumo": "Min. Joel Paciornik (STJ) estendeu absolvição dada a corréu por nulidade do reconhecimento fotográfico. Confirmação em juízo, depoimentos e prisão no mesmo veículo não suprem o vício original.",
-      "fonte": "Conjur",
-      "url": "https://conjur.com.br/2026-dez-18/numero-maior-de-vitimas-nao-valida-reconhecimento-viciado-desde-o-inicio/"
-    },
-    {
-      "id": "2026-12-17-vagas-prisionais",
-      "data": "2026-12-17",
-      "unidade": "Jurisprudência – CNJ",
-      "titulo": "CNJ, Senappen e CNPCP firmam metodologia nacional para certificar a capacidade real dos presídios",
-      "resumo": "Orientação técnica prevê teste a partir de 2027: a vaga passa a considerar estrutura de trabalho, saúde e atendimento jurídico, e vagas improvisadas ou desativadas saem do cálculo de lotação.",
-      "fonte": "Agência CNJ (via Bahia na Política)",
-      "url": "https://bahianapolitica.com.br/metodologia-nacional-auxiliara-na-definicao-da-capacidade-maxima-das-prisoes-brasileiras/"
     }
   ]
 }
