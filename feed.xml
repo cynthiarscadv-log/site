@@ -6,7 +6,39 @@
     <atom:link href="https://www.crsclogisticapenal.com.br/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Decisões e notícias de execução penal e da SAP selecionadas pela CRSC Logística Penal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:00:00 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:00:00 -0300</lastBuildDate>
+    <item>
+      <title>STJ aplica Súmula 691 e nega HC de prefeito preso no CDP de Sorocaba; mérito segue no TJSP</title>
+      <link>https://www.crsclogisticapenal.com.br/#2026-12-30-sumula-691</link>
+      <guid isPermaLink="false">2026-12-30-sumula-691</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 -0300</pubDate>
+      <category>Jurisprudência – STJ</category>
+      <description>No plantão, a Presidência não viu ilegalidade evidente que justificasse atuar antes do TJSP, que ainda julgará o mérito. A preventiva, por suspeita de importunação sexual, fica mantida. Fonte: Campo Grande News.</description>
+    </item>
+    <item>
+      <title>Saída temporária em SP: PM recaptura 271 presos; 1.160 dos 27.576 beneficiados descumpriram regras</title>
+      <link>https://www.crsclogisticapenal.com.br/#2026-12-30-saidinha-271</link>
+      <guid isPermaLink="false">2026-12-30-saidinha-271</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 -0300</pubDate>
+      <category>Sistema prisional de SP</category>
+      <description>Balanço da PM desde 23/12 cita 597 decisões judiciais de recaptura. A região de Ribeirão Preto lidera, com 69 casos. O prazo de retorno informado é até as 18h de 3 de janeiro. Fonte: Polícia Militar de SP.</description>
+    </item>
+    <item>
+      <title>STF nega reduzir pena de ex-presidente, mas aplica progressão com 1/6 da Lei da Dosimetria</title>
+      <link>https://www.crsclogisticapenal.com.br/#2026-12-30-progressao</link>
+      <guid isPermaLink="false">2026-12-30-progressao</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 -0300</pubDate>
+      <category>Jurisprudência – STF</category>
+      <description>Relator afastou o concurso formal entre os crimes, mas mandou a VEP do DF refazer o cálculo em cinco dias, mesmo no recesso. A decisão não autoriza a progressão imediata. Fonte: Conjur.</description>
+    </item>
+    <item>
+      <title>Nova lei garante sustentação oral em habeas corpus; peça a intimação já na petição inicial</title>
+      <link>https://www.crsclogisticapenal.com.br/#2026-12-29-sustentacao</link>
+      <guid isPermaLink="false">2026-12-29-sustentacao</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 -0300</pubDate>
+      <category>Lei 15.605/2026 – Habeas corpus</category>
+      <description>A Lei 15.605/2026 altera o art. 664 do CPP e já está em vigor. São 15 minutos de fala, também no agravo interno contra decisão monocrática que extingue o HC ou lhe nega seguimento. Fonte: Senado Notícias.</description>
+    </item>
     <item>
       <title>Saída temporária em SP: 928 dos 27.574 autorizados descumpriram regras; 121 foram recapturados</title>
       <link>https://www.crsclogisticapenal.com.br/#2026-12-29-saidinha-928</link>
@@ -70,38 +102,6 @@
       <pubDate>Sat, 26 Dec 2026 09:00:00 -0300</pubDate>
       <category>Jurisprudência – STJ</category>
       <description>Por maioria, a Turma concedeu a domiciliar a condenada por tráfico majorado, mãe de crianças de 5 e 7 anos. O TJSP havia negado o pedido por entender que a avó dava apoio. Fonte: Conjur.</description>
-    </item>
-    <item>
-      <title>Saída temporária: PM aponta 23 descumprimentos em Rio Preto e na região de Catanduva</title>
-      <link>https://www.crsclogisticapenal.com.br/#2026-12-25-saidinha-rio-preto</link>
-      <guid isPermaLink="false">2026-12-25-saidinha-rio-preto</guid>
-      <pubDate>Fri, 25 Dec 2026 09:00:00 -0300</pubDate>
-      <category>Sistema prisional de SP</category>
-      <description>Foram 233 fiscalizações no Natal, em área com 730 beneficiados. Na região de Catanduva, os boletins sobre as irregularidades serão enviados ao Judiciário para as medidas cabíveis. Fonte: Diário da Região.</description>
-    </item>
-    <item>
-      <title>STJ: ameaçar para cobrar valor que se acredita devido não configura extorsão</title>
-      <link>https://www.crsclogisticapenal.com.br/#2026-12-25-extorsao</link>
-      <guid isPermaLink="false">2026-12-25-extorsao</guid>
-      <pubDate>Fri, 25 Dec 2026 09:00:00 -0300</pubDate>
-      <category>Jurisprudência – STJ</category>
-      <description>Em caso de SC, a ministra Maria Marluce Caldas afastou a extorsão majorada e restabeleceu a condenação por ameaça. Cabe à acusação provar que a dívida não existe. Fonte: Conjur.</description>
-    </item>
-    <item>
-      <title>TJSP anula sentença que ignorou argumentos centrais da defesa em caso de roubo</title>
-      <link>https://www.crsclogisticapenal.com.br/#2026-12-24-sentenca-nula</link>
-      <guid isPermaLink="false">2026-12-24-sentenca-nula</guid>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 -0300</pubDate>
-      <category>Jurisprudência – TJSP</category>
-      <description>A 3ª Câmara Criminal, por unanimidade, viu nulidade absoluta por ofensa à ampla defesa e ao dever de fundamentar. O processo de Cabreúva volta à origem para nova sentença. Fonte: Conjur.</description>
-    </item>
-    <item>
-      <title>STJ: usar processo para tentar obter lucro indevido não configura estelionato</title>
-      <link>https://www.crsclogisticapenal.com.br/#2026-12-24-estelionato-judicial</link>
-      <guid isPermaLink="false">2026-12-24-estelionato-judicial</guid>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 -0300</pubDate>
-      <category>Jurisprudência – STJ</category>
-      <description>No HC 1.121.325, o relator não conheceu do pedido, mas absolveu três condenados de ofício. Seguem as condenações por associação criminosa e falsidade ideológica. Fonte: Conjur.</description>
     </item>
   </channel>
 </rss>
